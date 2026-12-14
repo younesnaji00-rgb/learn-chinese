@@ -206,6 +206,11 @@ Each rule here is the condensed version. The full rules are in `references/`:
 ### Components
 - **Buttons.**
   - One primary per screen or area; others are ghost/outline or a text link.
+  - The primary action commands attention by size, not only by color [USER]. Give it
+    the most space in its area: its own full-width row (`grid-column: 1 / -1`), the large
+    size (56px+ tall, 18px text), a verb + object label with a forward arrow ("Start lesson
+    1 →"). Secondary actions sit smaller beside or below it. Never shrink it to the same
+    size as its neighbours to fit a row of equal buttons, even in a compact or sticky bar.
   - The label names the action: "Create workspace", never "Submit".
   - At least 44px tap height.
   - Loading keeps the width, swaps the label for a spinner and ignores repeat clicks.
@@ -404,6 +409,8 @@ Each rule here is the condensed version. The full rules are in `references/`:
 - [ ] Hierarchy holds in grayscale. The key element wins because the others are quieter.
       Labels are quieter than values, or merged into them.
 - [ ] One primary action per area; labels say the action; one accent color.
+- [ ] The primary action is the biggest control in its area (own row, large size), even in
+      compact layouts and sticky bars.
 - [ ] Every value comes from tokens: 4px spacing scale, type scale, radius scale, 2-3
       shadow levels, shade ramps defined up front (no `lighten()`/`darken()`/opacity
       tints).
