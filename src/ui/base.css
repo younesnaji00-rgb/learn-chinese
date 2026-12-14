@@ -146,12 +146,13 @@ h3 { font-size: var(--fs-16); line-height: 1.3; font-weight: var(--w-semibold); 
 .home-intro { margin: calc(var(--s-3) * -1) 0 var(--s-3); }
 /* only the three actions stay on screen while scrolling */
 .today-bar {
-  position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2);
+  position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2);
   margin: 0 calc(var(--s-4) * -1) var(--s-4); padding: calc(var(--s-2) + env(safe-area-inset-top)) var(--s-4) var(--s-2);
   background: var(--bg); border-bottom: 1px solid var(--line);
 }
-.today-btn { position: relative; flex-direction: column; gap: 2px; min-height: 60px; padding: var(--s-1) var(--s-2); font-size: var(--fs-14); white-space: normal; text-align: center; line-height: 1.15; }
-.today-btn .count { position: absolute; top: 6px; right: 8px; }
+.today-start { grid-column: 1 / -1; }
+.today-btn { position: relative; padding: 0 var(--s-3); font-size: var(--fs-14); }
+.today-btn .count { margin-left: 2px; }
 .today-cards { margin-bottom: var(--s-6); }
 .lesson-preview { font-size: var(--fs-20); line-height: 1.3; color: var(--text); display: flex; flex-wrap: wrap; gap: 0 var(--s-2); }
 .levels { list-style: none; margin: 0; padding: 0; }

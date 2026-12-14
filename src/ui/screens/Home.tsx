@@ -1,4 +1,4 @@
-import { BookOpen, Check, ClipboardCheck, ClipboardList, Flame, Layers } from 'lucide-preact';
+import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers } from 'lucide-preact';
 import { useApp, navigate } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks, dateLabel } from '../plan';
@@ -43,9 +43,7 @@ export function Home() {
       )}
 
       <nav class="today-bar" aria-label="Today">
-        <button class="btn btn-primary today-btn" aria-disabled={!next} onClick={() => next ? startLesson() : ctx.toast('Every lesson is done.')}>
-          <BookOpen size={20} aria-hidden="true" /><span>{next ? `Lesson ${next.n}` : 'All done'}</span>
-        </button>
+        {next && <button class="btn btn-primary btn-lg today-start" onClick={startLesson}>Start lesson {next.n} <ArrowRight size={20} aria-hidden="true" /></button>}
         <button class="btn btn-secondary today-btn" aria-disabled={!due} onClick={() => due ? ctx.run(reviewSession(course, state.deck, now, prefs, state.settings.maxReviews)) : ctx.toast(hasLearned ? 'Nothing due. New cards appear here when they are due.' : 'Finish lesson 1 first: it turns its words into flashcards.')}>
           <Layers size={20} aria-hidden="true" /><span>Flashcards</span>{due > 0 && <span class="count num">{fmt(due)}</span>}
         </button>
