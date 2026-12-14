@@ -1,0 +1,111 @@
+import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight } from 'lucide-preact';
+import type { Skill } from '../../core/types';
+import { useApp } from '../store';
+import { Bar, fmt, pct } from '../parts/bits';
+import { planInfo, prefsOf, levelWeeks } from '../plan';
+import { levelProgress } from '../../core/progress';
+import { lessonSession, mockExam, skillLearn, skillTest } from '../../core/session';
+
+const SKILL_META: Record<Skill, { name: string; icon: typeof Ear; unit: string; learn: string; about: string }> = {
+  reading: { name: 'Reading', icon: BookOpenText, unit: 'words', learn: 'Learn words', about: 'Recognise each word and its meaning.' },
+  listening: { name: 'Listening', icon: Ear, unit: 'words', learn: 'Practise listening', about: 'Pick the word you hear and its tones.' },
+  speaking: { name: 'Speaking', icon: Mic, unit: 'words', learn: 'Practise speaking', about: 'Say each word; pronunciation and tones are checked.' },
+  writing: { name: 'Writing', icon: PenLine, unit: 'characters', learn: 'Practise writing', about: 'Write each character stroke by stroke.' },
+  grammar: { name: 'Grammar', icon: Puzzle, unit: 'points', learn: 'Learn grammar', about: 'Patterns with fill-in and word-order drills.' },
+};
+
+export function Level({ level }: { level: number }) {
+  const ctx = useApp();
+  const { course, state } = ctx;
+  if (!(level >= 1 && level <= 5)) return <div class="page"><h1>Level not found</h1><a class="btn btn-secondary" href="#/">Back to home</a></div>;
+  const prefs = prefsOf(ctx);
+  const info = planInfo(ctx);
+  const p = levelProgress(course, state.deck, level, state.lessonsDone, prefs);
+  const w = levelWeeks(ctx, level);
+  const lessons = course.lessons.filter((l) => l.l === level);
+  const nextHere = lessons.find((l) => l.n > state.lessonsDone);
+  const now = ctx.now();
+  const week = Math.max(1, info.status.week);
+  const levelTests = state.tests.filter((t) => t.kind === 'mock' && t.level === level);
+  const bestMock = levelTests.reduce((b, t) => Math.max(b, t.score), -1);
+
+  const learn = (skill: Skill) => {
+    const plan = skillLearn(course, state.deck, level, skill, state.lessonsDone, now, prefs);
+    if (plan.kind === 'lesson') ctx.run(lessonSession(course, state.deck, plan.lesson, prefs));
+    else if (plan.kind === 'session') ctx.run(plan.spec);
+    else ctx.toast(plan.reason, plan.lesson ? { label: `Start lesson ${plan.lesson}`, run: () => ctx.run(lessonSession(course, state.deck, plan.lesson!, prefs)) } : undefined);
+  };
+  const test = (skill: Skill) => {
+    if ((skill === 'speaking' && !prefs.speaking) || (skill === 'listening' && !prefs.listening)) return ctx.toast(`${SKILL_META[skill].name} is turned off in Settings.`);
+    ctx.run(skillTest(course, state.deck, level, skill, week, now, prefs));
+  };
+
+  return (
+    <div class="page">
+      <a class="btn btn-ghost back" href="#/"><ArrowLeft size={18} aria-hidden="true" /> Home</a>
+      <header class="level-head panel">
+        <div class="stack gap-3 grow">
+          <div class="row gap-3 wrap" style={{ alignItems: 'baseline' }}>
+            <h1>HSK {level}</h1>
+            <span class="muted num">{fmt(p.newWords)} new words · {fmt(p.totalWords)} total · weeks {w.from}–{w.to}</span>
+          </div>
+          <div class="row gap-3">
+            <div class="grow"><Bar value={p.pct} label={`HSK ${level} completion`} ok={p.pct >= 0.999} /></div>
+            <span class="num">{pct(p.pct)}</span>
+          </div>
+          <span class="small muted num">Lessons {p.lessons.done}/{p.lessons.total}{bestMock >= 0 ? ` · Best level test ${bestMock}%` : ''}</span>
+        </div>
+        <div class="row gap-3 wrap level-actions">
+          {nextHere
+            ? <button class="btn btn-primary" onClick={() => ctx.run(lessonSession(course, state.deck, nextHere.n, prefs))}>Learn lesson {nextHere.n} <ArrowRight size={18} aria-hidden="true" /></button>
+            : <span class="chip ok"><Check size={14} aria-hidden="true" /> All lessons done</span>}
+          <button class="btn btn-secondary" onClick={() => ctx.run(mockExam(course, state.deck, level, week, now, prefs))}>Level test</button>
+        </div>
+      </header>
+
+      <h2 class="section-h">Skills</h2>
+      <div class="skills">
+        {(['reading', 'listening', 'speaking', 'writing', 'grammar'] as Skill[]).map((s) => {
+          const m = SKILL_META[s];
+          const sp = p.skills[s];
+          const off = (s === 'speaking' && !prefs.speaking) || (s === 'listening' && !prefs.listening);
+          return (
+            <section class={`panel skill${off ? ' off' : ''}`} aria-labelledby={`sk-${s}`}>
+              <div class="row gap-2">
+                <m.icon size={20} strokeWidth={1.75} aria-hidden="true" class="skill-icon" />
+                <h3 id={`sk-${s}`}>{m.name}</h3>
+                <span class="grow" />
+                <span class="num small">{pct(sp.pct)}</span>
+              </div>
+              <Bar value={sp.pct} label={`${m.name} completion`} ok={sp.pct >= 0.999} />
+              <p class="small muted num">{off ? 'Turned off in Settings' : `${fmt(sp.done)} of ${fmt(sp.total)} ${m.unit} done${sp.started > sp.done ? ` · ${fmt(sp.started - sp.done)} started` : ''}`}</p>
+              <p class="small faint">{m.about}</p>
+              <div class="row gap-2 skill-actions">
+                <button class="btn btn-secondary btn-sm grow" onClick={() => learn(s)}>{s === 'reading' && nextHere ? `Lesson ${nextHere.n}` : 'Learn'}</button>
+                <button class="btn btn-ghost btn-sm" onClick={() => test(s)}>Test</button>
+              </div>
+            </section>
+          );
+        })}
+      </div>
+
+      <h2 class="section-h">Lessons</h2>
+      <ol class="lesson-list panel flush">
+        {lessons.map((l) => {
+          const done = l.n <= state.lessonsDone;
+          const isNext = l.n === state.lessonsDone + 1;
+          return (
+            <li>
+              <button class={`lesson-row${isNext ? ' next' : ''}`} onClick={() => ctx.run(lessonSession(course, state.deck, l.n, prefs))}>
+                <span class="num lesson-n">{l.n}</span>
+                <span class="han grow lesson-words" lang="zh-CN">{l.w.map((id) => course.byId.get(id)!.h).join('　')}</span>
+                <span class="tiny faint num lesson-meta">{l.w.length} words{l.g?.length ? ` · ${l.g.length} grammar` : ''}</span>
+                {done ? <span class="chip ok"><Check size={14} aria-hidden="true" /> Done</span> : isNext ? <span class="chip accent">Next</span> : <span class="chip">Week {Math.ceil(l.n / 6)}</span>}
+              </button>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}

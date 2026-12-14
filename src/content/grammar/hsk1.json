@@ -1,0 +1,524 @@
+[
+  {
+    "id": "g1-01", "level": 1,
+    "title": "是 — to be (A is B)",
+    "pattern": "A 是 B",
+    "explanation": "是 links two nouns or noun phrases: 'A is B'. It never changes form for person or tense. It is not used before adjectives — say 我很忙 'I am busy', not 我是忙. To negate it, put 不 in front: 不是.",
+    "examples": [
+      {"zh": "我是学生。", "py": "Wǒ shì xuésheng.", "en": "I am a student."},
+      {"zh": "她是医生。", "py": "Tā shì yīshēng.", "en": "She is a doctor."},
+      {"zh": "他们是中国人。", "py": "Tāmen shì Zhōngguórén.", "en": "They are Chinese."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他___老师。", "answer": "是", "options": ["是", "有", "在", "很"], "en": "He is a teacher."},
+      {"type": "order", "tokens": ["我", "是", "中国人"], "en": "I am Chinese."},
+      {"type": "fill", "zh": "我妈妈___医生。", "answer": "是", "options": ["是", "很", "吗", "的"], "en": "My mom is a doctor."}
+    ]
+  },
+  {
+    "id": "g1-02", "level": 1,
+    "title": "不 — not (negating verbs and adjectives)",
+    "pattern": "Subject + 不 + Verb / Adjective",
+    "explanation": "Put 不 directly before a verb or adjective to make it negative: 不是 'is not', 不喝 'don't drink', 不忙 'not busy'. 不 is used for the present, the future and habits. It is pronounced bù, but becomes bú before a fourth tone (不是 is said bú shì). One exception: 有 'to have' is never negated with 不 — use 没有.",
+    "examples": [
+      {"zh": "我不是老师。", "py": "Wǒ bù shì lǎoshī.", "en": "I am not a teacher."},
+      {"zh": "他不喝茶。", "py": "Tā bù hē chá.", "en": "He doesn't drink tea."},
+      {"zh": "今天不冷。", "py": "Jīntiān bù lěng.", "en": "It isn't cold today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我___是医生。", "answer": "不", "options": ["不", "没", "很", "吗"], "en": "I am not a doctor."},
+      {"type": "order", "tokens": ["他", "不", "是", "学生"], "en": "He is not a student."},
+      {"type": "fill", "zh": "这个苹果___贵。", "answer": "不", "options": ["不", "没", "是", "有"], "en": "This apple isn't expensive."}
+    ]
+  },
+  {
+    "id": "g1-03", "level": 1,
+    "title": "吗 — yes/no questions",
+    "pattern": "Statement + 吗？",
+    "explanation": "Add 吗 to the end of a statement to turn it into a yes/no question — the word order stays the same. To answer, repeat the verb or adjective (是 / 不是, 喝 / 不喝), because Chinese has no single word for 'yes' or 'no'. Don't add 吗 to a question that already has a question word such as 什么 or 谁.",
+    "examples": [
+      {"zh": "你是老师吗？", "py": "Nǐ shì lǎoshī ma?", "en": "Are you a teacher?"},
+      {"zh": "你喝茶吗？", "py": "Nǐ hē chá ma?", "en": "Do you drink tea?"},
+      {"zh": "你忙吗？", "py": "Nǐ máng ma?", "en": "Are you busy?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你是中国人___？", "answer": "吗", "options": ["吗", "呢", "也", "很"], "en": "Are you Chinese?"},
+      {"type": "order", "tokens": ["你", "喝", "牛奶", "吗"], "en": "Do you drink milk?"}
+    ]
+  },
+  {
+    "id": "g1-04", "level": 1,
+    "title": "呢 — 'and you?' / 'where is…?'",
+    "pattern": "Noun / Pronoun + 呢？",
+    "explanation": "After saying something about yourself, you can ask the same question back with just a noun or pronoun + 呢: 我很好，你呢？ 'I'm fine, and you?'. On its own, Noun + 呢？ can also ask where someone or something is: 妈妈呢？ 'Where's Mom?'. Don't add 吗 — 呢 already makes it a question.",
+    "examples": [
+      {"zh": "我很好，你呢？", "py": "Wǒ hěn hǎo, nǐ ne?", "en": "I'm fine, and you?"},
+      {"zh": "我是学生，你呢？", "py": "Wǒ shì xuésheng, nǐ ne?", "en": "I'm a student. What about you?"},
+      {"zh": "我的手机呢？", "py": "Wǒ de shǒujī ne?", "en": "Where's my phone?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我喝茶，你___？", "answer": "呢", "options": ["呢", "吗", "吧", "的"], "en": "I'm having tea — what about you?"},
+      {"type": "order", "tokens": ["我", "的", "书", "呢"], "en": "Where is my book?"}
+    ]
+  },
+  {
+    "id": "g1-05", "level": 1,
+    "title": "很 + adjective — describing things",
+    "pattern": "Subject + 很 + Adjective",
+    "explanation": "Adjectives work like verbs in Chinese, so no 是 is needed: 我很忙 'I am busy'. In a plain statement 很 is normally added even when you don't mean 'very' — a bare adjective (他高) sounds like a comparison. For a stronger meaning use 非常 'extremely' or 真 'really'. Negate with 不: 不忙.",
+    "examples": [
+      {"zh": "我很忙。", "py": "Wǒ hěn máng.", "en": "I'm busy."},
+      {"zh": "今天非常热。", "py": "Jīntiān fēicháng rè.", "en": "It's extremely hot today."},
+      {"zh": "这个苹果很贵。", "py": "Zhège píngguǒ hěn guì.", "en": "This apple is expensive."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我妈妈___漂亮。", "answer": "很", "options": ["很", "是", "有", "的"], "en": "My mom is pretty."},
+      {"type": "order", "tokens": ["他的", "房间", "很", "大"], "en": "His room is big."},
+      {"type": "fill", "zh": "今天天气___好。", "answer": "很", "options": ["很", "是", "在", "吗"], "en": "The weather is nice today."}
+    ]
+  },
+  {
+    "id": "g1-06", "level": 1,
+    "title": "什么 and 谁 — what and who",
+    "pattern": "Subject + Verb + 什么 / 谁？",
+    "explanation": "Chinese question words stay in the same place as the answer: 你喝什么？ 'What are you drinking?' — 我喝茶. 谁 'who' can be the subject or the object. 什么 + noun means 'what (kind of)…': 什么书 'what book'. Use 叫 to ask names: 你叫什么名字？ Questions with a question word never take 吗.",
+    "examples": [
+      {"zh": "你叫什么名字？", "py": "Nǐ jiào shénme míngzi?", "en": "What's your name?"},
+      {"zh": "这是什么？", "py": "Zhè shì shénme?", "en": "What is this?"},
+      {"zh": "谁是你的老师？", "py": "Shéi shì nǐ de lǎoshī?", "en": "Who is your teacher?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你叫___名字？", "answer": "什么", "options": ["什么", "谁", "哪", "几"], "en": "What's your name?"},
+      {"type": "order", "tokens": ["你", "看", "什么", "书"], "en": "What book are you reading?"},
+      {"type": "fill", "zh": "___是你妈妈？", "answer": "谁", "options": ["谁", "什么", "吗", "呢"], "en": "Who is your mother?"}
+    ]
+  },
+  {
+    "id": "g1-07", "level": 1,
+    "title": "的 — possession and description",
+    "pattern": "Noun / Pronoun + 的 + Noun",
+    "explanation": "的 works like English 's: 我的书 'my book', 老师的手机 'the teacher's phone'. The owner comes first, the thing owned after 的. With family members and close groups 的 is usually dropped: 我妈妈, 我们学校. 的 can also attach a description to a noun: 很好的朋友 'a very good friend'.",
+    "examples": [
+      {"zh": "这是我的书。", "py": "Zhè shì wǒ de shū.", "en": "This is my book."},
+      {"zh": "老师的手机很新。", "py": "Lǎoshī de shǒujī hěn xīn.", "en": "The teacher's phone is new."},
+      {"zh": "他是我妈妈的朋友。", "py": "Tā shì wǒ māma de péngyou.", "en": "He is my mom's friend."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这是你___电脑吗？", "answer": "的", "options": ["的", "是", "很", "吗"], "en": "Is this your computer?"},
+      {"type": "order", "tokens": ["这", "是", "我", "的", "杯子"], "en": "This is my cup."}
+    ]
+  },
+  {
+    "id": "g1-08", "level": 1,
+    "title": "Numbers, and 二 vs 两",
+    "pattern": "两 + Measure Word + Noun",
+    "explanation": "Numbers are built logically: 十一 = 10 + 1 = 11, 二十 = 2 × 10 = 20, 九十九 = 99, 一百 = 100, 一千 = 1,000. When counting or reading out a number, 2 is 二. But before a measure word, 'two' is 两: 两个人 'two people' (not 二个人). Inside larger numbers 二 stays: 十二, 二十二.",
+    "examples": [
+      {"zh": "我有两个妹妹。", "py": "Wǒ yǒu liǎng ge mèimei.", "en": "I have two younger sisters."},
+      {"zh": "我们班有二十二个学生。", "py": "Wǒmen bān yǒu èrshí'èr ge xuésheng.", "en": "There are 22 students in our class."},
+      {"zh": "这件衣服三百块。", "py": "Zhè jiàn yīfu sānbǎi kuài.", "en": "This piece of clothing is 300 yuan."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我有___个哥哥。", "answer": "两", "options": ["两", "二", "零", "第"], "en": "I have two older brothers."},
+      {"type": "order", "tokens": ["我", "有", "两", "本", "书"], "en": "I have two books."}
+    ]
+  },
+  {
+    "id": "g1-09", "level": 1,
+    "title": "Measure words — 个, 本, 口, 件, 杯, 块",
+    "pattern": "Number + Measure Word + Noun",
+    "explanation": "A number cannot go straight before a noun; a measure word goes in between: 一个人, 三本书. 个 is the general measure word for people and many things. Others match the noun: 本 for books, 件 for clothes and matters, 杯 for cups and glasses of drinks, 口 for the number of people in a family, and 块 for money (yuan).",
+    "examples": [
+      {"zh": "我要一杯茶。", "py": "Wǒ yào yī bēi chá.", "en": "I'd like a cup of tea."},
+      {"zh": "我家有四口人。", "py": "Wǒ jiā yǒu sì kǒu rén.", "en": "There are four people in my family."},
+      {"zh": "他有三本中文书。", "py": "Tā yǒu sān běn Zhōngwén shū.", "en": "He has three Chinese books."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我想买一___衣服。", "answer": "件", "options": ["件", "本", "口", "杯"], "en": "I want to buy an item of clothing."},
+      {"type": "fill", "zh": "我家有五___人。", "answer": "口", "options": ["口", "本", "件", "杯"], "en": "There are five people in my family."},
+      {"type": "order", "tokens": ["我", "要", "两", "杯", "牛奶"], "en": "I'd like two glasses of milk."}
+    ]
+  },
+  {
+    "id": "g1-10", "level": 1,
+    "title": "这 / 那 / 哪 + measure word — this, that, which",
+    "pattern": "这 / 那 / 哪 + Measure Word + Noun",
+    "explanation": "这 'this', 那 'that' and 哪 'which' need a measure word before a noun: 这本书 'this book', 那个人 'that person', 哪件衣服？ 'which piece of clothing?'. Without a noun they can stand alone as the subject: 这是我的 'This is mine'. For plurals use 这些 / 那些 'these / those'.",
+    "examples": [
+      {"zh": "这个人是我的老师。", "py": "Zhège rén shì wǒ de lǎoshī.", "en": "This person is my teacher."},
+      {"zh": "那本书很好。", "py": "Nà běn shū hěn hǎo.", "en": "That book is good."},
+      {"zh": "你喜欢哪件衣服？", "py": "Nǐ xǐhuan nǎ jiàn yīfu?", "en": "Which piece of clothing do you like?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你要___个？", "answer": "哪", "options": ["哪", "谁", "什么", "吗"], "en": "Which one do you want?"},
+      {"type": "order", "tokens": ["这", "件", "衣服", "很", "贵"], "en": "This piece of clothing is expensive."}
+    ]
+  },
+  {
+    "id": "g1-11", "level": 1,
+    "title": "几 and 多少 — how many / how much",
+    "pattern": "几 + Measure Word + Noun？ / 多少 (+ Noun)？",
+    "explanation": "几 asks about a small number (usually under ten) and must be followed by a measure word: 你有几个妹妹？ 多少 can be used for any number, especially larger ones like prices or numbers of students, and the measure word is optional: 多少钱？ 'How much (money)?'. Like other question words, they take the place of the number and don't need 吗.",
+    "examples": [
+      {"zh": "你家有几口人？", "py": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are there in your family?"},
+      {"zh": "这个多少钱？", "py": "Zhège duōshao qián?", "en": "How much is this?"},
+      {"zh": "你们学校有多少学生？", "py": "Nǐmen xuéxiào yǒu duōshao xuésheng?", "en": "How many students does your school have?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这本书___钱？", "answer": "多少", "options": ["多少", "几", "什么", "哪"], "en": "How much is this book?"},
+      {"type": "fill", "zh": "你有___个哥哥？", "answer": "几", "options": ["几", "多", "什么", "谁"], "en": "How many older brothers do you have?"},
+      {"type": "order", "tokens": ["你", "有", "几", "本", "书"], "en": "How many books do you have?"}
+    ]
+  },
+  {
+    "id": "g1-12", "level": 1,
+    "title": "有 / 没有 — to have",
+    "pattern": "Subject + 有 / 没有 + Object",
+    "explanation": "有 means 'to have'. Its negative is always 没有 (or just 没), never 不有. To ask, use 你有…吗？ or the choice form 你有没有…？.",
+    "examples": [
+      {"zh": "我有一个哥哥。", "py": "Wǒ yǒu yī ge gēge.", "en": "I have an older brother."},
+      {"zh": "他没有手机。", "py": "Tā méiyǒu shǒujī.", "en": "He doesn't have a mobile phone."},
+      {"zh": "你有时间吗？", "py": "Nǐ yǒu shíjiān ma?", "en": "Do you have time?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我___有电脑。", "answer": "没", "options": ["没", "不", "很", "是"], "en": "I don't have a computer."},
+      {"type": "order", "tokens": ["我", "没有", "中文", "书"], "en": "I don't have any Chinese books."},
+      {"type": "fill", "zh": "你有___有时间？", "answer": "没", "options": ["没", "不", "很", "吗"], "en": "Do you have time or not?"}
+    ]
+  },
+  {
+    "id": "g1-13", "level": 1,
+    "title": "在 — to be at / in a place; 在哪儿？",
+    "pattern": "Person / Thing + 在 + Place",
+    "explanation": "As a verb, 在 says where someone or something is: 我在家 'I'm at home'. Ask 'where?' with 在哪儿？ (or 在哪里？). To give a position, add a location word after the noun: 桌子上 'on the table', 房间里 'in the room', 学校前边 'in front of the school'. Negate with 不在.",
+    "examples": [
+      {"zh": "妈妈在家。", "py": "Māma zài jiā.", "en": "Mom is at home."},
+      {"zh": "你的手机在哪儿？", "py": "Nǐ de shǒujī zài nǎr?", "en": "Where is your phone?"},
+      {"zh": "书在桌子上。", "py": "Shū zài zhuōzi shang.", "en": "The book is on the table."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "老师___学校。", "answer": "在", "options": ["在", "是", "有", "很"], "en": "The teacher is at school."},
+      {"type": "order", "tokens": ["你", "在", "哪儿"], "en": "Where are you?"},
+      {"type": "order", "tokens": ["猫", "在", "椅子", "下边"], "en": "The cat is under the chair."}
+    ]
+  },
+  {
+    "id": "g1-14", "level": 1,
+    "title": "Place + 有 — there is / there are",
+    "pattern": "Place + 有 + Thing / Person",
+    "explanation": "To say that something exists somewhere, start with the place and then use 有: 桌子上有一本书 'There is a book on the table'. Compare with 在, which starts with a known thing: 书在桌子上 'The book is on the table'. 有 introduces something new. The negative is 没有.",
+    "examples": [
+      {"zh": "桌子上有一个杯子。", "py": "Zhuōzi shang yǒu yī ge bēizi.", "en": "There's a cup on the table."},
+      {"zh": "房间里没有人。", "py": "Fángjiān li méiyǒu rén.", "en": "There's nobody in the room."},
+      {"zh": "学校前边有一个超市。", "py": "Xuéxiào qiánbian yǒu yī ge chāoshì.", "en": "There's a supermarket in front of the school."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "房间里___两个人。", "answer": "有", "options": ["有", "在", "是", "很"], "en": "There are two people in the room."},
+      {"type": "order", "tokens": ["椅子上", "有", "一只", "猫"], "en": "There's a cat on the chair."}
+    ]
+  },
+  {
+    "id": "g1-15", "level": 1,
+    "title": "在 + place + verb — doing something somewhere",
+    "pattern": "Subject + 在 + Place + Verb",
+    "explanation": "When 在 + place says where an action happens, it goes before the verb, not at the end as in English: 我在学校学习 'I study at school' (not 我学习在学校). Time words come before the place: 我晚上在家吃饭.",
+    "examples": [
+      {"zh": "我在学校学习汉语。", "py": "Wǒ zài xuéxiào xuéxí Hànyǔ.", "en": "I study Chinese at school."},
+      {"zh": "他在医院工作。", "py": "Tā zài yīyuàn gōngzuò.", "en": "He works at a hospital."},
+      {"zh": "我们晚上在家吃饭。", "py": "Wǒmen wǎnshang zài jiā chī fàn.", "en": "We eat at home in the evening."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我妈妈___公司工作。", "answer": "在", "options": ["在", "是", "有", "很"], "en": "My mom works at a company."},
+      {"type": "order", "tokens": ["他", "在", "医院", "工作"], "en": "He works at a hospital."},
+      {"type": "order", "tokens": ["我们", "在", "房间里", "看", "电视"], "en": "We're watching TV in the room."}
+    ]
+  },
+  {
+    "id": "g1-16", "level": 1,
+    "title": "Dates and days of the week",
+    "pattern": "年 + 月 + 号 + 星期",
+    "explanation": "Dates go from the biggest unit to the smallest: year, month, day, weekday. Years are read digit by digit (二零二六年), months are number + 月 (一月 = January), and days are number + 号 in speech (日 in writing). Weekdays are 星期 + number: 星期一 = Monday … 星期六 = Saturday, but Sunday is 星期天 or 星期日. Ask with 几月几号？ and 星期几？.",
+    "examples": [
+      {"zh": "今天几月几号？", "py": "Jīntiān jǐ yuè jǐ hào?", "en": "What's the date today?"},
+      {"zh": "明天是星期六。", "py": "Míngtiān shì xīngqīliù.", "en": "Tomorrow is Saturday."},
+      {"zh": "我们三月十二号去中国。", "py": "Wǒmen sān yuè shí'èr hào qù Zhōngguó.", "en": "We're going to China on March 12th."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "今天星期___？", "answer": "几", "options": ["几", "什么", "多少", "哪"], "en": "What day of the week is it today?"},
+      {"type": "order", "tokens": ["二零二六年", "十二月", "十四号"], "en": "December 14, 2026"}
+    ]
+  },
+  {
+    "id": "g1-17", "level": 1,
+    "title": "Telling the time; where time words go",
+    "pattern": "Subject + Time + Verb",
+    "explanation": "Clock time is number + 点 (o'clock) + number + 分 (minutes): 八点十分 = 8:10, 八点半 = 8:30. Ask 现在几点？ 'What time is it?'. Time words such as 今天, 晚上 or 七点 go before the verb — right after the subject or at the very start — never at the end as in English: 我七点起床 'I get up at seven'.",
+    "examples": [
+      {"zh": "现在几点？", "py": "Xiànzài jǐ diǎn?", "en": "What time is it now?"},
+      {"zh": "现在两点半。", "py": "Xiànzài liǎng diǎn bàn.", "en": "It's half past two."},
+      {"zh": "我早上七点起床。", "py": "Wǒ zǎoshang qī diǎn qǐchuáng.", "en": "I get up at seven in the morning."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "现在九___二十分。", "answer": "点", "options": ["点", "分", "半", "号"], "en": "It's 9:20 now."},
+      {"type": "order", "tokens": ["现在", "八点", "二十分"], "en": "It's 8:20 now."}
+    ]
+  },
+  {
+    "id": "g1-18", "level": 1,
+    "title": "Age — 几岁 / 多大",
+    "pattern": "Person + Number + 岁",
+    "explanation": "Age is number + 岁, usually without any verb: 我二十岁 'I'm twenty'. Ask a child 你几岁？ and an adult 你多大？ ('how old?'). 今年 'this year' is often added: 他今年三十岁.",
+    "examples": [
+      {"zh": "你几岁？", "py": "Nǐ jǐ suì?", "en": "How old are you? (to a child)"},
+      {"zh": "你今年多大？", "py": "Nǐ jīnnián duō dà?", "en": "How old are you this year?"},
+      {"zh": "我妈妈今年五十岁。", "py": "Wǒ māma jīnnián wǔshí suì.", "en": "My mom is fifty this year."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我妹妹六___。", "answer": "岁", "options": ["岁", "年", "个", "号"], "en": "My younger sister is six years old."},
+      {"type": "order", "tokens": ["你", "女儿", "几", "岁"], "en": "How old is your daughter?"}
+    ]
+  },
+  {
+    "id": "g1-19", "level": 1,
+    "title": "也 and 都 — also, all",
+    "pattern": "Subject + 也 / 都 + Verb",
+    "explanation": "也 'also, too' and 都 'all, both' are adverbs: they go after the subject and before the verb — never at the start or end of the sentence. Say 我也是学生, not 也我是学生. 都 refers back to a plural subject: 我们都喜欢茶 'We all like tea'. When both are used, the order is 也都.",
+    "examples": [
+      {"zh": "我也是学生。", "py": "Wǒ yě shì xuésheng.", "en": "I'm a student too."},
+      {"zh": "我们都喜欢猫。", "py": "Wǒmen dōu xǐhuan māo.", "en": "We all like cats."},
+      {"zh": "他们也都很忙。", "py": "Tāmen yě dōu hěn máng.", "en": "They are all busy too."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他是老师，我___是老师。", "answer": "也", "options": ["也", "都", "和", "很"], "en": "He is a teacher, and I'm a teacher too."},
+      {"type": "order", "tokens": ["我们", "都", "是", "中国人"], "en": "We are all Chinese."},
+      {"type": "fill", "zh": "我爸爸和我妈妈___喝茶。", "answer": "都", "options": ["都", "和", "很", "的"], "en": "My dad and my mom both drink tea."}
+    ]
+  },
+  {
+    "id": "g1-20", "level": 1,
+    "title": "和 — and (joining nouns)",
+    "pattern": "Noun + 和 + Noun",
+    "explanation": "和 joins nouns and pronouns: 我和你, 茶和牛奶. It does not join verbs or whole sentences — for those Chinese simply uses a comma or other words. With three or more items, 和 goes only before the last one.",
+    "examples": [
+      {"zh": "我和我妈妈去超市。", "py": "Wǒ hé wǒ māma qù chāoshì.", "en": "My mom and I are going to the supermarket."},
+      {"zh": "我喜欢猫和狗。", "py": "Wǒ xǐhuan māo hé gǒu.", "en": "I like cats and dogs."},
+      {"zh": "桌子上有苹果、包子和牛奶。", "py": "Zhuōzi shang yǒu píngguǒ, bāozi hé niúnǎi.", "en": "There are apples, buns and milk on the table."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我___他都是学生。", "answer": "和", "options": ["和", "也", "都", "很"], "en": "He and I are both students."},
+      {"type": "order", "tokens": ["我和他", "都", "是", "老师"], "en": "He and I are both teachers."}
+    ]
+  },
+  {
+    "id": "g1-21", "level": 1,
+    "title": "喜欢 — to like (things and doing things)",
+    "pattern": "Subject + 喜欢 + Noun / Verb phrase",
+    "explanation": "喜欢 can be followed by a noun (喜欢茶) or a whole verb phrase (喜欢看电影 'like watching movies') — nothing like English 'to' or '-ing' is needed. Put 很 or 非常 before it for 'really like', and 不 for 'don't like'. 爱 is stronger: 'love'.",
+    "examples": [
+      {"zh": "我喜欢猫。", "py": "Wǒ xǐhuan māo.", "en": "I like cats."},
+      {"zh": "她很喜欢唱歌。", "py": "Tā hěn xǐhuan chàng gē.", "en": "She really likes singing."},
+      {"zh": "我不喜欢喝牛奶。", "py": "Wǒ bù xǐhuan hē niúnǎi.", "en": "I don't like drinking milk."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他___喜欢看电影。", "answer": "很", "options": ["很", "是", "有", "在"], "en": "He really likes watching movies."},
+      {"type": "order", "tokens": ["我", "喜欢", "看", "中文", "书"], "en": "I like reading Chinese books."},
+      {"type": "fill", "zh": "你喜欢___什么？", "answer": "吃", "options": ["吃", "是", "很", "的"], "en": "What do you like to eat?"}
+    ]
+  },
+  {
+    "id": "g1-22", "level": 1,
+    "title": "想 — would like to",
+    "pattern": "Subject + 想 + Verb",
+    "explanation": "想 + verb expresses a wish: 我想去中国 'I'd like to go to China'. It is softer and more polite than 要. Negate with 不想 'don't want to'. 想 + a person (想妈妈) means 'to miss someone'.",
+    "examples": [
+      {"zh": "我想喝茶。", "py": "Wǒ xiǎng hē chá.", "en": "I'd like some tea."},
+      {"zh": "你想去哪儿？", "py": "Nǐ xiǎng qù nǎr?", "en": "Where would you like to go?"},
+      {"zh": "我今天不想工作。", "py": "Wǒ jīntiān bù xiǎng gōngzuò.", "en": "I don't feel like working today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我___去中国学习汉语。", "answer": "想", "options": ["想", "是", "很", "有"], "en": "I'd like to go to China to study Chinese."},
+      {"type": "order", "tokens": ["你", "想", "吃", "什么"], "en": "What would you like to eat?"}
+    ]
+  },
+  {
+    "id": "g1-23", "level": 1,
+    "title": "要 — to want; to be going to",
+    "pattern": "Subject + 要 + Noun / Verb",
+    "explanation": "要 + noun means 'want / would like' and is common when ordering or buying: 我要一杯茶. 要 + verb means 'want to' (firmer than 想) or 'be going to / need to': 我明天要上班. For 'don't want to', use 不想 — 不要 + verb usually means 'Don't (do it)!'.",
+    "examples": [
+      {"zh": "我要一杯牛奶。", "py": "Wǒ yào yī bēi niúnǎi.", "en": "I'd like a glass of milk."},
+      {"zh": "我要买一个新手机。", "py": "Wǒ yào mǎi yī ge xīn shǒujī.", "en": "I want to buy a new phone."},
+      {"zh": "明天我要上班。", "py": "Míngtiān wǒ yào shàngbān.", "en": "I have to go to work tomorrow."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你___几个包子？", "answer": "要", "options": ["要", "是", "在", "很"], "en": "How many buns do you want?"},
+      {"type": "order", "tokens": ["他", "要", "去", "医院"], "en": "He is going to the hospital."}
+    ]
+  },
+  {
+    "id": "g1-24", "level": 1,
+    "title": "会 — can (a learned skill); will",
+    "pattern": "Subject + 会 + Verb",
+    "explanation": "会 + verb means 'know how to / can' for skills that have to be learned: 我会说汉语, 他会开车. Negate with 不会. 会 can also predict what is likely to happen: 明天会下雨 'It will rain tomorrow'.",
+    "examples": [
+      {"zh": "我会说一点儿汉语。", "py": "Wǒ huì shuō yīdiǎnr Hànyǔ.", "en": "I can speak a little Chinese."},
+      {"zh": "我妈妈不会开车。", "py": "Wǒ māma bù huì kāichē.", "en": "My mom can't drive."},
+      {"zh": "明天会下雨吗？", "py": "Míngtiān huì xià yǔ ma?", "en": "Will it rain tomorrow?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你___写汉字吗？", "answer": "会", "options": ["会", "是", "很", "有"], "en": "Can you write Chinese characters?"},
+      {"type": "order", "tokens": ["他", "会", "唱", "中文歌"], "en": "He can sing Chinese songs."}
+    ]
+  },
+  {
+    "id": "g1-25", "level": 1,
+    "title": "能 and 可以 — can, may",
+    "pattern": "Subject + 能 / 可以 + Verb",
+    "explanation": "能 means 'can' when you are able to or circumstances allow it: 我今天能去 'I can go today'. 可以 means 'may / be allowed to': 我可以坐这儿吗？ 'May I sit here?'. For learned skills prefer 会. 'Cannot / must not' is usually 不能.",
+    "examples": [
+      {"zh": "我明天不能来。", "py": "Wǒ míngtiān bù néng lái.", "en": "I can't come tomorrow."},
+      {"zh": "我可以坐这儿吗？", "py": "Wǒ kěyǐ zuò zhèr ma?", "en": "May I sit here?"},
+      {"zh": "你能听见吗？", "py": "Nǐ néng tīngjiàn ma?", "en": "Can you hear (me)?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "老师，我___问一个问题吗？", "answer": "可以", "options": ["可以", "会", "是", "想"], "en": "Teacher, may I ask a question?"},
+      {"type": "order", "tokens": ["我", "可以", "看", "你的", "书", "吗"], "en": "May I look at your book?"}
+    ]
+  },
+  {
+    "id": "g1-26", "level": 1,
+    "title": "去 / 来 + place; 坐 + vehicle",
+    "pattern": "Subject + (坐 + Vehicle) + 去 / 来 + Place (+ Verb)",
+    "explanation": "去 'go' and 来 'come' take the place directly, with no word for 'to': 我去学校. 来 is movement toward the speaker, 去 away from the speaker. To add a purpose, put another verb after the place: 去超市买东西 'go to the supermarket to buy things'. The means of transport comes before 去/来: 坐飞机去中国 'go to China by plane'.",
+    "examples": [
+      {"zh": "他明天来我家。", "py": "Tā míngtiān lái wǒ jiā.", "en": "He's coming to my home tomorrow."},
+      {"zh": "我去超市买水果。", "py": "Wǒ qù chāoshì mǎi shuǐguǒ.", "en": "I'm going to the supermarket to buy fruit."},
+      {"zh": "她坐飞机去中国。", "py": "Tā zuò fēijī qù Zhōngguó.", "en": "She is going to China by plane."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我坐出租车___医院。", "answer": "去", "options": ["去", "在", "是", "有"], "en": "I'm taking a taxi to the hospital."},
+      {"type": "order", "tokens": ["妈妈", "去", "超市", "买", "苹果"], "en": "Mom is going to the supermarket to buy apples."},
+      {"type": "order", "tokens": ["我", "坐", "火车", "去", "学校"], "en": "I go to school by train."}
+    ]
+  },
+  {
+    "id": "g1-27", "level": 1,
+    "title": "怎么 + verb — how (to do something)",
+    "pattern": "Subject + 怎么 + Verb？",
+    "explanation": "怎么 directly before a verb asks about the way something is done: 这个字怎么写？ 'How do you write this character?'. 怎么去 asks about the route or means of transport. In other contexts 怎么 can also mean 'how come', e.g. 你怎么不去？ 'How come you're not going?'.",
+    "examples": [
+      {"zh": "这个字怎么读？", "py": "Zhège zì zěnme dú?", "en": "How do you read this character?"},
+      {"zh": "你怎么去学校？", "py": "Nǐ zěnme qù xuéxiào?", "en": "How do you get to school?"},
+      {"zh": "这个菜怎么做？", "py": "Zhège cài zěnme zuò?", "en": "How do you make this dish?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个汉字___写？", "answer": "怎么", "options": ["怎么", "什么", "哪儿", "几"], "en": "How do you write this Chinese character?"},
+      {"type": "order", "tokens": ["你", "怎么", "去", "医院"], "en": "How are you getting to the hospital?"}
+    ]
+  },
+  {
+    "id": "g1-28", "level": 1,
+    "title": "怎么样 — how is it? / how about…?",
+    "pattern": "Topic + 怎么样？",
+    "explanation": "怎么样 at the end of a sentence asks for an opinion or about a condition: 你的新工作怎么样？ 'How's your new job?'. After a suggestion it means 'how about it?': 我们明天去，怎么样？. Answer with an adjective phrase such as 很好 or 不太好.",
+    "examples": [
+      {"zh": "今天天气怎么样？", "py": "Jīntiān tiānqì zěnmeyàng?", "en": "What's the weather like today?"},
+      {"zh": "这个菜怎么样？", "py": "Zhège cài zěnmeyàng?", "en": "How is this dish?"},
+      {"zh": "我们晚上去看电影，怎么样？", "py": "Wǒmen wǎnshang qù kàn diànyǐng, zěnmeyàng?", "en": "How about going to see a movie tonight?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你的新老师___？", "answer": "怎么样", "options": ["怎么样", "什么", "怎么", "哪儿"], "en": "What's your new teacher like?"},
+      {"type": "order", "tokens": ["今天的", "天气", "怎么样"], "en": "How's the weather today?"}
+    ]
+  },
+  {
+    "id": "g1-29", "level": 1,
+    "title": "在 + verb — be doing (action in progress)",
+    "pattern": "Subject + 在 + Verb (+ Object)",
+    "explanation": "Put 在 before a verb to show an action is in progress: 我在吃饭 'I'm eating'. It answers the question 你在做什么？ 'What are you doing?'. The negative is 没在 + verb: 他没在看电视. Don't confuse this with 在 + place, which tells where something happens.",
+    "examples": [
+      {"zh": "你在做什么？", "py": "Nǐ zài zuò shénme?", "en": "What are you doing?"},
+      {"zh": "我在看书。", "py": "Wǒ zài kàn shū.", "en": "I'm reading."},
+      {"zh": "妈妈在做饭。", "py": "Māma zài zuò fàn.", "en": "Mom is cooking."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他___打电话。", "answer": "在", "options": ["在", "是", "有", "很"], "en": "He's on the phone."},
+      {"type": "order", "tokens": ["我们", "在", "学习", "汉语"], "en": "We're studying Chinese."}
+    ]
+  },
+  {
+    "id": "g1-30", "level": 1,
+    "title": "了 — completed action",
+    "pattern": "Subject + Verb + 了 (+ Object)",
+    "explanation": "了 after a verb shows that an action has been completed: 我买了两本书 'I bought two books'. When the object is short and plain (no number or description), 了 usually goes at the end of the sentence instead: 我吃饭了 'I've eaten'. 了 is not a past tense marker — it isn't used for past habits or states. To negate, use 没 + verb and drop 了.",
+    "examples": [
+      {"zh": "我买了两本书。", "py": "Wǒ mǎi le liǎng běn shū.", "en": "I bought two books."},
+      {"zh": "他去医院了。", "py": "Tā qù yīyuàn le.", "en": "He went to the hospital."},
+      {"zh": "你吃饭了吗？", "py": "Nǐ chī fàn le ma?", "en": "Have you eaten?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "昨天我看___一个电影。", "answer": "了", "options": ["了", "的", "吗", "在"], "en": "I watched a movie yesterday."},
+      {"type": "order", "tokens": ["我", "喝", "了", "一杯", "茶"], "en": "I drank a cup of tea."}
+    ]
+  },
+  {
+    "id": "g1-31", "level": 1,
+    "title": "没 (有) + verb — didn't / haven't",
+    "pattern": "Subject + 没 (有) + Verb",
+    "explanation": "To say an action did not happen, or hasn't happened yet, put 没 or 没有 before the verb and leave out 了: 我没吃饭 'I haven't eaten' (not 我没吃饭了). Use 不 for habits, wishes and the future (我不去 'I'm not going'), but 没 for things that didn't happen (我没去 'I didn't go'). 还没 means 'not yet'.",
+    "examples": [
+      {"zh": "我昨天没去学校。", "py": "Wǒ zuótiān méi qù xuéxiào.", "en": "I didn't go to school yesterday."},
+      {"zh": "他还没起床。", "py": "Tā hái méi qǐchuáng.", "en": "He hasn't got up yet."},
+      {"zh": "我没有看见你的手机。", "py": "Wǒ méiyǒu kànjiàn nǐ de shǒujī.", "en": "I didn't see your phone."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "昨天他___来上课。", "answer": "没", "options": ["没", "不", "了", "很"], "en": "He didn't come to class yesterday."},
+      {"type": "order", "tokens": ["我", "还", "没", "吃", "饭"], "en": "I haven't eaten yet."}
+    ]
+  },
+  {
+    "id": "g1-32", "level": 1,
+    "title": "吧 — suggestions and 'right?'",
+    "pattern": "Sentence + 吧",
+    "explanation": "吧 at the end of a sentence softens it. After 我们 + verb it makes a suggestion: 我们去吧 'Let's go'. After a statement it checks an assumption: 你是老师吧？ 'You're a teacher, right?' — the speaker expects 'yes', unlike the neutral 吗. It can also make a request sound friendly: 你坐吧 'Have a seat'.",
+    "examples": [
+      {"zh": "我们去吃饭吧。", "py": "Wǒmen qù chī fàn ba.", "en": "Let's go and eat."},
+      {"zh": "你是中国人吧？", "py": "Nǐ shì Zhōngguórén ba?", "en": "You're Chinese, right?"},
+      {"zh": "你们坐吧。", "py": "Nǐmen zuò ba.", "en": "Please have a seat."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "太晚了，我们回家___。", "answer": "吧", "options": ["吧", "吗", "呢", "的"], "en": "It's very late — let's go home."},
+      {"type": "order", "tokens": ["我们", "去", "看", "电影", "吧"], "en": "Let's go see a movie."}
+    ]
+  },
+  {
+    "id": "g1-33", "level": 1,
+    "title": "太…了 — too … / so …!",
+    "pattern": "太 + Adjective + 了",
+    "explanation": "太 + adjective + 了 can mean 'too…' (a complaint) or 'so / really…!' (an exclamation): 太贵了！ 'That's too expensive!', 太好了！ 'Great!'. In the negative, 不太 means 'not very' and normally has no 了: 不太好 'not very good'.",
+    "examples": [
+      {"zh": "这件衣服太贵了！", "py": "Zhè jiàn yīfu tài guì le!", "en": "This piece of clothing is too expensive!"},
+      {"zh": "太好了！", "py": "Tài hǎo le!", "en": "Great!"},
+      {"zh": "今天不太冷。", "py": "Jīntiān bù tài lěng.", "en": "It's not very cold today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个包子太好吃___！", "answer": "了", "options": ["了", "吗", "的", "吧"], "en": "This bun is so delicious!"},
+      {"type": "order", "tokens": ["你的", "房间", "太", "小", "了"], "en": "Your room is too small."}
+    ]
+  },
+  {
+    "id": "g1-34", "level": 1,
+    "title": "有点儿 vs 一点儿 — a little",
+    "pattern": "有点儿 + Adjective / Verb + 一点儿 + Noun",
+    "explanation": "有点儿 goes before an adjective and usually suggests something unwelcome: 今天有点儿冷 'It's a bit cold today'. 一点儿 goes after a verb (说一点儿汉语 'speak a little Chinese') or after an adjective when comparing or asking for a change: 便宜一点儿 'a bit cheaper'. Don't say 一点儿冷 for 'a bit cold'.",
+    "examples": [
+      {"zh": "我今天有点儿忙。", "py": "Wǒ jīntiān yǒudiǎnr máng.", "en": "I'm a bit busy today."},
+      {"zh": "我想喝一点儿水。", "py": "Wǒ xiǎng hē yīdiǎnr shuǐ.", "en": "I'd like to drink a little water."},
+      {"zh": "这个太贵了，有便宜一点儿的吗？", "py": "Zhège tài guì le, yǒu piányi yīdiǎnr de ma?", "en": "This is too expensive — do you have a slightly cheaper one?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个菜___贵。", "answer": "有点儿", "options": ["有点儿", "一点儿", "一些", "多少"], "en": "This dish is a little expensive."},
+      {"type": "order", "tokens": ["我", "会", "写", "一点儿", "汉字"], "en": "I can write a few Chinese characters."}
+    ]
+  }
+]

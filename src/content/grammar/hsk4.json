@@ -1,0 +1,597 @@
+[
+  {
+    "id": "g4-01",
+    "level": 4,
+    "title": "不管…都 — no matter",
+    "pattern": "不管 + question word / A还是B / A不A, (S) 都/也 + V",
+    "explanation": "不管 means 'no matter' or 'regardless of'. It must be followed by a question word, an 'A 还是 B' choice or an 'A 不 A' form, never by a plain statement. The main clause usually has 都 or 也 to show that the result stays the same. It is very common in spoken Chinese.",
+    "examples": [
+      {"zh": "不管天气怎么样，他每天都去跑步。", "py": "Bùguǎn tiānqì zěnmeyàng, tā měitiān dōu qù pǎobù.", "en": "No matter what the weather is like, he goes running every day."},
+      {"zh": "不管你去不去，我都要去。", "py": "Bùguǎn nǐ qù bu qù, wǒ dōu yào qù.", "en": "Whether you go or not, I'm going."},
+      {"zh": "不管多忙，妈妈都会给我打电话。", "py": "Bùguǎn duō máng, māma dōu huì gěi wǒ dǎ diànhuà.", "en": "No matter how busy she is, Mom always calls me."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___你什么时候来，我都在家。", "answer": "不管", "options": ["不管", "虽然", "因为", "如果"], "en": "No matter when you come, I'll be at home."},
+      {"type": "order", "tokens": ["不管", "你", "怎么说", "我都", "不会", "同意"], "en": "No matter what you say, I won't agree."}
+    ]
+  },
+  {
+    "id": "g4-02",
+    "level": 4,
+    "title": "无论…都 — regardless of",
+    "pattern": "无论 + question word / A还是B, (S) 都/也 + V",
+    "explanation": "无论 has the same meaning and structure as 不管 ('no matter'), but it sounds more formal and is common in writing. Like 不管, it needs a question word, an 'A 还是 B' choice or 'A 不 A' after it, and 都 or 也 in the main clause.",
+    "examples": [
+      {"zh": "无论遇到什么困难，我们都不能放弃。", "py": "Wúlùn yùdào shénme kùnnan, wǒmen dōu bù néng fàngqì.", "en": "No matter what difficulties we meet, we can't give up."},
+      {"zh": "无论是大人还是孩子，都喜欢这部电影。", "py": "Wúlùn shì dàrén háishi háizi, dōu xǐhuan zhè bù diànyǐng.", "en": "Adults and children alike love this film."},
+      {"zh": "无论结果怎么样，你都应该试一试。", "py": "Wúlùn jiéguǒ zěnmeyàng, nǐ dōu yīnggāi shì yi shì.", "en": "Whatever the result, you should give it a try."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "无论工作多累，他___坚持学习汉语。", "answer": "都", "options": ["都", "就", "才", "却"], "en": "No matter how tiring work is, he keeps studying Chinese."},
+      {"type": "order", "tokens": ["无论", "刮风还是下雨", "他都", "按时", "上班"], "en": "Whether it's windy or rainy, he always gets to work on time."}
+    ]
+  },
+  {
+    "id": "g4-03",
+    "level": 4,
+    "title": "即使…也 — even if",
+    "pattern": "即使 + condition, (S) 也 + V",
+    "explanation": "即使 means 'even if'. It introduces a condition, often hypothetical or extreme, and the main clause uses 也 to say the result will still happen. Compare 虽然, which talks about a real fact; 即使 usually talks about something that may or may not be true.",
+    "examples": [
+      {"zh": "即使明天下雨，我们也要去爬山。", "py": "Jíshǐ míngtiān xià yǔ, wǒmen yě yào qù pá shān.", "en": "Even if it rains tomorrow, we're still going hiking in the mountains."},
+      {"zh": "即使你不说，我也知道。", "py": "Jíshǐ nǐ bù shuō, wǒ yě zhīdào.", "en": "Even if you don't tell me, I know."},
+      {"zh": "即使工作再忙，也要注意身体。", "py": "Jíshǐ gōngzuò zài máng, yě yào zhùyì shēntǐ.", "en": "Even if work gets really busy, you need to look after your health."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___没有人帮我，我也要完成这个工作。", "answer": "即使", "options": ["即使", "因为", "所以", "只要"], "en": "Even if nobody helps me, I'll still finish this job."},
+      {"type": "order", "tokens": ["即使", "很贵", "我", "也", "要买"], "en": "Even if it's expensive, I'm going to buy it."}
+    ]
+  },
+  {
+    "id": "g4-04",
+    "level": 4,
+    "title": "既然…就 — since, now that",
+    "pattern": "既然 + accepted fact, (S) 就 + conclusion/suggestion",
+    "explanation": "既然 means 'since' or 'now that'. It introduces a fact that both speakers already accept, and the main clause (usually with 就) draws a conclusion, gives advice or makes a decision based on it. Unlike 因为, it often leads to a suggestion with 吧.",
+    "examples": [
+      {"zh": "既然你不舒服，就早点儿回家休息吧。", "py": "Jìrán nǐ bù shūfu, jiù zǎo diǎnr huí jiā xiūxi ba.", "en": "Since you're not feeling well, go home early and rest."},
+      {"zh": "既然已经决定了，就不要再改了。", "py": "Jìrán yǐjīng juédìng le, jiù bú yào zài gǎi le.", "en": "Now that it's been decided, don't change it again."},
+      {"zh": "既然大家都同意，我们就这么办。", "py": "Jìrán dàjiā dōu tóngyì, wǒmen jiù zhème bàn.", "en": "Since everyone agrees, we'll do it this way."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___你这么喜欢，就买了吧。", "answer": "既然", "options": ["既然", "即使", "不管", "虽然"], "en": "Since you like it so much, just buy it."},
+      {"type": "order", "tokens": ["既然", "来了", "就", "多", "住", "几天", "吧"], "en": "Since you're here, stay a few more days."}
+    ]
+  },
+  {
+    "id": "g4-05",
+    "level": 4,
+    "title": "只有…才 — only if",
+    "pattern": "只有 + necessary condition, (S) 才 + result",
+    "explanation": "只有…才 means 'only if' or 'only when'. The first part names the one condition that is necessary; without it, the result won't happen. Compare 只要…就 ('as long as'), where the condition is enough on its own. Don't mix them: 只有 goes with 才, 只要 goes with 就.",
+    "examples": [
+      {"zh": "只有多练习，你的汉语才能进步。", "py": "Zhǐyǒu duō liànxí, nǐ de Hànyǔ cái néng jìnbù.", "en": "Only by practising a lot will your Chinese improve."},
+      {"zh": "只有你去请他，他才会来。", "py": "Zhǐyǒu nǐ qù qǐng tā, tā cái huì lái.", "en": "He'll only come if you go and invite him."},
+      {"zh": "只有经过他同意，你才可以进去。", "py": "Zhǐyǒu jīngguò tā tóngyì, nǐ cái kěyǐ jìnqu.", "en": "You can only go in with his permission."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "只有努力学习，___能通过考试。", "answer": "才", "options": ["才", "就", "都", "也"], "en": "Only by studying hard can you pass the exam."},
+      {"type": "fill", "zh": "___认真准备，才能成功。", "answer": "只有", "options": ["只有", "只要", "虽然", "即使"], "en": "Only by preparing carefully can you succeed."},
+      {"type": "order", "tokens": ["只有", "这样", "做", "才", "能", "解决", "问题"], "en": "Only by doing it this way can we solve the problem."}
+    ]
+  },
+  {
+    "id": "g4-06",
+    "level": 4,
+    "title": "尽管…还是 — even though",
+    "pattern": "尽管 + fact, (但是/可是) S 还是/却 + V",
+    "explanation": "尽管 means 'although' or 'even though'. It is like 虽然 but slightly stronger and more formal, and it always describes a real fact. The second clause often has 但是, 可是, 还是 or 却 to show that something happens in spite of that fact.",
+    "examples": [
+      {"zh": "尽管外面很冷，他还是穿得很少。", "py": "Jǐnguǎn wàimiàn hěn lěng, tā háishi chuān de hěn shǎo.", "en": "Even though it's cold outside, he's still wearing very little."},
+      {"zh": "尽管工作很辛苦，但是她觉得很快乐。", "py": "Jǐnguǎn gōngzuò hěn xīnkǔ, dànshì tā juéde hěn kuàilè.", "en": "Although the work is hard, she feels very happy."},
+      {"zh": "尽管我们很努力，可是还是输了比赛。", "py": "Jǐnguǎn wǒmen hěn nǔlì, kěshì háishi shū le bǐsài.", "en": "Even though we tried very hard, we still lost the match."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___他病了，他还是来上班了。", "answer": "尽管", "options": ["尽管", "既然", "只有", "不管"], "en": "Even though he was ill, he still came to work."},
+      {"type": "order", "tokens": ["尽管", "下着雨", "他们", "还是", "按时", "出发了"], "en": "Even though it was raining, they still set off on time."}
+    ]
+  },
+  {
+    "id": "g4-07",
+    "level": 4,
+    "title": "不仅…还/也 — not only… but also",
+    "pattern": "S + 不仅 + A，(而且) 还/也 + B",
+    "explanation": "不仅 means 'not only'. It works like 不但 but sounds a little more formal. The second part adds something more with 而且, 还 or 也. If both clauses have the same subject, put the subject before 不仅; if the subjects are different, put 不仅 before the first subject.",
+    "examples": [
+      {"zh": "他不仅会说汉语，还会说日语。", "py": "Tā bùjǐn huì shuō Hànyǔ, hái huì shuō Rìyǔ.", "en": "He can speak not only Chinese but also Japanese."},
+      {"zh": "这家饭店的菜不仅好吃，而且很便宜。", "py": "Zhè jiā fàndiàn de cài bùjǐn hǎochī, érqiě hěn piányi.", "en": "The food at this restaurant is not only tasty but also cheap."},
+      {"zh": "不仅学生喜欢张老师，家长也很喜欢她。", "py": "Bùjǐn xuésheng xǐhuan Zhāng lǎoshī, jiāzhǎng yě hěn xǐhuan tā.", "en": "Not only do the students like Teacher Zhang, the parents like her too."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个手机不仅便宜，___很好用。", "answer": "而且", "options": ["而且", "但是", "所以", "或者"], "en": "This phone is not only cheap but also easy to use."},
+      {"type": "order", "tokens": ["他", "不仅", "自己不去", "还", "不让我去"], "en": "Not only is he not going himself, he won't let me go either."}
+    ]
+  },
+  {
+    "id": "g4-08",
+    "level": 4,
+    "title": "并且 — and also, moreover",
+    "pattern": "V1 + 并且 + V2 / Clause 1，并且 + Clause 2",
+    "explanation": "并且 means 'and (also)' or 'moreover'. It links two verbs or two clauses, adding the second action or fact to the first, and it is more formal than 而且. It is often used for two actions done by the same subject: 'did X and also did Y'.",
+    "examples": [
+      {"zh": "他通过了考试，并且拿到了第一名。", "py": "Tā tōngguò le kǎoshì, bìngqiě ná dào le dì-yī míng.", "en": "He passed the exam and came first."},
+      {"zh": "会议讨论并且通过了这个计划。", "py": "Huìyì tǎolùn bìngqiě tōngguò le zhège jìhuà.", "en": "The meeting discussed and approved the plan."},
+      {"zh": "这个工作很有意思，并且收入也不错。", "py": "Zhège gōngzuò hěn yǒu yìsi, bìngqiě shōurù yě búcuò.", "en": "This job is interesting, and the pay is good too."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "她同意了我的看法，___给了我很多建议。", "answer": "并且", "options": ["并且", "但是", "因为", "否则"], "en": "She agreed with my view and also gave me lots of advice."},
+      {"type": "order", "tokens": ["我们", "应该", "接受", "并且", "改正", "错误"], "en": "We should accept our mistakes and correct them."}
+    ]
+  },
+  {
+    "id": "g4-09",
+    "level": 4,
+    "title": "否则 — otherwise",
+    "pattern": "Clause 1 (what should happen)，否则 + (bad) result",
+    "explanation": "否则 means 'otherwise' or 'or else'. The first clause says what should be done, and 否则 introduces what will happen if it isn't. It is a little more formal than 不然, and the result clause often contains 就 or 会.",
+    "examples": [
+      {"zh": "快点儿走吧，否则就来不及了。", "py": "Kuài diǎnr zǒu ba, fǒuzé jiù lái bu jí le.", "en": "Let's hurry, otherwise we'll be too late."},
+      {"zh": "你应该提前买票，否则可能买不到。", "py": "Nǐ yīnggāi tíqián mǎi piào, fǒuzé kěnéng mǎi bu dào.", "en": "You should buy tickets in advance, or you might not get any."},
+      {"zh": "多穿点儿衣服，否则会感冒的。", "py": "Duō chuān diǎnr yīfu, fǒuzé huì gǎnmào de.", "en": "Put on more clothes, otherwise you'll catch a cold."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你最好现在就出发，___会错过飞机。", "answer": "否则", "options": ["否则", "于是", "而且", "既然"], "en": "You'd better leave right now, otherwise you'll miss your flight."},
+      {"type": "order", "tokens": ["必须", "按时", "吃药", "否则", "病", "不会", "好"], "en": "You must take your medicine on time, or you won't get better."}
+    ]
+  },
+  {
+    "id": "g4-10",
+    "level": 4,
+    "title": "甚至 — even",
+    "pattern": "…，甚至 + (S) + V / 甚至 + 连…都",
+    "explanation": "甚至 means 'even' or 'so much so that'. It introduces the most extreme item or case, to show how far something goes. It often appears together with 连…都/也, and it can come before a noun, a verb phrase or a whole clause.",
+    "examples": [
+      {"zh": "他忙得甚至没有时间吃饭。", "py": "Tā máng de shènzhì méiyǒu shíjiān chī fàn.", "en": "He's so busy that he doesn't even have time to eat."},
+      {"zh": "这个问题很简单，甚至小孩子都知道答案。", "py": "Zhège wèntí hěn jiǎndān, shènzhì xiǎo háizi dōu zhīdào dá'àn.", "en": "This question is easy — even small children know the answer."},
+      {"zh": "她会说汉语、日语，甚至还会说一点儿法语。", "py": "Tā huì shuō Hànyǔ、Rìyǔ, shènzhì hái huì shuō yìdiǎnr Fǎyǔ.", "en": "She speaks Chinese and Japanese, and even a little French."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这件事很多人都不知道，___他的妻子也不知道。", "answer": "甚至", "options": ["甚至", "否则", "于是", "既然"], "en": "Lots of people don't know about this; even his wife doesn't know."},
+      {"type": "order", "tokens": ["他每天", "工作", "十二个小时", "甚至", "更长"], "en": "He works twelve hours a day, or even longer."}
+    ]
+  },
+  {
+    "id": "g4-11",
+    "level": 4,
+    "title": "于是 — so, and then",
+    "pattern": "Event 1，于是 + (S) + event 2",
+    "explanation": "于是 means 'so' or 'and so (then)'. It links two events in a story: the second happens as a result of, or right after, the first. It is used to narrate what happened, not to give advice or requests, so don't use it with 吧 or commands.",
+    "examples": [
+      {"zh": "他看天快下雨了，于是带上了伞。", "py": "Tā kàn tiān kuài xià yǔ le, yúshì dài shang le sǎn.", "en": "He saw it was about to rain, so he took an umbrella."},
+      {"zh": "我们等了半天车也没来，于是走回家了。", "py": "Wǒmen děng le bàntiān chē yě méi lái, yúshì zǒu huí jiā le.", "en": "We waited ages and the bus still didn't come, so we walked home."},
+      {"zh": "她对中国文化很感兴趣，于是决定去北京留学。", "py": "Tā duì Zhōngguó wénhuà hěn gǎn xìngqù, yúshì juédìng qù Běijīng liúxué.", "en": "She was very interested in Chinese culture, so she decided to go to Beijing to study."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "饭店里人太多了，___我们换了一家。", "answer": "于是", "options": ["于是", "否则", "尽管", "即使"], "en": "The restaurant was too crowded, so we went to a different one."},
+      {"type": "order", "tokens": ["他", "听了", "我的建议", "于是", "改变了", "主意"], "en": "He listened to my advice, and so he changed his mind."}
+    ]
+  },
+  {
+    "id": "g4-12",
+    "level": 4,
+    "title": "由于 — due to, because of",
+    "pattern": "由于 + cause，(所以/因此) + result",
+    "explanation": "由于 means 'due to' or 'because of'. It is more formal than 因为 and is common in news, notices and writing. It can be followed by a noun phrase or a whole clause, and the result is often introduced by 所以 or 因此. Unlike 因为, 由于 normally stays in the first clause.",
+    "examples": [
+      {"zh": "由于下大雨，今天的比赛取消了。", "py": "Yóuyú xià dà yǔ, jīntiān de bǐsài qǔxiāo le.", "en": "Due to heavy rain, today's match was cancelled."},
+      {"zh": "由于工作需要，他经常出差。", "py": "Yóuyú gōngzuò xūyào, tā jīngcháng chūchāi.", "en": "Because of the needs of his job, he often travels on business."},
+      {"zh": "由于大家的努力，这次活动非常成功。", "py": "Yóuyú dàjiā de nǔlì, zhè cì huódòng fēicháng chénggōng.", "en": "Thanks to everyone's hard work, this event was a great success."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___路上堵车，他迟到了半个小时。", "answer": "由于", "options": ["由于", "于是", "否则", "甚至"], "en": "Because of a traffic jam, he was half an hour late."},
+      {"type": "order", "tokens": ["由于", "身体", "原因", "他", "没有", "参加", "比赛"], "en": "For health reasons, he didn't take part in the competition."}
+    ]
+  },
+  {
+    "id": "g4-13",
+    "level": 4,
+    "title": "随着 — along with, as",
+    "pattern": "随着 + (noun 的) change，S + 也/越来越 + change",
+    "explanation": "随着 means 'along with' or 'as (something changes)'. It introduces a change or development, often as a noun phrase like 经济的发展 or 时间的过去, and the main clause describes another change that comes with it. The main clause often contains 越来越, 也 or 慢慢.",
+    "examples": [
+      {"zh": "随着经济的发展，人们的生活越来越好。", "py": "Suízhe jīngjì de fāzhǎn, rénmen de shēnghuó yuè lái yuè hǎo.", "en": "As the economy develops, people's lives keep getting better."},
+      {"zh": "随着时间的过去，我慢慢忘了这件事。", "py": "Suízhe shíjiān de guòqù, wǒ mànmàn wàng le zhè jiàn shì.", "en": "As time went by, I slowly forgot about it."},
+      {"zh": "随着天气变冷，感冒的人越来越多。", "py": "Suízhe tiānqì biàn lěng, gǎnmào de rén yuè lái yuè duō.", "en": "As the weather gets colder, more and more people catch colds."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___科学技术的发展，我们的生活变得越来越方便。", "answer": "随着", "options": ["随着", "按照", "对于", "关于"], "en": "With the development of science and technology, our lives are becoming more and more convenient."},
+      {"type": "order", "tokens": ["随着", "孩子", "长大", "父母", "也", "慢慢", "变老了"], "en": "As the children grow up, the parents slowly grow old too."}
+    ]
+  },
+  {
+    "id": "g4-14",
+    "level": 4,
+    "title": "按照 — according to",
+    "pattern": "按照 + plan/rule/requirement + V",
+    "explanation": "按照 means 'according to' or 'in line with'. It is followed by a noun such as a plan, a rule, a requirement or someone's instructions, and shows what an action is based on. The 按照 phrase goes before the verb: at the start of the sentence or right after the subject.",
+    "examples": [
+      {"zh": "请按照老师的要求完成作业。", "py": "Qǐng ànzhào lǎoshī de yāoqiú wánchéng zuòyè.", "en": "Please complete the homework according to the teacher's requirements."},
+      {"zh": "我们按照计划，下个月出发。", "py": "Wǒmen ànzhào jìhuà, xià ge yuè chūfā.", "en": "According to the plan, we set off next month."},
+      {"zh": "按照规定，这里不能停车。", "py": "Ànzhào guīdìng, zhèlǐ bù néng tíng chē.", "en": "According to the rules, you can't park here."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我们应该___规定办事。", "answer": "按照", "options": ["按照", "随着", "作为", "通过"], "en": "We should do things according to the rules."},
+      {"type": "order", "tokens": ["请", "按照", "地图上的", "路线", "走"], "en": "Please follow the route on the map."}
+    ]
+  },
+  {
+    "id": "g4-15",
+    "level": 4,
+    "title": "通过 — through, by means of",
+    "pattern": "通过 + method/channel，S + V / S + 通过 + method + V",
+    "explanation": "As a preposition, 通过 means 'through' or 'by means of'. It introduces the method, channel or person through which a result is achieved. As a verb, 通过 also means 'to pass', as in 通过考试 'pass an exam'.",
+    "examples": [
+      {"zh": "通过这次旅行，我了解了很多中国文化。", "py": "Tōngguò zhè cì lǚxíng, wǒ liǎojiě le hěn duō Zhōngguó wénhuà.", "en": "Through this trip, I learned a lot about Chinese culture."},
+      {"zh": "我是通过朋友认识她的。", "py": "Wǒ shì tōngguò péngyou rènshi tā de.", "en": "I got to know her through a friend."},
+      {"zh": "通过努力，他终于找到了满意的工作。", "py": "Tōngguò nǔlì, tā zhōngyú zhǎo dào le mǎnyì de gōngzuò.", "en": "Through hard work, he finally found a job he's happy with."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我们是___报纸知道这个消息的。", "answer": "通过", "options": ["通过", "按照", "随着", "对于"], "en": "We found out this news through the newspaper."},
+      {"type": "order", "tokens": ["她", "是", "通过", "考试", "进入", "这家公司的"], "en": "She got into this company by passing an exam."}
+    ]
+  },
+  {
+    "id": "g4-16",
+    "level": 4,
+    "title": "作为 — as (in the role of)",
+    "pattern": "作为 + role/identity，S + V",
+    "explanation": "作为 means 'as' in the sense of 'in the role of' or 'being a …'. It introduces the identity or position from which someone acts, speaks or is judged. The phrase usually comes at the start of the sentence.",
+    "examples": [
+      {"zh": "作为学生，我们应该认真学习。", "py": "Zuòwéi xuésheng, wǒmen yīnggāi rènzhēn xuéxí.", "en": "As students, we should study hard."},
+      {"zh": "作为你的朋友，我必须告诉你真话。", "py": "Zuòwéi nǐ de péngyou, wǒ bìxū gàosu nǐ zhēnhuà.", "en": "As your friend, I have to tell you the truth."},
+      {"zh": "作为一名医生，他每天都很忙。", "py": "Zuòwéi yì míng yīshēng, tā měitiān dōu hěn máng.", "en": "As a doctor, he is busy every day."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___父母，你们应该多关心孩子。", "answer": "作为", "options": ["作为", "按照", "通过", "由于"], "en": "As parents, you should care more about your children."},
+      {"type": "order", "tokens": ["作为", "一名", "老师", "他非常", "负责"], "en": "As a teacher, he is very responsible."}
+    ]
+  },
+  {
+    "id": "g4-17",
+    "level": 4,
+    "title": "对…来说 — for (someone), as far as … is concerned",
+    "pattern": "对 + person/thing + 来说，…",
+    "explanation": "对…来说 means 'for …' or 'as far as … is concerned'. It presents a judgment from a particular person's or group's point of view. Put the person between 对 and 来说, and place the whole phrase at the start of the sentence or right after the topic.",
+    "examples": [
+      {"zh": "对我来说，学汉字比学说话难。", "py": "Duì wǒ lái shuō, xué Hànzì bǐ xué shuōhuà nán.", "en": "For me, learning characters is harder than learning to speak."},
+      {"zh": "对孩子来说，父母的爱是最重要的。", "py": "Duì háizi lái shuō, fùmǔ de ài shì zuì zhòngyào de.", "en": "For children, their parents' love is the most important thing."},
+      {"zh": "这点儿钱对他来说不算什么。", "py": "Zhè diǎnr qián duì tā lái shuō bú suàn shénme.", "en": "This bit of money is nothing to him."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "对我___，健康比钱更重要。", "answer": "来说", "options": ["来说", "以为", "认为", "觉得"], "en": "For me, health is more important than money."},
+      {"type": "order", "tokens": ["对", "外国人", "来说", "这个字很难写"], "en": "For foreigners, this character is hard to write."}
+    ]
+  },
+  {
+    "id": "g4-18",
+    "level": 4,
+    "title": "对于 — regarding, towards",
+    "pattern": "对于 + topic，S + V / S + 对于 + topic + V",
+    "explanation": "对于 means 'regarding', 'as for' or 'towards'. It introduces the thing that an opinion, attitude or action is directed at. It is similar to 对 but more formal. 对于 can usually be replaced by 对, but not the other way round: for treatment of a person, use 对 (他对我很好).",
+    "examples": [
+      {"zh": "对于这个问题，大家的看法不一样。", "py": "Duìyú zhège wèntí, dàjiā de kànfǎ bù yíyàng.", "en": "People have different views on this question."},
+      {"zh": "对于你的帮助，我非常感谢。", "py": "Duìyú nǐ de bāngzhù, wǒ fēicháng gǎnxiè.", "en": "I'm very grateful for your help."},
+      {"zh": "他对于新的工作环境还不太习惯。", "py": "Tā duìyú xīn de gōngzuò huánjìng hái bú tài xíguàn.", "en": "He's still not quite used to his new work environment."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___这件事，我没有什么意见。", "answer": "对于", "options": ["对于", "随着", "由于", "通过"], "en": "I have no objections regarding this matter."},
+      {"type": "order", "tokens": ["对于", "他的", "建议", "经理表示", "同意"], "en": "The manager agreed with his suggestion."}
+    ]
+  },
+  {
+    "id": "g4-19",
+    "level": 4,
+    "title": "在…上/下/中 — in terms of, under, in the course of",
+    "pattern": "在 + abstract noun + 上 / 下 / 中",
+    "explanation": "在…上, 在…下 and 在…中 are often used with abstract nouns, not just places. 在…上 means 'in terms of' or 'in the area of' (在学习上, 在工作上). 在…下 means 'under (some condition or help)' (在老师的帮助下). 在…中 means 'in the course of' or 'among' (在生活中).",
+    "examples": [
+      {"zh": "在老师的帮助下，我的成绩提高了很多。", "py": "Zài lǎoshī de bāngzhù xià, wǒ de chéngjì tígāo le hěn duō.", "en": "With the teacher's help, my grades improved a lot."},
+      {"zh": "他在工作上遇到了一些困难。", "py": "Tā zài gōngzuò shang yùdào le yìxiē kùnnan.", "en": "He's run into some difficulties at work."},
+      {"zh": "在生活中，我们要学会互相帮助。", "py": "Zài shēnghuó zhōng, wǒmen yào xuéhuì hùxiāng bāngzhù.", "en": "In life, we need to learn to help each other."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "在大家的支持___，我们完成了任务。", "answer": "下", "options": ["下", "上", "中", "里"], "en": "With everyone's support, we completed the task."},
+      {"type": "order", "tokens": ["这是", "我", "在", "工作", "中", "遇到的", "问题"], "en": "This is a problem I've come across in my work."}
+    ]
+  },
+  {
+    "id": "g4-20",
+    "level": 4,
+    "title": "是否 — whether (or not)",
+    "pattern": "S + 是否 + V/Adj",
+    "explanation": "是否 means 'whether (or not)'. It is a formal way of saying 是不是 or 'V 不 V', and is common in writing, notices and the news. It goes directly before the verb or adjective, and a sentence with 是否 does not take 吗.",
+    "examples": [
+      {"zh": "我不知道他是否同意。", "py": "Wǒ bù zhīdào tā shìfǒu tóngyì.", "en": "I don't know whether he agrees."},
+      {"zh": "明天是否下雨还不清楚。", "py": "Míngtiān shìfǒu xià yǔ hái bù qīngchu.", "en": "It's not clear yet whether it will rain tomorrow."},
+      {"zh": "请问您是否需要帮助？", "py": "Qǐngwèn nín shìfǒu xūyào bāngzhù?", "en": "Excuse me, do you need any help?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我们还不确定他___能来参加会议。", "answer": "是否", "options": ["是否", "否则", "于是", "甚至"], "en": "We're not sure yet whether he can come to the meeting."},
+      {"type": "order", "tokens": ["这件事", "是否", "能", "成功", "还", "很难说"], "en": "It's still hard to say whether this will succeed."}
+    ]
+  },
+  {
+    "id": "g4-21",
+    "level": 4,
+    "title": "不得不 — have no choice but to",
+    "pattern": "S + 不得不 + V",
+    "explanation": "不得不 means 'have no choice but to' or 'be forced to'. It is a double negative (literally 'cannot not'), showing that circumstances force someone to do something they may not want to do.",
+    "examples": [
+      {"zh": "因为下大雨，我们不得不取消了旅行。", "py": "Yīnwèi xià dà yǔ, wǒmen bùdébù qǔxiāo le lǚxíng.", "en": "Because of the heavy rain, we had no choice but to cancel the trip."},
+      {"zh": "时间不够了，我不得不打车去机场。", "py": "Shíjiān bú gòu le, wǒ bùdébù dǎchē qù jīchǎng.", "en": "There wasn't enough time, so I had to take a taxi to the airport."},
+      {"zh": "他生病了，不得不在家休息几天。", "py": "Tā shēngbìng le, bùdébù zài jiā xiūxi jǐ tiān.", "en": "He got sick and had to rest at home for a few days."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "钱包丢了，他___向朋友借钱。", "answer": "不得不", "options": ["不得不", "差不多", "不客气", "对不起"], "en": "He lost his wallet, so he had no choice but to borrow money from a friend."},
+      {"type": "order", "tokens": ["电梯", "坏了", "我们", "不得不", "走楼梯", "上去"], "en": "The lift was broken, so we had to take the stairs up."}
+    ]
+  },
+  {
+    "id": "g4-22",
+    "level": 4,
+    "title": "只好 — have to (no other option)",
+    "pattern": "Reason，S + 只好 + V",
+    "explanation": "只好 means 'have to' or 'can only'. It shows that, because there is no better option, someone settles for the only thing left. It is close to 不得不, but 只好 stresses accepting the only remaining choice, and it usually follows a clause that gives the reason.",
+    "examples": [
+      {"zh": "最后一班车已经走了，我只好打车回家。", "py": "Zuìhòu yì bān chē yǐjīng zǒu le, wǒ zhǐhǎo dǎchē huí jiā.", "en": "The last bus had already gone, so I had to take a taxi home."},
+      {"zh": "商店关门了，我们只好明天再来。", "py": "Shāngdiàn guānmén le, wǒmen zhǐhǎo míngtiān zài lái.", "en": "The shop was closed, so we'll have to come back tomorrow."},
+      {"zh": "没有人帮忙，他只好自己做。", "py": "Méiyǒu rén bāngmáng, tā zhǐhǎo zìjǐ zuò.", "en": "Nobody helped, so he had to do it himself."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "票都卖完了，我们___回家看电视。", "answer": "只好", "options": ["只好", "只要", "只有", "还好"], "en": "The tickets were all sold out, so we had to go home and watch TV."},
+      {"type": "order", "tokens": ["外面", "下雨了", "我们", "只好", "在家", "看书"], "en": "It was raining outside, so we had to stay in and read."}
+    ]
+  },
+  {
+    "id": "g4-23",
+    "level": 4,
+    "title": "恐怕 — I'm afraid, probably",
+    "pattern": "恐怕 + clause / S + 恐怕 + V",
+    "explanation": "恐怕 means 'I'm afraid (that)' or 'probably'. It gives the speaker's estimate, usually about something unwelcome, in a soft and polite way. It is an adverb, so it goes before the verb or at the start of the clause; it does not mean 'to be scared of' something.",
+    "examples": [
+      {"zh": "恐怕他今天不会来了。", "py": "Kǒngpà tā jīntiān bú huì lái le.", "en": "I'm afraid he won't be coming today."},
+      {"zh": "这么多工作，一天恐怕做不完。", "py": "Zhème duō gōngzuò, yì tiān kǒngpà zuò bu wán.", "en": "With this much work, I'm afraid it can't be done in one day."},
+      {"zh": "现在去恐怕来不及了。", "py": "Xiànzài qù kǒngpà lái bu jí le.", "en": "If we go now, I'm afraid it'll be too late."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "天这么黑，___要下雨了。", "answer": "恐怕", "options": ["恐怕", "难道", "竟然", "千万"], "en": "It's so dark — I'm afraid it's going to rain."},
+      {"type": "order", "tokens": ["这么晚了", "恐怕", "商店都", "关门了"], "en": "It's so late — I'm afraid the shops have all closed."}
+    ]
+  },
+  {
+    "id": "g4-24",
+    "level": 4,
+    "title": "难道…吗 — surely not? (rhetorical question)",
+    "pattern": "难道 + statement + 吗？",
+    "explanation": "难道…吗 makes a rhetorical question, like 'Don't tell me …?' or 'Surely … ?'. The speaker isn't really asking; they are showing surprise, disbelief or criticism, and the real meaning is the opposite of the question. So a negative question expresses a strong positive, and a positive one expresses a strong negative.",
+    "examples": [
+      {"zh": "难道你不知道明天有考试吗？", "py": "Nándào nǐ bù zhīdào míngtiān yǒu kǎoshì ma?", "en": "Don't tell me you don't know there's an exam tomorrow?"},
+      {"zh": "这么简单的问题，难道你不会吗？", "py": "Zhème jiǎndān de wèntí, nándào nǐ bú huì ma?", "en": "Such an easy question — surely you can do it?"},
+      {"zh": "难道我说错了吗？", "py": "Nándào wǒ shuō cuò le ma?", "en": "Did I really say something wrong? (I don't think so.)"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你天天都见他，___不认识他吗？", "answer": "难道", "options": ["难道", "恐怕", "到底", "千万"], "en": "You see him every day — don't tell me you don't know who he is?"},
+      {"type": "order", "tokens": ["难道", "你不", "想", "回家", "吗"], "en": "Surely you want to go home?"}
+    ]
+  },
+  {
+    "id": "g4-25",
+    "level": 4,
+    "title": "到底 / 究竟 — on earth, exactly (in questions)",
+    "pattern": "S + 到底/究竟 + question",
+    "explanation": "到底 and 究竟 are used in questions to press for a real answer, like 'on earth' or 'exactly' in English. 究竟 is more formal than 到底. They are used with question words or 'A 不 A' questions, not with 吗.",
+    "examples": [
+      {"zh": "你到底想说什么？", "py": "Nǐ dàodǐ xiǎng shuō shénme?", "en": "What on earth are you trying to say?"},
+      {"zh": "这件事究竟是谁做的？", "py": "Zhè jiàn shì jiūjìng shì shéi zuò de?", "en": "Who exactly did this?"},
+      {"zh": "你到底去不去？快决定吧。", "py": "Nǐ dàodǐ qù bu qù? Kuài juédìng ba.", "en": "Are you going or not? Make up your mind."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你___喜欢哪一个？", "answer": "到底", "options": ["到底", "难道", "恐怕", "甚至"], "en": "Which one do you actually like?"},
+      {"type": "fill", "zh": "这个问题的答案___是什么？", "answer": "究竟", "options": ["究竟", "竟然", "是否", "否则"], "en": "What exactly is the answer to this question?"},
+      {"type": "order", "tokens": ["你", "到底", "为什么", "不", "高兴"], "en": "Why on earth are you upset?"}
+    ]
+  },
+  {
+    "id": "g4-26",
+    "level": 4,
+    "title": "竟然 — unexpectedly, actually",
+    "pattern": "S + 竟然 + V/Adj",
+    "explanation": "竟然 means 'unexpectedly' or 'to one's surprise'. It shows that something is very different from what the speaker expected, and can express surprise, admiration or annoyance. It is an adverb, so it comes after the subject and before the verb or adjective.",
+    "examples": [
+      {"zh": "这么简单的题，他竟然做错了。", "py": "Zhème jiǎndān de tí, tā jìngrán zuò cuò le.", "en": "Such an easy question — and he actually got it wrong!"},
+      {"zh": "我没想到她竟然是你的妹妹。", "py": "Wǒ méi xiǎng dào tā jìngrán shì nǐ de mèimei.", "en": "I never thought she would turn out to be your younger sister."},
+      {"zh": "他才学了三个月汉语，竟然能看懂中文报纸了。", "py": "Tā cái xué le sān ge yuè Hànyǔ, jìngrán néng kàn dǒng Zhōngwén bàozhǐ le.", "en": "He's only studied Chinese for three months, and amazingly he can already read Chinese newspapers."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这么重要的事，你___忘了！", "answer": "竟然", "options": ["竟然", "千万", "是否", "否则"], "en": "Something this important, and you actually forgot!"},
+      {"type": "order", "tokens": ["没想到", "他", "竟然", "忘了", "我的", "名字"], "en": "I didn't expect that he would actually forget my name."}
+    ]
+  },
+  {
+    "id": "g4-27",
+    "level": 4,
+    "title": "并 + 不/没 — actually not, not at all",
+    "pattern": "S + 并 + 不/没(有) + V/Adj",
+    "explanation": "Putting 并 before 不 or 没(有) strengthens the negation: 'actually not' or 'not at all (as you might think)'. It is used to correct a mistaken idea or assumption, so it often comes after a statement of what people expect, sometimes with 其实.",
+    "examples": [
+      {"zh": "这个问题并不难，你认真想想。", "py": "Zhège wèntí bìng bù nán, nǐ rènzhēn xiǎngxiang.", "en": "This question isn't actually hard — think it over carefully."},
+      {"zh": "我并没有说过这样的话。", "py": "Wǒ bìng méiyǒu shuō guo zhèyàng de huà.", "en": "I never said anything like that."},
+      {"zh": "大家都以为他是老师，其实他并不是。", "py": "Dàjiā dōu yǐwéi tā shì lǎoshī, qíshí tā bìng bú shì.", "en": "Everyone thought he was a teacher, but actually he isn't."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这件衣服看起来很贵，其实___不贵。", "answer": "并", "options": ["并", "很", "才", "再"], "en": "This piece of clothing looks expensive, but it actually isn't."},
+      {"type": "order", "tokens": ["事情", "并", "没有", "你", "想的", "那么", "简单"], "en": "Things are not as simple as you think."}
+    ]
+  },
+  {
+    "id": "g4-28",
+    "level": 4,
+    "title": "千万 — be sure to / whatever you do, don't",
+    "pattern": "千万 + 要/别/不要 + V",
+    "explanation": "千万 is used in advice and warnings to mean 'be sure to' or 'by all means'. It most often goes with 别 or 不要 ('whatever you do, don't …'), or with 要 ('make sure you …'). It is used for urging other people, not for describing facts.",
+    "examples": [
+      {"zh": "过马路的时候千万要小心。", "py": "Guò mǎlù de shíhou qiānwàn yào xiǎoxīn.", "en": "Be very careful when you cross the road."},
+      {"zh": "这件事你千万别告诉他。", "py": "Zhè jiàn shì nǐ qiānwàn bié gàosu tā.", "en": "Whatever you do, don't tell him about this."},
+      {"zh": "明天的考试很重要，千万不要迟到。", "py": "Míngtiān de kǎoshì hěn zhòngyào, qiānwàn bú yào chídào.", "en": "Tomorrow's exam is very important — make sure you're not late."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你一个人出去，___要注意安全。", "answer": "千万", "options": ["千万", "竟然", "是否", "难道"], "en": "When you go out on your own, be sure to stay safe."},
+      {"type": "order", "tokens": ["你", "千万", "别", "把", "钥匙", "忘在家里"], "en": "Whatever you do, don't leave your keys at home."}
+    ]
+  },
+  {
+    "id": "g4-29",
+    "level": 4,
+    "title": "A 不如 B — A is not as good as B",
+    "pattern": "A + 不如 + B (+ Adj) / S + 不如 + V (might as well)",
+    "explanation": "A 不如 B means 'A is not as good as B'; with an adjective after it, it means 'A is not as … as B'. It is a common alternative to 没有…那么. 不如 + verb can also make a suggestion: 'we might as well …' or 'it would be better to …'.",
+    "examples": [
+      {"zh": "我的汉语不如他的好。", "py": "Wǒ de Hànyǔ bùrú tā de hǎo.", "en": "My Chinese isn't as good as his."},
+      {"zh": "今天不如昨天冷。", "py": "Jīntiān bùrú zuótiān lěng.", "en": "Today isn't as cold as yesterday."},
+      {"zh": "坐公共汽车太慢了，我们不如打车去吧。", "py": "Zuò gōnggòng qìchē tài màn le, wǒmen bùrú dǎchē qù ba.", "en": "The bus is too slow — we might as well take a taxi."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这家饭馆的菜___那家好吃。", "answer": "不如", "options": ["不如", "比较", "一样", "越来越"], "en": "The food at this restaurant isn't as good as at that one."},
+      {"type": "order", "tokens": ["时间", "不早了", "我们", "不如", "打车", "去吧"], "en": "It's getting late — we might as well take a taxi."}
+    ]
+  },
+  {
+    "id": "g4-30",
+    "level": 4,
+    "title": "却 — but, yet",
+    "pattern": "…，S + 却 + V/Adj",
+    "explanation": "却 means 'but' or 'yet', marking something contrary to what you'd expect. Unlike 但是 and 可是, 却 is an adverb: it must come after the subject and before the verb, never at the start of a clause. It can also be used together with 但是 or 可是.",
+    "examples": [
+      {"zh": "他很有钱，却一点儿也不快乐。", "py": "Tā hěn yǒu qián, què yìdiǎnr yě bú kuàilè.", "en": "He's very rich, yet he isn't happy at all."},
+      {"zh": "我给他打了好几次电话，他却一直没接。", "py": "Wǒ gěi tā dǎ le hǎo jǐ cì diànhuà, tā què yìzhí méi jiē.", "en": "I called him several times, but he never answered."},
+      {"zh": "大家都去了，你却不去，为什么？", "py": "Dàjiā dōu qù le, nǐ què bú qù, wèi shénme?", "en": "Everyone else went, but you're not going — why?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "春天来了，天气___还很冷。", "answer": "却", "options": ["却", "但是", "可是", "虽然"], "en": "Spring has come, but it's still cold."},
+      {"type": "order", "tokens": ["他", "说", "要来", "却", "没有", "来"], "en": "He said he would come, but he didn't."}
+    ]
+  },
+  {
+    "id": "g4-31",
+    "level": 4,
+    "title": "再…也 — no matter how …, still",
+    "pattern": "(S) 再 + Adj/V，(S) 也 + V",
+    "explanation": "再 + adjective or verb …, 也 … means 'no matter how …, still …' or 'however … '. It pushes a situation to an extreme and says the result will not change. The meaning is close to 不管多… or 即使…也.",
+    "examples": [
+      {"zh": "再忙也要吃早饭。", "py": "Zài máng yě yào chī zǎofàn.", "en": "No matter how busy you are, you should eat breakfast."},
+      {"zh": "这件衣服再便宜我也不买。", "py": "Zhè jiàn yīfu zài piányi wǒ yě bù mǎi.", "en": "However cheap this piece of clothing is, I'm not buying it."},
+      {"zh": "你再说一百遍，他也不会听的。", "py": "Nǐ zài shuō yìbǎi biàn, tā yě bú huì tīng de.", "en": "Even if you say it a hundred more times, he won't listen."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "问题___难，我们也要想办法解决。", "answer": "再", "options": ["再", "又", "才", "就"], "en": "However hard the problem is, we have to find a way to solve it."},
+      {"type": "order", "tokens": ["路", "再", "远", "我", "也", "要去"], "en": "However far it is, I still want to go."}
+    ]
+  },
+  {
+    "id": "g4-32",
+    "level": 4,
+    "title": "V来V去 — back and forth, over and over",
+    "pattern": "V + 来 + V + 去",
+    "explanation": "V来V去 describes an action repeated again and again, or movement back and forth: 走来走去 'walk back and forth', 想来想去 'think it over and over'. It is often followed by a clause giving the result, or saying there was no result.",
+    "examples": [
+      {"zh": "他在房间里走来走去，很着急。", "py": "Tā zài fángjiān lǐ zǒu lái zǒu qù, hěn zháojí.", "en": "He paced back and forth in the room, very anxious."},
+      {"zh": "我想来想去，还是决定不去了。", "py": "Wǒ xiǎng lái xiǎng qù, háishi juédìng bú qù le.", "en": "I thought it over and over, and in the end decided not to go."},
+      {"zh": "我们找来找去，也没找到钥匙。", "py": "Wǒmen zhǎo lái zhǎo qù, yě méi zhǎo dào yàoshi.", "en": "We searched everywhere but still couldn't find the key."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "孩子们在公园里跑来___去，玩得很开心。", "answer": "跑", "options": ["跑", "看", "说", "吃"], "en": "The children ran around in the park, having a great time."},
+      {"type": "order", "tokens": ["她", "选来选去", "最后", "买了", "那件", "红色的"], "en": "She went back and forth choosing, and in the end bought the red one."}
+    ]
+  },
+  {
+    "id": "g4-33",
+    "level": 4,
+    "title": "V起来 — seems, when you … it (evaluation)",
+    "pattern": "S + 看/听/吃/说/做 + 起来 + judgment",
+    "explanation": "起来 after verbs like 看, 听, 吃, 说 or 做 can introduce an evaluation: 'when you look at / do it, it seems …'. 看起来 means 'looks', 听起来 'sounds', 吃起来 'tastes'. A well-known saying is 说起来容易，做起来难 'easier said than done'.",
+    "examples": [
+      {"zh": "这个菜看起来很好吃。", "py": "Zhège cài kàn qǐlai hěn hǎochī.", "en": "This dish looks delicious."},
+      {"zh": "你的主意听起来不错。", "py": "Nǐ de zhǔyi tīng qǐlai búcuò.", "en": "Your idea sounds good."},
+      {"zh": "这件事说起来容易，做起来难。", "py": "Zhè jiàn shì shuō qǐlai róngyì, zuò qǐlai nán.", "en": "This is easier said than done."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他看___很年轻，其实已经五十岁了。", "answer": "起来", "options": ["起来", "下去", "出来", "过去"], "en": "He looks very young, but he's actually already fifty."},
+      {"type": "order", "tokens": ["这种", "水果", "吃起来", "有点儿", "酸"], "en": "This kind of fruit tastes a bit sour."}
+    ]
+  },
+  {
+    "id": "g4-34",
+    "level": 4,
+    "title": "V下去 / V下来 — keep going / settle, remain",
+    "pattern": "V + 下去 (continue from now on) / V + 下来 (continue up to now; come to rest)",
+    "explanation": "Besides showing direction, 下去 after a verb means 'keep on doing' from now into the future: 说下去 'go on talking', 坚持下去 'keep it up'. 下来 shows that something has lasted up to now, stays fixed, or calms down: 坚持下来 'stuck with it', 留下来 'stay behind', 安静下来 'quiet down', 停下来 'come to a stop'.",
+    "examples": [
+      {"zh": "请你说下去，我们都在听。", "py": "Qǐng nǐ shuō xiàqu, wǒmen dōu zài tīng.", "en": "Please go on, we're all listening."},
+      {"zh": "学汉语很难，但是一定要坚持下去。", "py": "Xué Hànyǔ hěn nán, dànshì yídìng yào jiānchí xiàqu.", "en": "Learning Chinese is hard, but you must keep at it."},
+      {"zh": "老师进来以后，教室里马上安静下来了。", "py": "Lǎoshī jìnlai yǐhòu, jiàoshì lǐ mǎshàng ānjìng xiàlai le.", "en": "When the teacher came in, the classroom immediately quietened down."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个工作太累了，我真的不想干___了。", "answer": "下去", "options": ["下去", "下来", "起来", "出来"], "en": "This job is too exhausting; I really don't want to keep doing it."},
+      {"type": "fill", "zh": "车慢慢停了___。", "answer": "下来", "options": ["下来", "下去", "起来", "过去"], "en": "The car slowly came to a stop."},
+      {"type": "order", "tokens": ["他", "决定", "在", "北京", "留下来"], "en": "He decided to stay on in Beijing."}
+    ]
+  },
+  {
+    "id": "g4-35",
+    "level": 4,
+    "title": "使 — to make, to cause",
+    "pattern": "A + 使 + B + V/Adj",
+    "explanation": "使 means 'to make' or 'to cause': A 使 B + verb/adjective means A causes B to feel, become or do something. It is more formal than 让 and is mostly used for results and feelings, not for giving permission or orders. The subject is usually an event or a thing rather than a person giving a command.",
+    "examples": [
+      {"zh": "这个消息使大家非常高兴。", "py": "Zhège xiāoxi shǐ dàjiā fēicháng gāoxìng.", "en": "This news made everyone very happy."},
+      {"zh": "运动可以使人身体健康。", "py": "Yùndòng kěyǐ shǐ rén shēntǐ jiànkāng.", "en": "Exercise can keep people healthy."},
+      {"zh": "他的话使我明白了很多道理。", "py": "Tā de huà shǐ wǒ míngbai le hěn duō dàolǐ.", "en": "What he said helped me understand a great deal."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这次失败___他变得更加努力。", "answer": "使", "options": ["使", "被", "把", "给"], "en": "This failure made him work even harder."},
+      {"type": "order", "tokens": ["读书", "使", "我们", "变得", "更加", "聪明"], "en": "Reading makes us smarter."}
+    ]
+  },
+  {
+    "id": "g4-36",
+    "level": 4,
+    "title": "叫 / 让 passive — was … by",
+    "pattern": "Receiver + 叫/让 + agent + V + other element",
+    "explanation": "In spoken Chinese, 叫 and 让 can mark the passive just like 被: 'X was … by Y'. Unlike 被, the agent after 叫 or 让 cannot be left out (you can say 被拿走了, but not 叫拿走了). The verb normally has something after it, such as 了 or a complement, and the event is often something unpleasant.",
+    "examples": [
+      {"zh": "我的自行车叫人骑走了。", "py": "Wǒ de zìxíngchē jiào rén qí zǒu le.", "en": "My bike was ridden off by someone."},
+      {"zh": "蛋糕让弟弟吃完了。", "py": "Dàngāo ràng dìdi chī wán le.", "en": "The cake was all eaten by my little brother."},
+      {"zh": "我的手机让孩子弄坏了。", "py": "Wǒ de shǒujī ràng háizi nòng huài le.", "en": "My phone was broken by the kids."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "杯子___猫打破了。", "answer": "让", "options": ["让", "把", "对", "往"], "en": "The cup was broken by the cat."},
+      {"type": "order", "tokens": ["我的", "书", "叫", "朋友", "借走了"], "en": "My book was borrowed by a friend."}
+    ]
+  },
+  {
+    "id": "g4-37",
+    "level": 4,
+    "title": "原来 — so it turns out",
+    "pattern": "…，原来 + (discovered fact)",
+    "explanation": "原来 can express a sudden realisation: 'so that's why' or 'it turns out that …'. The speaker has just found out the true situation, which often explains something strange. 原来 also means 'originally' or 'formerly', as in 他原来是老师 'he used to be a teacher'.",
+    "examples": [
+      {"zh": "原来是你啊！我还以为是谁呢。", "py": "Yuánlái shì nǐ a! Wǒ hái yǐwéi shì shéi ne.", "en": "Oh, it's you! I was wondering who it was."},
+      {"zh": "他今天没来，原来是病了。", "py": "Tā jīntiān méi lái, yuánlái shì bìng le.", "en": "He didn't come today — it turns out he was ill."},
+      {"zh": "我找了半天，原来钥匙在桌子上。", "py": "Wǒ zhǎo le bàntiān, yuánlái yàoshi zài zhuōzi shang.", "en": "I looked for ages, and it turns out the key was on the table."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "外面这么热闹，___今天是节日。", "answer": "原来", "options": ["原来", "否则", "于是", "千万"], "en": "It's so lively outside — so today is a holiday!"},
+      {"type": "order", "tokens": ["我说", "怎么", "这么", "冷", "原来", "下雪了"], "en": "No wonder it's so cold — it's snowing!"}
+    ]
+  }
+]

@@ -1,0 +1,1455 @@
+[
+  {
+    "id": "g2-01",
+    "level": 2,
+    "title": "过 — have (ever) done: experience",
+    "pattern": "Subject + Verb + 过 (+ Object)",
+    "explanation": "过 right after a verb says that something has happened at least once before, as an experience: 我去过中国 'I have been to China'. The negative is 没 + verb + 过: 我没吃过 'I've never eaten it' (keep 过, no 不). Ask with …过…吗？. Unlike 了, which reports that a specific action was completed, 过 talks about life experience.",
+    "examples": [
+      {
+        "zh": "我去过中国。",
+        "py": "Wǒ qù guo Zhōngguó.",
+        "en": "I've been to China."
+      },
+      {
+        "zh": "你喝过中国茶吗？",
+        "py": "Nǐ hē guo Zhōngguó chá ma?",
+        "en": "Have you ever had Chinese tea?"
+      },
+      {
+        "zh": "我没看过这个电影。",
+        "py": "Wǒ méi kàn guo zhège diànyǐng.",
+        "en": "I haven't seen this movie."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你坐___飞机吗？",
+        "answer": "过",
+        "options": [
+          "过",
+          "着",
+          "得",
+          "的"
+        ],
+        "en": "Have you ever been on a plane?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "没",
+          "学过",
+          "汉语"
+        ],
+        "en": "He has never studied Chinese."
+      }
+    ]
+  },
+  {
+    "id": "g2-02",
+    "level": 2,
+    "title": "次 — number of times",
+    "pattern": "Verb + 过 / 了 + Number + 次 (+ Object)",
+    "explanation": "次 counts how many times an action happens. Number + 次 comes after the verb (and after 过 or 了): 我去过两次 'I've been there twice'. A thing or place object usually follows 次 (去过两次中国), but a pronoun comes before it: 我见过他一次 'I've met him once'. For frequency, put the time period first: 一个星期两次 'twice a week'.",
+    "examples": [
+      {
+        "zh": "我去过两次中国。",
+        "py": "Wǒ qù guo liǎng cì Zhōngguó.",
+        "en": "I've been to China twice."
+      },
+      {
+        "zh": "这个电影我看了三次。",
+        "py": "Zhège diànyǐng wǒ kàn le sān cì.",
+        "en": "I've watched this movie three times."
+      },
+      {
+        "zh": "他一个星期打两次篮球。",
+        "py": "Tā yī ge xīngqī dǎ liǎng cì lánqiú.",
+        "en": "He plays basketball twice a week."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我去过三___那个饭馆。",
+        "answer": "次",
+        "options": [
+          "次",
+          "个",
+          "本",
+          "过"
+        ],
+        "en": "I've been to that restaurant three times."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "见过",
+          "他",
+          "一次"
+        ],
+        "en": "I've met him once.",
+        "accept": [
+          [
+            "我",
+            "见过",
+            "一次",
+            "他"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "g2-03",
+    "level": 2,
+    "title": "了 at the end — a change of situation",
+    "pattern": "Sentence + 了",
+    "explanation": "了 at the end of a sentence can signal a new situation or a change: 下雨了 'It's (started) raining', 我二十岁了 'I'm twenty now'. With 不 it means 'not any more' or a change of plan: 我不去了 'I'm not going after all'. This is different from 了 right after a verb, which reports a completed action.",
+    "examples": [
+      {
+        "zh": "下雨了。",
+        "py": "Xià yǔ le.",
+        "en": "It's started raining."
+      },
+      {
+        "zh": "天冷了。",
+        "py": "Tiān lěng le.",
+        "en": "It's getting cold."
+      },
+      {
+        "zh": "我不喝咖啡了。",
+        "py": "Wǒ bù hē kāfēi le.",
+        "en": "I don't drink coffee anymore."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我妹妹今年十岁___。",
+        "answer": "了",
+        "options": [
+          "了",
+          "过",
+          "着",
+          "的"
+        ],
+        "en": "My younger sister is ten now."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "是",
+          "大学生",
+          "了"
+        ],
+        "en": "I'm a university student now."
+      }
+    ]
+  },
+  {
+    "id": "g2-04",
+    "level": 2,
+    "title": "已经…了 — already",
+    "pattern": "Subject + 已经 + Verb / Adjective + 了",
+    "explanation": "已经 'already' goes before the verb and is almost always paired with 了 at the end: 他已经走了 'He has already left'. It also works with adjectives and times: 已经很晚了 'It's already late', 已经十点了 'It's already ten o'clock'. The opposite, 'not yet', is 还没.",
+    "examples": [
+      {
+        "zh": "他已经走了。",
+        "py": "Tā yǐjīng zǒu le.",
+        "en": "He has already left."
+      },
+      {
+        "zh": "已经十一点了，我们睡觉吧。",
+        "py": "Yǐjīng shíyī diǎn le, wǒmen shuìjiào ba.",
+        "en": "It's already eleven — let's go to bed."
+      },
+      {
+        "zh": "我已经吃过饭了。",
+        "py": "Wǒ yǐjīng chī guo fàn le.",
+        "en": "I've already eaten."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我___准备好了。",
+        "answer": "已经",
+        "options": [
+          "已经",
+          "一起",
+          "不",
+          "经常"
+        ],
+        "en": "I'm already ready."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "电影",
+          "已经",
+          "开始",
+          "了"
+        ],
+        "en": "The movie has already started."
+      }
+    ]
+  },
+  {
+    "id": "g2-05",
+    "level": 2,
+    "title": "(快)要…了 — about to happen",
+    "pattern": "(快)要 + Verb + 了",
+    "explanation": "要…了, 快要…了 and 快…了 all say that something is about to happen: 要下雨了 'It's going to rain'. 快…了 can also take a time or number: 快十二点了 'It's almost twelve'. Don't combine 快要 with a specific time word like 明天 — use 就要…了 instead: 明天就要考试了.",
+    "examples": [
+      {
+        "zh": "要下雨了。",
+        "py": "Yào xià yǔ le.",
+        "en": "It's going to rain."
+      },
+      {
+        "zh": "火车快要开了。",
+        "py": "Huǒchē kuàiyào kāi le.",
+        "en": "The train is about to leave."
+      },
+      {
+        "zh": "快十二点了。",
+        "py": "Kuài shí'èr diǎn le.",
+        "en": "It's almost twelve o'clock."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "他们快要考试___。",
+        "answer": "了",
+        "options": [
+          "了",
+          "过",
+          "着",
+          "的"
+        ],
+        "en": "They're about to take an exam."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "快要",
+          "到",
+          "机场",
+          "了"
+        ],
+        "en": "I'm almost at the airport."
+      }
+    ]
+  },
+  {
+    "id": "g2-06",
+    "level": 2,
+    "title": "正在…呢 — right in the middle of doing",
+    "pattern": "Subject + 正在 / 正 + Verb (+ Object) + 呢",
+    "explanation": "正在 + verb stresses that an action is going on at this very moment, and 呢 is often added at the end: 我正在吃饭呢 'I'm in the middle of eating'. 正 alone also works: 他正看书呢. It's often used to say what was going on when something else happened: 你打电话的时候，我正在洗衣服.",
+    "examples": [
+      {
+        "zh": "我正在开车呢。",
+        "py": "Wǒ zhèngzài kāichē ne.",
+        "en": "I'm driving right now."
+      },
+      {
+        "zh": "她正在打电话呢。",
+        "py": "Tā zhèngzài dǎ diànhuà ne.",
+        "en": "She's on the phone right now."
+      },
+      {
+        "zh": "你打电话的时候，我正在洗衣服。",
+        "py": "Nǐ dǎ diànhuà de shíhou, wǒ zhèngzài xǐ yīfu.",
+        "en": "When you called, I was washing clothes."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "别说话，孩子们___睡觉呢。",
+        "answer": "正在",
+        "options": [
+          "正在",
+          "已经",
+          "快要",
+          "一起"
+        ],
+        "en": "Don't talk — the children are sleeping."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他们",
+          "正在",
+          "上课",
+          "呢"
+        ],
+        "en": "They're in class right now."
+      }
+    ]
+  },
+  {
+    "id": "g2-07",
+    "level": 2,
+    "title": "着 — a continuing state",
+    "pattern": "Verb + 着",
+    "explanation": "着 after a verb describes a state that continues, rather than an action: 门开着 'The door is open', 她穿着一件红色的衣服 'She's wearing a red top'. It can also describe the manner of a second action: 坐着说话 'talk sitting down'. Negate with 没 + verb + 着. For an action in progress ('I'm eating'), use 在 / 正在 instead.",
+    "examples": [
+      {
+        "zh": "门开着。",
+        "py": "Mén kāi zhe.",
+        "en": "The door is open."
+      },
+      {
+        "zh": "她穿着一件红色的衣服。",
+        "py": "Tā chuān zhe yī jiàn hóngsè de yīfu.",
+        "en": "She's wearing a red top."
+      },
+      {
+        "zh": "我们坐着说话吧。",
+        "py": "Wǒmen zuò zhe shuōhuà ba.",
+        "en": "Let's sit down and talk."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "门开___呢。",
+        "answer": "着",
+        "options": [
+          "着",
+          "过",
+          "得",
+          "完"
+        ],
+        "en": "The door is open."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "穿着",
+          "黑色的",
+          "衣服"
+        ],
+        "en": "He's wearing black clothes."
+      }
+    ]
+  },
+  {
+    "id": "g2-08",
+    "level": 2,
+    "title": "Verb + 一下 — do something briefly",
+    "pattern": "Verb + 一下 (+ Object)",
+    "explanation": "一下 after a verb makes the action short, casual or polite: 看一下 'take a look', 等一下 'wait a moment'. It's very common in requests and offers. An object goes after 一下: 我想问一下… 'I'd like to ask…'.",
+    "examples": [
+      {
+        "zh": "请等一下。",
+        "py": "Qǐng děng yīxià.",
+        "en": "Please wait a moment."
+      },
+      {
+        "zh": "我来介绍一下，这是我的同学。",
+        "py": "Wǒ lái jièshào yīxià, zhè shì wǒ de tóngxué.",
+        "en": "Let me introduce — this is my classmate."
+      },
+      {
+        "zh": "你看一下这本书。",
+        "py": "Nǐ kàn yīxià zhè běn shū.",
+        "en": "Have a look at this book."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我可以看___你的书吗？",
+        "answer": "一下",
+        "options": [
+          "一下",
+          "一点儿",
+          "一起",
+          "一样"
+        ],
+        "en": "May I have a look at your book?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "请",
+          "你",
+          "等",
+          "一下"
+        ],
+        "en": "Please wait a moment."
+      }
+    ]
+  },
+  {
+    "id": "g2-09",
+    "level": 2,
+    "title": "Verb reduplication — 看看, 休息休息",
+    "pattern": "Verb + Verb / AB + AB",
+    "explanation": "Repeating a verb softens it in the same way as 一下: 'have a little go at it'. A one-syllable verb is simply doubled: 看看, 走走 (also 看一看). A two-syllable verb repeats as a whole unit: 休息休息, 介绍介绍 — never 休休息息. Reduplicated verbs suit relaxed suggestions and requests.",
+    "examples": [
+      {
+        "zh": "你看看这件衣服。",
+        "py": "Nǐ kànkan zhè jiàn yīfu.",
+        "en": "Take a look at this piece of clothing."
+      },
+      {
+        "zh": "我们休息休息吧。",
+        "py": "Wǒmen xiūxi xiūxi ba.",
+        "en": "Let's rest a bit."
+      },
+      {
+        "zh": "我想去外面走走。",
+        "py": "Wǒ xiǎng qù wàimiàn zǒuzou.",
+        "en": "I'd like to go out for a little walk."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你累了，___吧。",
+        "answer": "休息休息",
+        "options": [
+          "休息休息",
+          "休休息息",
+          "休休息",
+          "休息息"
+        ],
+        "en": "You're tired — get some rest."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我们",
+          "去",
+          "外面",
+          "走走",
+          "吧"
+        ],
+        "en": "Let's go out for a little walk."
+      }
+    ]
+  },
+  {
+    "id": "g2-10",
+    "level": 2,
+    "title": "比 — comparisons (A is more … than B)",
+    "pattern": "A + 比 + B + Adjective (+ 一点儿 / 多了)",
+    "explanation": "A 比 B + adjective means 'A is more … than B': 他比我高 'He is taller than me'. Don't put 很 or 非常 before the adjective (not 他比我很高); to show how big the difference is, add 一点儿 'a bit' or 多了 'much' after it. The negative is A 没有 B (那么) + adjective: 我没有他那么高 'I'm not as tall as him'.",
+    "examples": [
+      {
+        "zh": "哥哥比我高。",
+        "py": "Gēge bǐ wǒ gāo.",
+        "en": "My older brother is taller than me."
+      },
+      {
+        "zh": "今天比昨天冷多了。",
+        "py": "Jīntiān bǐ zuótiān lěng duō le.",
+        "en": "Today is much colder than yesterday."
+      },
+      {
+        "zh": "这个房间没有那个房间那么大。",
+        "py": "Zhège fángjiān méiyǒu nàge fángjiān nàme dà.",
+        "en": "This room isn't as big as that one."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "这件衣服___那件贵。",
+        "answer": "比",
+        "options": [
+          "比",
+          "跟",
+          "很",
+          "对"
+        ],
+        "en": "This piece of clothing is more expensive than that one."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "飞机",
+          "比",
+          "火车",
+          "快多了"
+        ],
+        "en": "Planes are much faster than trains."
+      },
+      {
+        "type": "fill",
+        "zh": "我没有他___高。",
+        "answer": "那么",
+        "options": [
+          "那么",
+          "比",
+          "很",
+          "最"
+        ],
+        "en": "I'm not as tall as him."
+      }
+    ]
+  },
+  {
+    "id": "g2-11",
+    "level": 2,
+    "title": "跟…一样 — the same as",
+    "pattern": "A + 跟 + B + 一样 (+ Adjective)",
+    "explanation": "A 跟 B 一样 means 'A is the same as B'; add an adjective to say in what way: 我跟你一样高 'I'm as tall as you'. The negative is A 跟 B 不一样 'A is different from B'. To ask, add 吗: …一样吗？.",
+    "examples": [
+      {
+        "zh": "我的手机跟你的一样。",
+        "py": "Wǒ de shǒujī gēn nǐ de yīyàng.",
+        "en": "My phone is the same as yours."
+      },
+      {
+        "zh": "妹妹跟妈妈一样漂亮。",
+        "py": "Mèimei gēn māma yīyàng piàoliang.",
+        "en": "My younger sister is as pretty as my mom."
+      },
+      {
+        "zh": "这个字跟那个字不一样。",
+        "py": "Zhège zì gēn nàge zì bù yīyàng.",
+        "en": "This character is different from that one."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "今天的天气跟昨天___。",
+        "answer": "一样",
+        "options": [
+          "一样",
+          "一起",
+          "一下",
+          "一点儿"
+        ],
+        "en": "Today's weather is the same as yesterday's."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "这本书",
+          "跟",
+          "那本",
+          "不一样"
+        ],
+        "en": "This book is different from that one."
+      }
+    ]
+  },
+  {
+    "id": "g2-12",
+    "level": 2,
+    "title": "最 — the most (superlative)",
+    "pattern": "最 + Adjective / Verb",
+    "explanation": "最 before an adjective, or a verb like 喜欢, means 'the most': 最大 'biggest', 我最喜欢红色 'I like red best'. The group being compared usually comes first: 我们家，爸爸最忙 'In our family, Dad is the busiest'. Before a noun, add 的: 最大的教室 'the biggest classroom'.",
+    "examples": [
+      {
+        "zh": "我最喜欢踢足球。",
+        "py": "Wǒ zuì xǐhuan tī zúqiú.",
+        "en": "Playing football is what I like most."
+      },
+      {
+        "zh": "这是我们学校最大的教室。",
+        "py": "Zhè shì wǒmen xuéxiào zuì dà de jiàoshì.",
+        "en": "This is the biggest classroom in our school."
+      },
+      {
+        "zh": "我们家，爸爸最忙。",
+        "py": "Wǒmen jiā, bàba zuì máng.",
+        "en": "In our family, Dad is the busiest."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你___喜欢什么颜色？",
+        "answer": "最",
+        "options": [
+          "最",
+          "比",
+          "跟",
+          "太"
+        ],
+        "en": "What color do you like best?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "这个",
+          "菜",
+          "最",
+          "好吃"
+        ],
+        "en": "This dish is the most delicious."
+      }
+    ]
+  },
+  {
+    "id": "g2-13",
+    "level": 2,
+    "title": "得 — describing how an action is done",
+    "pattern": "Verb + 得 + (很) Adjective",
+    "explanation": "To comment on how well, how fast, etc. someone does something, put 得 after the verb and an adjective phrase after 得: 他跑得很快 'He runs fast'. If there's an object, repeat the verb (他说汉语说得很好) or put the object first (他汉语说得很好). Make the adjective negative, not the verb: 我唱得不好.",
+    "examples": [
+      {
+        "zh": "他跑得很快。",
+        "py": "Tā pǎo de hěn kuài.",
+        "en": "He runs fast."
+      },
+      {
+        "zh": "你汉语说得非常好。",
+        "py": "Nǐ Hànyǔ shuō de fēicháng hǎo.",
+        "en": "You speak Chinese really well."
+      },
+      {
+        "zh": "我今天起得很晚。",
+        "py": "Wǒ jīntiān qǐ de hěn wǎn.",
+        "en": "I got up late today."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "她唱歌唱___很好听。",
+        "answer": "得",
+        "options": [
+          "得",
+          "的",
+          "地",
+          "着"
+        ],
+        "en": "She sings beautifully."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "写",
+          "字",
+          "写得",
+          "很",
+          "好"
+        ],
+        "en": "He writes characters well."
+      }
+    ]
+  },
+  {
+    "id": "g2-14",
+    "level": 2,
+    "title": "是…的 — stressing when, where or how",
+    "pattern": "Subject + 是 + Time / Place / Manner + Verb + 的",
+    "explanation": "For an action that has already happened, 是…的 highlights one detail — when, where, how or with whom: 我是昨天来的 'I came yesterday (that's when)'. The detail goes right after 是, and 的 goes after the verb. In positive sentences 是 can be left out, but 的 can't. The negative is 不是…的.",
+    "examples": [
+      {
+        "zh": "你是什么时候来的？",
+        "py": "Nǐ shì shénme shíhou lái de?",
+        "en": "When did you come?"
+      },
+      {
+        "zh": "我是坐飞机来的。",
+        "py": "Wǒ shì zuò fēijī lái de.",
+        "en": "I came by plane."
+      },
+      {
+        "zh": "这本书是在哪儿买的？",
+        "py": "Zhè běn shū shì zài nǎr mǎi de?",
+        "en": "Where was this book bought?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我是去年来中国___。",
+        "answer": "的",
+        "options": [
+          "的",
+          "了",
+          "过",
+          "着"
+        ],
+        "en": "I came to China last year."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "是",
+          "坐",
+          "出租车",
+          "来的"
+        ],
+        "en": "He came by taxi."
+      }
+    ]
+  },
+  {
+    "id": "g2-15",
+    "level": 2,
+    "title": "因为…所以… — because…, so…",
+    "pattern": "因为 + Reason，所以 + Result",
+    "explanation": "因为 introduces the reason and 所以 the result. Unlike English, Chinese often uses both in the same sentence, though either can also be used alone. Ask 'why?' with 为什么 and answer with 因为….",
+    "examples": [
+      {
+        "zh": "因为下雨，所以我们没去。",
+        "py": "Yīnwèi xià yǔ, suǒyǐ wǒmen méi qù.",
+        "en": "Because it rained, we didn't go."
+      },
+      {
+        "zh": "因为他病了，所以没来上课。",
+        "py": "Yīnwèi tā bìng le, suǒyǐ méi lái shàngkè.",
+        "en": "He didn't come to class because he was sick."
+      },
+      {
+        "zh": "你为什么学汉语？——因为我想去中国工作。",
+        "py": "Nǐ wèi shénme xué Hànyǔ? — Yīnwèi wǒ xiǎng qù Zhōngguó gōngzuò.",
+        "en": "Why are you learning Chinese? — Because I want to work in China."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "___今天太冷了，所以我不想出去。",
+        "answer": "因为",
+        "options": [
+          "因为",
+          "所以",
+          "虽然",
+          "但是"
+        ],
+        "en": "Because it's too cold today, I don't want to go out."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "你",
+          "为什么",
+          "不",
+          "来"
+        ],
+        "en": "Why aren't you coming?"
+      }
+    ]
+  },
+  {
+    "id": "g2-16",
+    "level": 2,
+    "title": "虽然…但是… — although…",
+    "pattern": "虽然 + A，但是 + B",
+    "explanation": "虽然 'although' introduces a fact, and 但是 (or 但) introduces the contrasting point. Chinese normally uses both words together — unlike English, where 'although … but' is wrong. 虽然 can go before or after the subject; 还是 'still' is often added in the second part.",
+    "examples": [
+      {
+        "zh": "虽然这件衣服很贵，但是很漂亮。",
+        "py": "Suīrán zhè jiàn yīfu hěn guì, dànshì hěn piàoliang.",
+        "en": "Although this piece of clothing is expensive, it's very pretty."
+      },
+      {
+        "zh": "他虽然很累，但是很高兴。",
+        "py": "Tā suīrán hěn lèi, dànshì hěn gāoxìng.",
+        "en": "Although he's tired, he's happy."
+      },
+      {
+        "zh": "虽然我学了两年汉语，但是说得不好。",
+        "py": "Suīrán wǒ xué le liǎng nián Hànyǔ, dànshì shuō de bù hǎo.",
+        "en": "Although I've studied Chinese for two years, I don't speak it well."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "虽然下雨了，___我们还是去了。",
+        "answer": "但是",
+        "options": [
+          "但是",
+          "所以",
+          "因为",
+          "还是"
+        ],
+        "en": "Although it rained, we still went."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "虽然他",
+          "很忙，",
+          "但是",
+          "每天",
+          "都",
+          "运动"
+        ],
+        "en": "Although he's busy, he exercises every day."
+      }
+    ]
+  },
+  {
+    "id": "g2-17",
+    "level": 2,
+    "title": "还是 — 'or' in questions",
+    "pattern": "A 还是 B？",
+    "explanation": "还是 means 'or' in a question that offers a choice: 你喝茶还是喝咖啡？. The sentence is already a question, so don't add 吗. In statements a different word is used for 'or'. Outside questions, 还是 can also mean 'still': 他还是去了 'He went anyway'.",
+    "examples": [
+      {
+        "zh": "你喝茶还是喝咖啡？",
+        "py": "Nǐ hē chá háishi hē kāfēi?",
+        "en": "Would you like tea or coffee?"
+      },
+      {
+        "zh": "他是老师还是学生？",
+        "py": "Tā shì lǎoshī háishi xuésheng?",
+        "en": "Is he a teacher or a student?"
+      },
+      {
+        "zh": "我们今天去还是明天去？",
+        "py": "Wǒmen jīntiān qù háishi míngtiān qù?",
+        "en": "Shall we go today or tomorrow?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你要红色的___黑色的？",
+        "answer": "还是",
+        "options": [
+          "还是",
+          "和",
+          "也",
+          "但是"
+        ],
+        "en": "Do you want the red one or the black one?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "你",
+          "喝",
+          "茶",
+          "还是咖啡"
+        ],
+        "en": "Are you drinking tea or coffee?"
+      }
+    ]
+  },
+  {
+    "id": "g2-18",
+    "level": 2,
+    "title": "就 — as early as; right away; then",
+    "pattern": "Subject + (Time) + 就 + Verb",
+    "explanation": "就 right before the verb stresses that something happens early, quickly or easily: 他六点就起床了 'He got up as early as six'. It also means 'right away': 我就来 'I'm coming right now', after Verb + 了 it means 'as soon as': 我吃了饭就去 'I'll go as soon as I've eaten'; and it links a condition to its result: 你去，我就去 'If you go, I'll go'. 就 comes after the subject and any time word.",
+    "examples": [
+      {
+        "zh": "他早上六点就起床了。",
+        "py": "Tā zǎoshang liù diǎn jiù qǐchuáng le.",
+        "en": "He got up as early as six in the morning."
+      },
+      {
+        "zh": "等一下，我就来。",
+        "py": "Děng yīxià, wǒ jiù lái.",
+        "en": "Wait a moment, I'm coming right away."
+      },
+      {
+        "zh": "我家离学校很近，走路五分钟就到了。",
+        "py": "Wǒ jiā lí xuéxiào hěn jìn, zǒulù wǔ fēnzhōng jiù dào le.",
+        "en": "My home is close to school — it's only a five-minute walk."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "他七点___到公司了。",
+        "answer": "就",
+        "options": [
+          "就",
+          "很",
+          "最",
+          "比"
+        ],
+        "en": "He was at the office as early as seven."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "吃了",
+          "饭",
+          "就",
+          "去"
+        ],
+        "en": "I'll go as soon as I've eaten."
+      }
+    ]
+  },
+  {
+    "id": "g2-19",
+    "level": 2,
+    "title": "从…到… — from … to …",
+    "pattern": "从 + A + 到 + B",
+    "explanation": "从…到… marks a starting point and an end point in time or space: 从八点到十二点 'from 8 to 12', 从家到学校 'from home to school'. The phrase usually goes before the verb, and 都 is often added for 'all the way through': 我从星期一到星期五都上班.",
+    "examples": [
+      {
+        "zh": "我从星期一到星期五都上班。",
+        "py": "Wǒ cóng xīngqīyī dào xīngqīwǔ dōu shàngbān.",
+        "en": "I work from Monday to Friday."
+      },
+      {
+        "zh": "从我家到机场要一个小时。",
+        "py": "Cóng wǒ jiā dào jīchǎng yào yī ge xiǎoshí.",
+        "en": "It takes an hour to get from my home to the airport."
+      },
+      {
+        "zh": "我们从早上九点到下午三点上课。",
+        "py": "Wǒmen cóng zǎoshang jiǔ diǎn dào xiàwǔ sān diǎn shàngkè.",
+        "en": "We have classes from 9 a.m. to 3 p.m."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "从这儿___火车站远吗？",
+        "answer": "到",
+        "options": [
+          "到",
+          "从",
+          "在",
+          "离"
+        ],
+        "en": "Is it far from here to the train station?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "从我家",
+          "到学校",
+          "不",
+          "远"
+        ],
+        "en": "It isn't far from my home to school."
+      }
+    ]
+  },
+  {
+    "id": "g2-20",
+    "level": 2,
+    "title": "离 — distance from",
+    "pattern": "A + 离 + B + 远 / 近",
+    "explanation": "离 expresses the distance between two places: 我家离学校很近 'My home is close to school'. The pattern is A 离 B + 远/近. Don't confuse it with 从, which marks the starting point of a movement. 离 can also be used with time: 离考试还有三天 'There are three days left until the exam'.",
+    "examples": [
+      {
+        "zh": "我家离学校很近。",
+        "py": "Wǒ jiā lí xuéxiào hěn jìn.",
+        "en": "My home is close to school."
+      },
+      {
+        "zh": "机场离这儿远吗？",
+        "py": "Jīchǎng lí zhèr yuǎn ma?",
+        "en": "Is the airport far from here?"
+      },
+      {
+        "zh": "离考试还有三天。",
+        "py": "Lí kǎoshì hái yǒu sān tiān.",
+        "en": "There are three days left until the exam."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "医院___这儿不远。",
+        "answer": "离",
+        "options": [
+          "离",
+          "从",
+          "到",
+          "在"
+        ],
+        "en": "The hospital isn't far from here."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我家",
+          "离公司",
+          "很",
+          "远"
+        ],
+        "en": "My home is far from the company."
+      }
+    ]
+  },
+  {
+    "id": "g2-21",
+    "level": 2,
+    "title": "给 and 对 — 'to / for' and 'toward'",
+    "pattern": "给 + Person + Verb / 对 + Person or Thing + Adjective",
+    "explanation": "给 + person before a verb shows who receives or benefits from the action: 给妈妈打电话 'call Mom'. 对 + person or thing shows who an attitude or effect is directed at: 他对我很好 'He is good to me', 运动对身体好 'Exercise is good for your health'. In both cases the phrase comes before the main verb or adjective, not at the end as in English.",
+    "examples": [
+      {
+        "zh": "我晚上给妈妈打电话。",
+        "py": "Wǒ wǎnshang gěi māma dǎ diànhuà.",
+        "en": "I'll call my mom this evening."
+      },
+      {
+        "zh": "老师对我们非常好。",
+        "py": "Lǎoshī duì wǒmen fēicháng hǎo.",
+        "en": "Our teacher is very good to us."
+      },
+      {
+        "zh": "多运动对身体好。",
+        "py": "Duō yùndòng duì shēntǐ hǎo.",
+        "en": "Exercising a lot is good for your health."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你明天___我打电话吧。",
+        "answer": "给",
+        "options": [
+          "给",
+          "对",
+          "从",
+          "离"
+        ],
+        "en": "Give me a call tomorrow."
+      },
+      {
+        "type": "fill",
+        "zh": "喝咖啡___身体好吗？",
+        "answer": "对",
+        "options": [
+          "对",
+          "给",
+          "从",
+          "离"
+        ],
+        "en": "Is drinking coffee good for your health?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "给你",
+          "介绍",
+          "一下"
+        ],
+        "en": "Let me introduce (someone) to you."
+      }
+    ]
+  },
+  {
+    "id": "g2-22",
+    "level": 2,
+    "title": "一边…一边… — doing two things at once",
+    "pattern": "Subject + 一边 + Verb 1 + 一边 + Verb 2",
+    "explanation": "一边 A 一边 B means doing A and B at the same time, like English 'while': 他一边吃饭一边看电视 'He watches TV while he eats'. Both actions share one subject, which comes before the first 一边.",
+    "examples": [
+      {
+        "zh": "他一边吃饭一边看电视。",
+        "py": "Tā yībiān chī fàn yībiān kàn diànshì.",
+        "en": "He watches TV while he eats."
+      },
+      {
+        "zh": "我喜欢一边走路一边听歌。",
+        "py": "Wǒ xǐhuan yībiān zǒulù yībiān tīng gē.",
+        "en": "I like listening to music while I walk."
+      },
+      {
+        "zh": "我们一边喝咖啡一边说话。",
+        "py": "Wǒmen yībiān hē kāfēi yībiān shuōhuà.",
+        "en": "We talk while drinking coffee."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "妈妈一边做饭___听歌。",
+        "answer": "一边",
+        "options": [
+          "一边",
+          "一起",
+          "一下",
+          "一样"
+        ],
+        "en": "Mom listens to music while she cooks."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "不",
+          "喜欢",
+          "一边吃饭一边说话"
+        ],
+        "en": "I don't like talking while eating."
+      }
+    ]
+  },
+  {
+    "id": "g2-23",
+    "level": 2,
+    "title": "Result complements — 完, 好, 到, 见, 懂, 错",
+    "pattern": "Verb + 完 / 好 / 到 / 见 / 懂 / 错",
+    "explanation": "A second word after the verb tells the result of the action: 吃完 'finish eating', 做好 'get done / ready', 找到 'find (successfully)', 看见 'see', 听懂 'understand (by listening)', 写错 'write wrongly'. The negative uses 没: 我没听懂 'I didn't understand'. Questions often end with 了吗？.",
+    "examples": [
+      {
+        "zh": "我吃完饭了。",
+        "py": "Wǒ chī wán fàn le.",
+        "en": "I've finished eating."
+      },
+      {
+        "zh": "你找到你的手机了吗？",
+        "py": "Nǐ zhǎo dào nǐ de shǒujī le ma?",
+        "en": "Did you find your phone?"
+      },
+      {
+        "zh": "老师说的话我没听懂。",
+        "py": "Lǎoshī shuō de huà wǒ méi tīng dǒng.",
+        "en": "I didn't understand what the teacher said."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "这个字你写___了，不是这样写的。",
+        "answer": "错",
+        "options": [
+          "错",
+          "好",
+          "懂",
+          "见"
+        ],
+        "en": "You wrote this character wrong — that's not how it's written."
+      },
+      {
+        "type": "fill",
+        "zh": "你听___我说的话了吗？",
+        "answer": "懂",
+        "options": [
+          "懂",
+          "开",
+          "走",
+          "累"
+        ],
+        "en": "Did you understand what I said?"
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "找到",
+          "工作",
+          "了"
+        ],
+        "en": "He has found a job."
+      }
+    ]
+  },
+  {
+    "id": "g2-24",
+    "level": 2,
+    "title": "Direction complements — 来 and 去",
+    "pattern": "Verb + 来 / 去 (进来, 出去, 回来…)",
+    "explanation": "After a verb of movement, 来 shows movement toward the speaker and 去 movement away from the speaker: 进来 'come in', 出去 'go out', 回来 'come back', 上去 'go up'. A place word goes between the verb and 来/去: 他回家去了, 进教室来.",
+    "examples": [
+      {
+        "zh": "请进来。",
+        "py": "Qǐng jìnlái.",
+        "en": "Please come in."
+      },
+      {
+        "zh": "妈妈出去了。",
+        "py": "Māma chūqù le.",
+        "en": "Mom has gone out."
+      },
+      {
+        "zh": "他明天回来。",
+        "py": "Tā míngtiān huílái.",
+        "en": "He's coming back tomorrow."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我在楼上，你上___吧。",
+        "answer": "来",
+        "options": [
+          "来",
+          "去",
+          "到",
+          "过"
+        ],
+        "en": "I'm upstairs — come on up."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "他",
+          "从",
+          "外面",
+          "跑",
+          "进来",
+          "了"
+        ],
+        "en": "He ran in from outside."
+      }
+    ]
+  },
+  {
+    "id": "g2-25",
+    "level": 2,
+    "title": "别 / 不要 — don't!",
+    "pattern": "别 / 不要 + Verb",
+    "explanation": "别 or 不要 before a verb tells someone not to do something: 别说话 'Don't talk'. 别 sounds a little more casual. Adding 了 at the end means 'stop doing it': 别笑了 'Stop laughing'. Put 请 in front to sound polite: 请不要….",
+    "examples": [
+      {
+        "zh": "别走！",
+        "py": "Bié zǒu!",
+        "en": "Don't go!"
+      },
+      {
+        "zh": "请不要在这儿打电话。",
+        "py": "Qǐng bùyào zài zhèr dǎ diànhuà.",
+        "en": "Please don't make phone calls here."
+      },
+      {
+        "zh": "别笑了！",
+        "py": "Bié xiào le!",
+        "en": "Stop laughing!"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "你病了，___去上班了。",
+        "answer": "别",
+        "options": [
+          "别",
+          "没",
+          "不是",
+          "已经"
+        ],
+        "en": "You're sick — don't go to work."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "请",
+          "不要",
+          "在",
+          "教室里",
+          "吃",
+          "东西"
+        ],
+        "en": "Please don't eat in the classroom."
+      }
+    ]
+  },
+  {
+    "id": "g2-26",
+    "level": 2,
+    "title": "第 — ordinal numbers (first, second…)",
+    "pattern": "第 + Number (+ Measure Word + Noun)",
+    "explanation": "Put 第 before a number to make an ordinal: 第一 'first', 第二 'second'. Before a noun a measure word normally follows: 第一次 'the first time', 第三个人 'the third person'. 'Second' is 第二, never 第两. Some sequences don't use 第: 一月 is 'January' and 二楼 is 'the second floor'.",
+    "examples": [
+      {
+        "zh": "这是我第一次来中国。",
+        "py": "Zhè shì wǒ dì yī cì lái Zhōngguó.",
+        "en": "This is my first time in China."
+      },
+      {
+        "zh": "他是第二个到的。",
+        "py": "Tā shì dì èr ge dào de.",
+        "en": "He was the second one to arrive."
+      },
+      {
+        "zh": "我们今天学第五课。",
+        "py": "Wǒmen jīntiān xué dì wǔ kè.",
+        "en": "Today we're studying Lesson 5."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "这是我___一次坐飞机。",
+        "answer": "第",
+        "options": [
+          "第",
+          "是",
+          "个",
+          "最"
+        ],
+        "en": "This is my first time on a plane."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "这",
+          "是",
+          "我",
+          "第二次",
+          "来"
+        ],
+        "en": "This is my second time here."
+      }
+    ]
+  },
+  {
+    "id": "g2-27",
+    "level": 2,
+    "title": "Duration — how long an action lasts",
+    "pattern": "Verb + (了) + Length of time + Object",
+    "explanation": "A length of time (两个小时, 三年, 十分钟) goes after the verb — unlike English 'for two hours', it never comes before the verb: 我睡了八个小时 'I slept for eight hours'. With an object, either put the time between verb and object (我学了两年汉语) or repeat the verb (我学汉语学了两年). Ask with 多长时间.",
+    "examples": [
+      {
+        "zh": "我每天睡八个小时。",
+        "py": "Wǒ měi tiān shuì bā ge xiǎoshí.",
+        "en": "I sleep eight hours every day."
+      },
+      {
+        "zh": "他学了两年汉语。",
+        "py": "Tā xué le liǎng nián Hànyǔ.",
+        "en": "He studied Chinese for two years."
+      },
+      {
+        "zh": "你等了多长时间？",
+        "py": "Nǐ děng le duō cháng shíjiān?",
+        "en": "How long did you wait?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "我们休息___吧。",
+        "answer": "十分钟",
+        "options": [
+          "十分钟",
+          "十点",
+          "十号",
+          "十岁"
+        ],
+        "en": "Let's take a ten-minute break."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我",
+          "看",
+          "了",
+          "一个小时",
+          "电视"
+        ],
+        "en": "I watched TV for an hour."
+      }
+    ]
+  },
+  {
+    "id": "g2-28",
+    "level": 2,
+    "title": "…的时候 — when …",
+    "pattern": "Clause + 的时候，Main clause",
+    "explanation": "…的时候 means 'when / while …'. The time clause always comes first and the main clause after it — never at the end as English 'when' can: 我吃饭的时候不说话 'I don't talk when I'm eating'. Don't confuse it with 时间, which means 'time' as an amount (我没有时间 'I don't have time').",
+    "examples": [
+      {
+        "zh": "我吃饭的时候不喜欢说话。",
+        "py": "Wǒ chī fàn de shíhou bù xǐhuan shuōhuà.",
+        "en": "I don't like talking while I eat."
+      },
+      {
+        "zh": "你来的时候，给我打电话。",
+        "py": "Nǐ lái de shíhou, gěi wǒ dǎ diànhuà.",
+        "en": "Call me when you come."
+      },
+      {
+        "zh": "我在中国的时候，每天都说汉语。",
+        "py": "Wǒ zài Zhōngguó de shíhou, měi tiān dōu shuō Hànyǔ.",
+        "en": "When I was in China, I spoke Chinese every day."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "上课的___，别玩手机。",
+        "answer": "时候",
+        "options": [
+          "时候",
+          "时间",
+          "小时",
+          "现在"
+        ],
+        "en": "Don't play on your phone during class."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "我吃饭",
+          "的时候",
+          "不",
+          "看",
+          "手机"
+        ],
+        "en": "I don't look at my phone while I'm eating."
+      }
+    ]
+  },
+  {
+    "id": "g2-29",
+    "level": 2,
+    "title": "让 — make / let someone do something",
+    "pattern": "A + 让 + B + Verb",
+    "explanation": "让 means 'to let' or 'to have / tell someone do something': 妈妈让我早点儿睡觉 'Mom tells me to go to bed early'. The person who does the action comes right after 让, followed by the verb. Negative: 不让 'not let / not allow'.",
+    "examples": [
+      {
+        "zh": "妈妈让我早点儿睡觉。",
+        "py": "Māma ràng wǒ zǎo diǎnr shuìjiào.",
+        "en": "Mom tells me to go to bed early."
+      },
+      {
+        "zh": "老师让我们写汉字。",
+        "py": "Lǎoshī ràng wǒmen xiě Hànzì.",
+        "en": "The teacher had us write Chinese characters."
+      },
+      {
+        "zh": "爸爸不让我玩手机。",
+        "py": "Bàba bù ràng wǒ wán shǒujī.",
+        "en": "Dad doesn't let me play on my phone."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill",
+        "zh": "医生___他多休息。",
+        "answer": "让",
+        "options": [
+          "让",
+          "给",
+          "对",
+          "跟"
+        ],
+        "en": "The doctor told him to rest more."
+      },
+      {
+        "type": "order",
+        "tokens": [
+          "医生",
+          "让",
+          "我",
+          "多",
+          "喝",
+          "水"
+        ],
+        "en": "The doctor told me to drink more water."
+      }
+    ]
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "g3-01",
+    "level": 3,
+    "title": "把 — disposal construction",
+    "pattern": "S + 把 + O + V + other",
+    "explanation": "把 moves the object in front of the verb to stress what is done to it and what happens to it as a result. The object must be something specific (this book, the door), and the verb can't stand alone: it needs something after it, such as a result complement, a direction or 了. Negatives and modal verbs go before 把: 我没把门关上, not 我把门没关上.",
+    "examples": [
+      {"zh": "我把作业写完了。", "py": "Wǒ bǎ zuòyè xiě wán le.", "en": "I finished my homework."},
+      {"zh": "请把门关上。", "py": "Qǐng bǎ mén guānshang.", "en": "Please close the door."},
+      {"zh": "他还没把这件事告诉妈妈。", "py": "Tā hái méi bǎ zhè jiàn shì gàosu māma.", "en": "He hasn't told his mom about this yet."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "请你___门关上。", "answer": "把", "options": ["把", "被", "比", "让"], "en": "Please close the door."},
+      {"type": "fill", "zh": "我___把手机带来。", "answer": "没", "options": ["没", "很", "得", "着"], "en": "I didn't bring my phone."},
+      {"type": "order", "tokens": ["他", "把", "衣服", "洗干净了"], "en": "He washed the clothes clean."}
+    ]
+  },
+  {
+    "id": "g3-02",
+    "level": 3,
+    "title": "把 + V + 在 / 到 / 给 / 成",
+    "pattern": "S + 把 + O + V + 在/到/给/成 + place/person/result",
+    "explanation": "When an action puts something somewhere, moves it to a place, hands it to someone or turns it into something else, Chinese normally uses 把: V在 (put at), V到 (move to), V给 (give to), V成 (turn into). Saying 我放书在桌子上 is a typical learner mistake; say 我把书放在桌子上.",
+    "examples": [
+      {"zh": "我把书放在桌子上了。", "py": "Wǒ bǎ shū fàng zài zhuōzi shang le.", "en": "I put the book on the table."},
+      {"zh": "请把这些东西搬到楼上去。", "py": "Qǐng bǎ zhèxiē dōngxi bān dào lóu shang qù.", "en": "Please move these things upstairs."},
+      {"zh": "他把那张照片送给了我。", "py": "Tā bǎ nà zhāng zhàopiàn sòng gěi le wǒ.", "en": "He gave me that photo."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他把“已”写___了“己”。", "answer": "成", "options": ["成", "在", "到", "给"], "en": "He wrote “已” as “己” by mistake."},
+      {"type": "fill", "zh": "你把雨衣放___哪儿了？", "answer": "在", "options": ["在", "给", "成", "着"], "en": "Where did you put the raincoat?"},
+      {"type": "order", "tokens": ["请", "把", "车", "开到", "门口"], "en": "Please drive the car to the entrance."}
+    ]
+  },
+  {
+    "id": "g3-03",
+    "level": 3,
+    "title": "被 — passive sentences",
+    "pattern": "Receiver + 被 + (doer) + V + other",
+    "explanation": "In a 被 sentence the subject receives the action. It is used mostly for things that are unpleasant or unexpected for the subject (taken, eaten up, broken). As with 把, the verb usually needs something after it (了, a result, a direction), and 没 or modal verbs go before 被. The doer can be left out: 我的伞被拿走了.",
+    "examples": [
+      {"zh": "蛋糕被孩子们吃完了。", "py": "Dàngāo bèi háizimen chī wán le.", "en": "The cake was eaten up by the kids."},
+      {"zh": "我的伞被人拿走了。", "py": "Wǒ de sǎn bèi rén ná zǒu le.", "en": "Someone took my umbrella."},
+      {"zh": "他被老师叫到办公室去了。", "py": "Tā bèi lǎoshī jiào dào bàngōngshì qù le.", "en": "He was called to the office by the teacher."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我的蛋糕___妹妹吃完了。", "answer": "被", "options": ["被", "把", "比", "跟"], "en": "My cake was eaten up by my younger sister."},
+      {"type": "order", "tokens": ["我的自行车", "被", "哥哥", "骑走了"], "en": "My bike was ridden off by my older brother."}
+    ]
+  },
+  {
+    "id": "g3-04",
+    "level": 3,
+    "title": "Potential complements: V得 / V不 + complement",
+    "pattern": "V + 得/不 + result or direction complement",
+    "explanation": "Put 得 or 不 between a verb and its result or direction complement to say whether the result can or can't be reached: 看得懂 (can read and understand), 听不清楚 (can't hear clearly), 买不到 (can't get hold of). Use this instead of 能 for these results: say 我听不懂, not 我不能听懂. V不了 (liǎo) means 'unable to (do / finish)': 我吃不了这么多.",
+    "examples": [
+      {"zh": "老师说得太快，我听不懂。", "py": "Lǎoshī shuō de tài kuài, wǒ tīng bu dǒng.", "en": "The teacher speaks too fast; I can't understand."},
+      {"zh": "黑板上的字你看得清楚吗？", "py": "Hēibǎn shang de zì nǐ kàn de qīngchu ma?", "en": "Can you see the writing on the blackboard clearly?"},
+      {"zh": "菜太多了，我们吃不了。", "py": "Cài tài duō le, wǒmen chī bu liǎo.", "en": "There's too much food; we can't finish it."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "电影票都卖完了，我们买不___了。", "answer": "到", "options": ["到", "懂", "开", "好"], "en": "The movie tickets are sold out; we can't get any now."},
+      {"type": "fill", "zh": "这本书是中文的，你看得___吗？", "answer": "懂", "options": ["懂", "到", "开", "上"], "en": "This book is in Chinese. Can you understand it?"},
+      {"type": "order", "tokens": ["你", "一个人", "拿得动", "吗"], "en": "Can you carry it by yourself?"}
+    ]
+  },
+  {
+    "id": "g3-05",
+    "level": 3,
+    "title": "Compound directional complements",
+    "pattern": "V + 上/下/进/出/回/过/起 + 来/去",
+    "explanation": "A compound directional complement shows the path of a movement: the first part (上, 下, 进, 出, 回, 过, 起) gives the direction, and 来/去 shows whether it moves toward or away from the speaker. A place word goes between the two parts: 走进教室来, never 走进来教室. A thing being moved can go before 来/去 or after the whole complement: 拿出一本书来 or 拿出来一本书.",
+    "examples": [
+      {"zh": "他从楼上跑下来了。", "py": "Tā cóng lóu shang pǎo xiàlai le.", "en": "He ran down from upstairs."},
+      {"zh": "老师走进教室来了。", "py": "Lǎoshī zǒu jìn jiàoshì lái le.", "en": "The teacher walked into the classroom."},
+      {"zh": "她从包里拿出一本书来。", "py": "Tā cóng bāo li ná chū yì běn shū lái.", "en": "She took a book out of her bag."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我在房间里，你快进___吧！", "answer": "来", "options": ["来", "去", "上", "出"], "en": "I'm in the room — come on in!"},
+      {"type": "order", "tokens": ["他", "跑", "回", "家", "去了"], "en": "He ran back home."}
+    ]
+  },
+  {
+    "id": "g3-06",
+    "level": 3,
+    "title": "Extended uses of 起来",
+    "pattern": "V/Adj + 起来 (start / seems / recall)",
+    "explanation": "Besides 'up', 起来 has three very common extended meanings: (1) something starts and goes on — 笑起来, 下起雨来; (2) 'when you look at / try it' — 看起来, 听起来, 说起来容易; (3) recalling — 想起来. If there is an object, it goes between 起 and 来: 唱起歌来, not 唱起来歌.",
+    "examples": [
+      {"zh": "听了他的话，大家都笑起来了。", "py": "Tīng le tā de huà, dàjiā dōu xiào qǐlai le.", "en": "Hearing what he said, everyone started laughing."},
+      {"zh": "这个菜看起来很好吃。", "py": "Zhège cài kàn qǐlai hěn hǎochī.", "en": "This dish looks delicious."},
+      {"zh": "我想起来了，他姓李。", "py": "Wǒ xiǎng qǐlai le, tā xìng Lǐ.", "en": "Now I remember — his surname is Li."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这件衣服看___很贵，其实很便宜。", "answer": "起来", "options": ["起来", "出来", "下去", "过来"], "en": "This piece of clothing looks expensive, but it's actually cheap."},
+      {"type": "fill", "zh": "我们正在爬山，突然下___雨来了。", "answer": "起", "options": ["起", "出", "过", "回"], "en": "We were climbing the mountain when it suddenly started to rain."},
+      {"type": "order", "tokens": ["她", "高兴得", "唱起", "歌来"], "en": "She was so happy that she started singing."}
+    ]
+  },
+  {
+    "id": "g3-07",
+    "level": 3,
+    "title": "Extended uses of 下去, 出来 and 下来",
+    "pattern": "V + 下去 (keep on) / V + 出来 (identify, come up with) / V + 下来 (fix, keep)",
+    "explanation": "下去 after a verb means 'keep on doing it': 说下去, 坚持下去. 出来 means something comes out or becomes recognizable: 看出来 (tell by looking), 听出来 (tell by listening), 想出来 (come up with). 下来 shows that something is fixed or kept: 记下来 (write down), 留下来 (stay behind). Learn these as chunks.",
+    "examples": [
+      {"zh": "你说得很好，请说下去。", "py": "Nǐ shuō de hěn hǎo, qǐng shuō xiàqu.", "en": "You're doing well — please go on."},
+      {"zh": "我听出来了，这是李老师的声音。", "py": "Wǒ tīng chūlai le, zhè shì Lǐ lǎoshī de shēngyīn.", "en": "I can tell — that's Teacher Li's voice."},
+      {"zh": "请把他的电话号码记下来。", "py": "Qǐng bǎ tā de diànhuà hàomǎ jì xiàlai.", "en": "Please write down his phone number."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "学汉语很难，但是你要坚持___。", "answer": "下去", "options": ["下去", "起来", "出来", "过来"], "en": "Learning Chinese is hard, but you have to keep at it."},
+      {"type": "fill", "zh": "这个问题很难，我想不___好办法。", "answer": "出", "options": ["出", "起", "下", "回"], "en": "This problem is hard; I can't come up with a good solution."},
+      {"type": "order", "tokens": ["请", "把", "这个", "句子", "写下来"], "en": "Please write this sentence down."}
+    ]
+  },
+  {
+    "id": "g3-08",
+    "level": 3,
+    "title": "比 with 多了 / 得多 / 一点儿 / amounts",
+    "pattern": "A + 比 + B + Adj + 多了 / 得多 / 一点儿 / amount",
+    "explanation": "To say how big the difference is in a 比 sentence, put it after the adjective: 多了 or 得多 for 'much more', 一点儿 or 一些 for 'a bit more', or an exact amount (大三岁). Don't use 很, 非常 or 太 in a 比 sentence: 他比我很高 is wrong; say 他比我高得多, or use 更 / 还 before the adjective.",
+    "examples": [
+      {"zh": "今天比昨天冷多了。", "py": "Jīntiān bǐ zuótiān lěng duō le.", "en": "Today is much colder than yesterday."},
+      {"zh": "哥哥比我大三岁。", "py": "Gēge bǐ wǒ dà sān suì.", "en": "My older brother is three years older than me."},
+      {"zh": "这件衣服比那件贵一点儿。", "py": "Zhè jiàn yīfu bǐ nà jiàn guì yìdiǎnr.", "en": "This piece of clothing is a little more expensive than that one."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他的汉语比我好___。", "answer": "得多", "options": ["得多", "非常", "太", "真"], "en": "His Chinese is much better than mine."},
+      {"type": "order", "tokens": ["这个", "房间", "比那个", "大得多"], "en": "This room is much bigger than that one."}
+    ]
+  },
+  {
+    "id": "g3-09",
+    "level": 3,
+    "title": "A 没有 B (那么) Adj — 'not as … as'",
+    "pattern": "A + 没有 + B + (那么/这么) + Adj",
+    "explanation": "A 没有 B (那么) Adj means 'A is not as … as B'. 那么 or 这么 ('that / so') is often added before the adjective. This is the usual way to negate a 比 sentence; 不比 means something different ('no more … than', often used to contradict someone). Don't add 多了 or an amount after the adjective here.",
+    "examples": [
+      {"zh": "我没有我哥哥那么高。", "py": "Wǒ méiyǒu wǒ gēge nàme gāo.", "en": "I'm not as tall as my older brother."},
+      {"zh": "今天没有昨天那么热。", "py": "Jīntiān méiyǒu zuótiān nàme rè.", "en": "Today isn't as hot as yesterday."},
+      {"zh": "坐公交车没有坐地铁快。", "py": "Zuò gōngjiāochē méiyǒu zuò dìtiě kuài.", "en": "Taking the bus isn't as fast as taking the subway."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "南方的冬天___北方那么冷。", "answer": "没有", "options": ["没有", "比", "不", "跟"], "en": "Winter in the south isn't as cold as in the north."},
+      {"type": "order", "tokens": ["坐火车", "没有", "坐飞机", "那么快"], "en": "Taking the train isn't as fast as flying."}
+    ]
+  },
+  {
+    "id": "g3-10",
+    "level": 3,
+    "title": "越来越 — more and more",
+    "pattern": "S + 越来越 + Adj / feeling verb (+ 了)",
+    "explanation": "越来越 means 'more and more': a quality keeps growing over time. It goes right before an adjective or a feeling verb such as 喜欢. Don't add 很 or 非常 after it: 越来越很好 is wrong. A final 了 is often added to stress the change.",
+    "examples": [
+      {"zh": "天气越来越冷了。", "py": "Tiānqì yuè lái yuè lěng le.", "en": "The weather is getting colder and colder."},
+      {"zh": "他的汉语越来越好。", "py": "Tā de Hànyǔ yuè lái yuè hǎo.", "en": "His Chinese keeps getting better."},
+      {"zh": "我越来越喜欢这个城市了。", "py": "Wǒ yuè lái yuè xǐhuan zhège chéngshì le.", "en": "I like this city more and more."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "来这儿的游客越来越___了。", "answer": "多", "options": ["多", "很多", "非常多", "太多"], "en": "More and more tourists are coming here."},
+      {"type": "order", "tokens": ["她", "越来越", "漂亮", "了"], "en": "She's getting more and more beautiful."}
+    ]
+  },
+  {
+    "id": "g3-11",
+    "level": 3,
+    "title": "越 A 越 B — the more A, the more B",
+    "pattern": "S + 越 + V/Adj + 越 + Adj/V",
+    "explanation": "越 A 越 B means 'the more A, the more B': the second thing changes along with the first. It can have one subject (他越说越快) or two (你越着急，我越不明白). As with 越来越, don't put 很 before the adjective after 越.",
+    "examples": [
+      {"zh": "他越说越快。", "py": "Tā yuè shuō yuè kuài.", "en": "The more he talks, the faster he goes."},
+      {"zh": "雨越下越大。", "py": "Yǔ yuè xià yuè dà.", "en": "The rain is getting heavier and heavier."},
+      {"zh": "这本书我越看越喜欢。", "py": "Zhè běn shū wǒ yuè kàn yuè xǐhuan.", "en": "The more I read this book, the more I like it."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个歌我___听越喜欢。", "answer": "越", "options": ["越", "更", "很", "也"], "en": "The more I listen to this song, the more I like it."},
+      {"type": "order", "tokens": ["他", "越想", "越生气"], "en": "The more he thought about it, the angrier he got."}
+    ]
+  },
+  {
+    "id": "g3-12",
+    "level": 3,
+    "title": "一…就 — as soon as",
+    "pattern": "S + 一 + V₁, (S) + 就 + V₂",
+    "explanation": "一…就 means 'as soon as': the second thing happens right after the first. It can also mean 'whenever': 他一喝酒就脸红. Both 一 and 就 go after their subjects and right before the verbs: 我一到家就给你打电话, not 一我到家.",
+    "examples": [
+      {"zh": "我一到家就给你打电话。", "py": "Wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà.", "en": "I'll call you as soon as I get home."},
+      {"zh": "他一喝酒就脸红。", "py": "Tā yì hē jiǔ jiù liǎn hóng.", "en": "Whenever he drinks, his face turns red."},
+      {"zh": "老师一说，我就明白了。", "py": "Lǎoshī yì shuō, wǒ jiù míngbai le.", "en": "As soon as the teacher explained, I understood."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我一下课___去图书馆。", "answer": "就", "options": ["就", "才", "都", "还"], "en": "As soon as class is over, I go to the library."},
+      {"type": "order", "tokens": ["他", "一", "回家", "就", "睡觉了"], "en": "As soon as he got home, he went to sleep."}
+    ]
+  },
+  {
+    "id": "g3-13",
+    "level": 3,
+    "title": "只要…就 — as long as",
+    "pattern": "只要 + condition, (S) + 就 + result",
+    "explanation": "只要…就 means 'as long as / provided that': meeting the condition is enough to get the result. 只要 can go before or after the subject of the first clause; 就 goes after the subject of the second clause and before its verb. Don't confuse it with 只有…才 ('only if'), and don't pair 只要 with 才.",
+    "examples": [
+      {"zh": "只要你努力，就一定能学好汉语。", "py": "Zhǐyào nǐ nǔlì, jiù yídìng néng xué hǎo Hànyǔ.", "en": "As long as you work hard, you'll definitely learn Chinese well."},
+      {"zh": "只要不下雨，我们就去爬山。", "py": "Zhǐyào bú xià yǔ, wǒmen jiù qù pá shān.", "en": "As long as it doesn't rain, we'll go hiking."},
+      {"zh": "你只要多练习，就会说得越来越好。", "py": "Nǐ zhǐyào duō liànxí, jiù huì shuō de yuè lái yuè hǎo.", "en": "As long as you practice more, your speaking will keep getting better."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___天气好，我们就去公园。", "answer": "只要", "options": ["只要", "只有", "虽然", "因为"], "en": "As long as the weather is nice, we'll go to the park."},
+      {"type": "order", "tokens": ["只要", "不下雨", "我们", "就", "去爬山"], "en": "As long as it doesn't rain, we'll go hiking."}
+    ]
+  },
+  {
+    "id": "g3-14",
+    "level": 3,
+    "title": "只有…才 — only if",
+    "pattern": "只有 + condition, (S) + 才 + result",
+    "explanation": "只有…才 means 'only if / only when': the condition is necessary and nothing else will work. 才 goes in the second clause after its subject and before the verb, often with 能 or 会. Remember the pairs: 只有…才 and 只要…就; mixing them (只有…就) is a common mistake.",
+    "examples": [
+      {"zh": "只有多练习，才能说得好。", "py": "Zhǐyǒu duō liànxí, cái néng shuō de hǎo.", "en": "Only by practicing a lot can you speak well."},
+      {"zh": "只有周末我才有时间。", "py": "Zhǐyǒu zhōumò wǒ cái yǒu shíjiān.", "en": "I only have time on weekends."},
+      {"zh": "只有你去，他才会去。", "py": "Zhǐyǒu nǐ qù, tā cái huì qù.", "en": "He'll only go if you go."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "只有认真复习，___能考好。", "answer": "才", "options": ["才", "就", "都", "再"], "en": "Only by reviewing carefully can you do well on the exam."},
+      {"type": "order", "tokens": ["只有", "你", "去", "他", "才会去"], "en": "He'll only go if you go."}
+    ]
+  },
+  {
+    "id": "g3-15",
+    "level": 3,
+    "title": "如果…(的话)，就 — if … then",
+    "pattern": "如果 + condition (+ 的话), (S) + 就 + result",
+    "explanation": "如果 means 'if'. 的话 can be added at the end of the condition, and 就 often comes before the verb of the result clause. In speech you may drop 如果 and keep only 的话: 你累的话，就休息吧. The condition normally comes first, unlike English where the 'if' clause can come second.",
+    "examples": [
+      {"zh": "如果明天下雨，我们就不去了。", "py": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.", "en": "If it rains tomorrow, we won't go."},
+      {"zh": "如果你有时间的话，来我家玩儿吧。", "py": "Rúguǒ nǐ yǒu shíjiān dehuà, lái wǒ jiā wánr ba.", "en": "If you have time, come over to my place."},
+      {"zh": "你不舒服的话，就去看医生吧。", "py": "Nǐ bù shūfu dehuà, jiù qù kàn yīshēng ba.", "en": "If you're not feeling well, go and see a doctor."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "如果你不想去的___，就别去了。", "answer": "话", "options": ["话", "时", "地", "得"], "en": "If you don't want to go, then don't."},
+      {"type": "order", "tokens": ["如果你", "累了", "就", "休息", "一下吧"], "en": "If you're tired, take a rest."}
+    ]
+  },
+  {
+    "id": "g3-16",
+    "level": 3,
+    "title": "除了…(以外) — except / besides",
+    "pattern": "除了 A (以外), S + 都 … / S + 还/也 …",
+    "explanation": "除了…以外 has two meanings, and the second clause tells you which. With 都 it means 'except A': 除了他以外，我们都去了 (he didn't go). With 还 or 也 it means 'besides A, also': 除了汉语，他还会说日语. 以外 is often left out.",
+    "examples": [
+      {"zh": "除了小李以外，我们都去了。", "py": "Chúle Xiǎo Lǐ yǐwài, wǒmen dōu qù le.", "en": "All of us went except Xiao Li."},
+      {"zh": "除了汉语，他还会说日语。", "py": "Chúle Hànyǔ, tā hái huì shuō Rìyǔ.", "en": "Besides Chinese, he can also speak Japanese."},
+      {"zh": "除了周末以外，我每天都上班。", "py": "Chúle zhōumò yǐwài, wǒ měi tiān dōu shàngbān.", "en": "I work every day except weekends."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "除了游泳以外，他___喜欢打篮球。", "answer": "还", "options": ["还", "都", "就", "才"], "en": "Besides swimming, he also likes playing basketball."},
+      {"type": "order", "tokens": ["除了", "他", "以外", "大家", "都来了"], "en": "Everyone came except him."}
+    ]
+  },
+  {
+    "id": "g3-17",
+    "level": 3,
+    "title": "不但…而且 — not only … but also",
+    "pattern": "S + 不但 + A, 而且 + (还/也) + B",
+    "explanation": "不但…而且 means 'not only … but also', with the second part going further than the first. If both clauses have the same subject, put the subject before 不但: 他不但会唱歌，而且唱得很好. If the subjects are different, 不但 comes before the first subject. 而且 is often followed by 还 or 也.",
+    "examples": [
+      {"zh": "这个苹果不但大，而且很甜。", "py": "Zhège píngguǒ búdàn dà, érqiě hěn tián.", "en": "This apple is not only big but also sweet."},
+      {"zh": "他不但会说汉语，而且说得很好。", "py": "Tā búdàn huì shuō Hànyǔ, érqiě shuō de hěn hǎo.", "en": "He not only speaks Chinese, he speaks it very well."},
+      {"zh": "不但我喜欢她，而且我的家人也都喜欢她。", "py": "Búdàn wǒ xǐhuan tā, érqiě wǒ de jiārén yě dōu xǐhuan tā.", "en": "Not only do I like her, my whole family likes her too."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这家饭馆的菜不但好吃，___很便宜。", "answer": "而且", "options": ["而且", "但是", "所以", "因为"], "en": "The food at this restaurant is not only tasty but also cheap."},
+      {"type": "order", "tokens": ["他", "不但", "会唱歌", "而且", "唱得很好"], "en": "He can not only sing, he sings very well."}
+    ]
+  },
+  {
+    "id": "g3-18",
+    "level": 3,
+    "title": "先…然后 / 再 — first … then",
+    "pattern": "S + 先 + V₁, 然后 / 再 + V₂",
+    "explanation": "先…然后/再 puts actions in order: 'first …, then …'. 先 and 再 are adverbs, so they go after the subject and right before the verb; 然后 starts the next clause and can be followed by 再 or 又. Use 再 for actions that haven't happened yet; for past events use 然后 (and 又).",
+    "examples": [
+      {"zh": "我们先吃饭，然后去看电影。", "py": "Wǒmen xiān chī fàn, ránhòu qù kàn diànyǐng.", "en": "Let's eat first, then go to a movie."},
+      {"zh": "你先洗手，再吃苹果。", "py": "Nǐ xiān xǐ shǒu, zài chī píngguǒ.", "en": "Wash your hands first, then eat the apple."},
+      {"zh": "他先去了银行，然后又去了超市。", "py": "Tā xiān qù le yínháng, ránhòu yòu qù le chāoshì.", "en": "He went to the bank first, and then to the supermarket."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你先做作业，___看电视。", "answer": "再", "options": ["再", "又", "也", "都"], "en": "Do your homework first, then watch TV."},
+      {"type": "order", "tokens": ["你", "先", "洗手", "然后", "再吃饭"], "en": "Wash your hands first, then eat."}
+    ]
+  },
+  {
+    "id": "g3-19",
+    "level": 3,
+    "title": "又…又 — both … and",
+    "pattern": "S + 又 + Adj/V₁ + 又 + Adj/V₂",
+    "explanation": "又…又 means 'both … and …', joining two qualities or actions that are true at the same time. The two parts should point the same way — both good or both bad: 又便宜又好吃, 又累又饿. Don't put 很 after 又, and don't use it for contrasts (use 虽然…但是 for those).",
+    "examples": [
+      {"zh": "这家饭馆的菜又便宜又好吃。", "py": "Zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.", "en": "The food at this restaurant is cheap and tasty."},
+      {"zh": "她又会唱歌又会跳舞。", "py": "Tā yòu huì chàng gē yòu huì tiàowǔ.", "en": "She can both sing and dance."},
+      {"zh": "我今天又累又饿。", "py": "Wǒ jīntiān yòu lèi yòu è.", "en": "I'm tired and hungry today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个房间又大___干净。", "answer": "又", "options": ["又", "也", "还", "和"], "en": "This room is big and clean."},
+      {"type": "order", "tokens": ["这个", "房间", "又大", "又干净"], "en": "This room is big and clean."}
+    ]
+  },
+  {
+    "id": "g3-20",
+    "level": 3,
+    "title": "为了 — in order to",
+    "pattern": "为了 + purpose, S + V … / S + V … 是为了 + purpose",
+    "explanation": "为了 means 'in order to / for the sake of' and introduces a goal. The 为了 part usually comes first: 为了学好汉语，她来中国留学了. To put the goal at the end, use 是为了: 我学汉语是为了去中国工作. Don't confuse it with 因为, which gives a reason, not a goal.",
+    "examples": [
+      {"zh": "为了身体健康，他每天早上跑步。", "py": "Wèile shēntǐ jiànkāng, tā měi tiān zǎoshang pǎobù.", "en": "To stay healthy, he runs every morning."},
+      {"zh": "为了学好汉语，她来中国留学了。", "py": "Wèile xué hǎo Hànyǔ, tā lái Zhōngguó liúxué le.", "en": "She came to study in China in order to learn Chinese well."},
+      {"zh": "我这么努力是为了我的家人。", "py": "Wǒ zhème nǔlì shì wèile wǒ de jiārén.", "en": "I work this hard for my family."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___买到票，他早上五点就去了。", "answer": "为了", "options": ["为了", "因为", "虽然", "如果"], "en": "To get a ticket, he went at five in the morning."},
+      {"type": "order", "tokens": ["我", "学汉语", "是为了", "去中国工作"], "en": "I'm learning Chinese so that I can work in China."}
+    ]
+  },
+  {
+    "id": "g3-21",
+    "level": 3,
+    "title": "关于 — about, concerning",
+    "pattern": "关于 + topic + 的 + N / 关于 + topic, S + V …",
+    "explanation": "关于 means 'about / concerning' and introduces a topic. It often makes a modifier with 的 (关于历史的书) or opens the sentence (关于这件事，我们明天再说). Unlike English, the 关于 phrase can't follow the noun: say 关于中国的书, not 书关于中国.",
+    "examples": [
+      {"zh": "我很喜欢看关于历史的书。", "py": "Wǒ hěn xǐhuan kàn guānyú lìshǐ de shū.", "en": "I love reading books about history."},
+      {"zh": "关于这件事，我们明天再说吧。", "py": "Guānyú zhè jiàn shì, wǒmen míngtiān zài shuō ba.", "en": "As for this matter, let's talk about it tomorrow."},
+      {"zh": "他给我讲了很多关于中国的故事。", "py": "Tā gěi wǒ jiǎng le hěn duō guānyú Zhōngguó de gùshi.", "en": "He told me lots of stories about China."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这是一个___中国文化的节目。", "answer": "关于", "options": ["关于", "根据", "为了", "除了"], "en": "This is a program about Chinese culture."},
+      {"type": "order", "tokens": ["我", "想买", "关于", "音乐的", "书"], "en": "I want to buy a book about music."}
+    ]
+  },
+  {
+    "id": "g3-22",
+    "level": 3,
+    "title": "根据 — according to, based on",
+    "pattern": "根据 + basis/source, S + V …",
+    "explanation": "根据 means 'according to / based on' and introduces the information, rule or situation that something is based on. The 根据 phrase usually comes at the start of the sentence or right before the verb. 根据 is also a noun meaning 'basis, grounds': 你这样说有根据吗？",
+    "examples": [
+      {"zh": "根据大家的意见，我们决定周末去爬山。", "py": "Gēnjù dàjiā de yìjiàn, wǒmen juédìng zhōumò qù pá shān.", "en": "Based on everyone's opinions, we decided to go hiking at the weekend."},
+      {"zh": "老师根据我们的水平选了这本书。", "py": "Lǎoshī gēnjù wǒmen de shuǐpíng xuǎn le zhè běn shū.", "en": "The teacher chose this book based on our level."},
+      {"zh": "你这样说有根据吗？", "py": "Nǐ zhèyàng shuō yǒu gēnjù ma?", "en": "Do you have any grounds for saying that?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "___这张地图，我们很快就找到了宾馆。", "answer": "根据", "options": ["根据", "关于", "为了", "除了"], "en": "Using this map, we found the hotel very quickly."},
+      {"type": "order", "tokens": ["请", "根据", "课文", "回答", "问题"], "en": "Please answer the questions based on the text."}
+    ]
+  },
+  {
+    "id": "g3-23",
+    "level": 3,
+    "title": "一直 — all along, continuously, straight",
+    "pattern": "S + 一直 + V / Adj",
+    "explanation": "一直 means 'all along / the whole time': an action or state continues without a break, often up to a certain point (一直等到十点). With directions it means 'straight': 一直往前走. Compare 总是 ('always', as a habit that repeats); 一直 stresses that something never stopped.",
+    "examples": [
+      {"zh": "雨一直下到晚上。", "py": "Yǔ yìzhí xià dào wǎnshang.", "en": "It kept raining until the evening."},
+      {"zh": "我一直想去中国旅游。", "py": "Wǒ yìzhí xiǎng qù Zhōngguó lǚyóu.", "en": "I've always wanted to travel to China."},
+      {"zh": "你一直往前走，就能看到银行。", "py": "Nǐ yìzhí wǎng qián zǒu, jiù néng kàn dào yínháng.", "en": "Go straight ahead and you'll see the bank."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我___等到十一点，他也没来。", "answer": "一直", "options": ["一直", "一下", "一共", "一定"], "en": "I waited until eleven, but he still didn't come."},
+      {"type": "order", "tokens": ["他", "一直", "在", "看书"], "en": "He's been reading the whole time."}
+    ]
+  },
+  {
+    "id": "g3-24",
+    "level": 3,
+    "title": "又, 再 and 还 — 'again'",
+    "pattern": "又 + V + 了 (already repeated) / 再 + V (will repeat) / 还 + 想/要/会 + V",
+    "explanation": "All three can mean 'again', but they are not interchangeable. 又 is for a repetition that has already happened: 他今天又迟到了. 再 is for a repetition that hasn't happened yet: 请再说一遍. 还 is used for a future repetition together with a modal verb such as 想, 要 or 会: 我明年还想来.",
+    "examples": [
+      {"zh": "他今天又迟到了。", "py": "Tā jīntiān yòu chídào le.", "en": "He was late again today."},
+      {"zh": "我没听清楚，请你再说一遍。", "py": "Wǒ méi tīng qīngchu, qǐng nǐ zài shuō yí biàn.", "en": "I didn't catch that — please say it again."},
+      {"zh": "这个地方太漂亮了，我明年还想来。", "py": "Zhège dìfang tài piàoliang le, wǒ míngnián hái xiǎng lái.", "en": "This place is so beautiful — I want to come again next year."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他上个星期迟到了，这个星期___迟到了。", "answer": "又", "options": ["又", "再", "才", "先"], "en": "He was late last week, and he was late again this week."},
+      {"type": "fill", "zh": "这个菜很好吃，我想___吃一碗。", "answer": "再", "options": ["再", "又", "才", "就"], "en": "This dish is delicious; I'd like to have another bowl."},
+      {"type": "order", "tokens": ["请你", "再", "说", "一遍"], "en": "Please say it again."}
+    ]
+  },
+  {
+    "id": "g3-25",
+    "level": 3,
+    "title": "有一点儿 vs 一点儿",
+    "pattern": "有(一)点儿 + Adj / Adj + 一点儿",
+    "explanation": "有一点儿 (often shortened to 有点儿) goes before an adjective or feeling verb and means 'a bit', usually about something unwelcome: 今天有点儿冷. 一点儿 goes after an adjective to mean 'a bit more …', in comparisons and requests: 请说慢一点儿. So 我一点儿累 and 请你有点儿快 are both wrong.",
+    "examples": [
+      {"zh": "这件衣服有一点儿贵。", "py": "Zhè jiàn yīfu yǒu yìdiǎnr guì.", "en": "This piece of clothing is a bit expensive."},
+      {"zh": "请你说慢一点儿。", "py": "Qǐng nǐ shuō màn yìdiǎnr.", "en": "Please speak a little more slowly."},
+      {"zh": "我今天有点儿不舒服。", "py": "Wǒ jīntiān yǒudiǎnr bù shūfu.", "en": "I'm not feeling very well today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "这个房间___小，我们换一个吧。", "answer": "有点儿", "options": ["有点儿", "一点儿", "很多", "多了"], "en": "This room is a bit small; let's change to another one."},
+      {"type": "fill", "zh": "这件太大了，有没有小___的？", "answer": "一点儿", "options": ["一点儿", "有点儿", "极了", "非常"], "en": "This one is too big. Do you have a slightly smaller one?"},
+      {"type": "order", "tokens": ["你", "能", "说", "慢一点儿", "吗"], "en": "Could you speak a little more slowly?"}
+    ]
+  },
+  {
+    "id": "g3-26",
+    "level": 3,
+    "title": "地 — describing how an action is done",
+    "pattern": "Adj / description + 地 + V",
+    "explanation": "地 (de) links a description to the verb that follows and tells how the action is done: 认真地学习, 高兴地说. Two-syllable adjectives and doubled forms like 慢慢 usually take 地. Keep the three de apart: 的 before a noun, 地 before a verb, 得 after a verb.",
+    "examples": [
+      {"zh": "他高兴地说：“我考得很好！”", "py": "Tā gāoxìng de shuō: “Wǒ kǎo de hěn hǎo!”", "en": "He said happily, “I did really well on the exam!”"},
+      {"zh": "我们要认真地复习。", "py": "Wǒmen yào rènzhēn de fùxí.", "en": "We need to review carefully."},
+      {"zh": "孩子们慢慢地走进了教室。", "py": "Háizimen mànmàn de zǒu jìn le jiàoshì.", "en": "The children slowly walked into the classroom."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "他很快___跑了过来。", "answer": "地", "options": ["地", "的", "得", "着"], "en": "He came running over quickly."},
+      {"type": "order", "tokens": ["她", "高兴", "地", "笑了"], "en": "She smiled happily."}
+    ]
+  },
+  {
+    "id": "g3-27",
+    "level": 3,
+    "title": "Duration complements — how long",
+    "pattern": "S + V + 了 + duration (+ O) (+ 了) / S + V + O + V + 了 + duration",
+    "explanation": "To say how long an action lasts, put the length of time after the verb: 我睡了八个小时. With an object, either repeat the verb (他学汉语学了两年) or put the time between the verb and the object (他学了两年汉语). An extra 了 at the end means it is still going on: 我学了两年汉语了 = 'I've been learning for two years (and still am)'.",
+    "examples": [
+      {"zh": "昨天晚上我睡了八个小时。", "py": "Zuótiān wǎnshang wǒ shuì le bā ge xiǎoshí.", "en": "Last night I slept for eight hours."},
+      {"zh": "他学汉语学了两年了。", "py": "Tā xué Hànyǔ xué le liǎng nián le.", "en": "He's been studying Chinese for two years."},
+      {"zh": "我在上海住了一个月。", "py": "Wǒ zài Shànghǎi zhù le yí ge yuè.", "en": "I lived in Shanghai for a month."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我等了他半个___。", "answer": "小时", "options": ["小时", "点", "时候", "时间"], "en": "I waited for him for half an hour."},
+      {"type": "order", "tokens": ["我", "学了", "两年", "汉语"], "en": "I studied Chinese for two years."}
+    ]
+  },
+  {
+    "id": "g3-28",
+    "level": 3,
+    "title": "Frequency complements — 次, 遍, 下",
+    "pattern": "S + V + (了/过) + number + 次/遍/下 (+ O)",
+    "explanation": "Verbal measure words count how many times an action happens: 次 (times), 遍 (times, from beginning to end), 下 (a quick action). They go after the verb and 了/过: 我去过两次上海. A place-name object can also come before the count (我去过上海两次), but a pronoun object must come first: 我找过他两次, not 我找过两次他.",
+    "examples": [
+      {"zh": "这个电影我看过三遍。", "py": "Zhège diànyǐng wǒ kàn guo sān biàn.", "en": "I've seen this movie three times."},
+      {"zh": "我去过两次上海。", "py": "Wǒ qù guo liǎng cì Shànghǎi.", "en": "I've been to Shanghai twice."},
+      {"zh": "我昨天找了你好几次。", "py": "Wǒ zuótiān zhǎo le nǐ hǎo jǐ cì.", "en": "I looked for you several times yesterday."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "请你把课文读一___。", "answer": "遍", "options": ["遍", "个", "本", "些"], "en": "Please read the text through once."},
+      {"type": "order", "tokens": ["我", "找过", "他", "两次"], "en": "I've looked for him twice."}
+    ]
+  },
+  {
+    "id": "g3-29",
+    "level": 3,
+    "title": "Question words + 都 / 也 — everyone, anything, anywhere",
+    "pattern": "谁/什么/哪儿/怎么 + 都/也 + V",
+    "explanation": "A question word followed by 都 or 也 means 'every-' or 'any-': 谁都知道 (everyone knows), 哪儿也不想去 (don't want to go anywhere). In negative sentences both 都 and 也 work; in positive ones use 都. The question word must come before 都/也, so an object moves in front of the verb: 他什么都吃, not 他吃什么都.",
+    "examples": [
+      {"zh": "这件事谁都知道。", "py": "Zhè jiàn shì shéi dōu zhīdào.", "en": "Everyone knows about this."},
+      {"zh": "我今天很累，哪儿也不想去。", "py": "Wǒ jīntiān hěn lèi, nǎr yě bù xiǎng qù.", "en": "I'm tired today and don't want to go anywhere."},
+      {"zh": "他什么都吃。", "py": "Tā shénme dōu chī.", "en": "He eats anything."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我今天太忙了，___都没吃。", "answer": "什么", "options": ["什么", "谁", "哪儿", "怎么"], "en": "I was so busy today that I didn't eat anything."},
+      {"type": "order", "tokens": ["我", "怎么", "也", "睡不着"], "en": "I just can't get to sleep, whatever I do."}
+    ]
+  },
+  {
+    "id": "g3-30",
+    "level": 3,
+    "title": "一…也/都 + 不/没 — not a single, not at all",
+    "pattern": "一 + MW (+ N) + 也/都 + 不/没 + V / 一点儿也不 + Adj",
+    "explanation": "To say 'not even one', put 一 + measure word (+ noun) before 也 or 都 and a negative verb: 一个人也没有, 一口饭都没吃. 一点儿也不 + adjective means 'not … at all': 一点儿也不累. The 一 phrase, including its noun, must come before 也/都.",
+    "examples": [
+      {"zh": "教室里一个人也没有。", "py": "Jiàoshì li yí ge rén yě méiyǒu.", "en": "There isn't a single person in the classroom."},
+      {"zh": "这个电影一点儿也不好看。", "py": "Zhège diànyǐng yìdiǎnr yě bù hǎokàn.", "en": "This movie isn't good at all."},
+      {"zh": "我今天一口饭都没吃。", "py": "Wǒ jīntiān yì kǒu fàn dōu méi chī.", "en": "I haven't eaten a single bite today."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我一点儿___不累。", "answer": "也", "options": ["也", "很", "就", "还"], "en": "I'm not tired at all."},
+      {"type": "order", "tokens": ["我", "一点儿", "也", "不", "饿"], "en": "I'm not hungry at all."}
+    ]
+  },
+  {
+    "id": "g3-31",
+    "level": 3,
+    "title": "不是…吗 — rhetorical questions",
+    "pattern": "S + 不是 + … + 吗？",
+    "explanation": "不是…吗 is a rhetorical question: 'Isn't it …? / Didn't you …?' The speaker believes the statement is true and is usually surprised, reminding someone, or mildly complaining. 不是 normally goes after the subject, right before the part being stressed, and 吗 ends the sentence.",
+    "examples": [
+      {"zh": "你不是去过上海吗？", "py": "Nǐ bú shì qù guo Shànghǎi ma?", "en": "Haven't you been to Shanghai? (I thought you had.)"},
+      {"zh": "他不是你的同学吗？你怎么不认识他？", "py": "Tā bú shì nǐ de tóngxué ma? Nǐ zěnme bú rènshi tā?", "en": "Isn't he your classmate? How come you don't know him?"},
+      {"zh": "今天不是星期六吗？你怎么还去上班？", "py": "Jīntiān bú shì xīngqīliù ma? Nǐ zěnme hái qù shàngbān?", "en": "Isn't today Saturday? Why are you still going to work?"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你不是说今天下午来___？怎么没来？", "answer": "吗", "options": ["吗", "呢", "吧", "啊"], "en": "Didn't you say you'd come this afternoon? Why didn't you?"},
+      {"type": "order", "tokens": ["你", "不是", "喜欢", "吃鱼吗"], "en": "Don't you like fish? (I thought you did.)"}
+    ]
+  },
+  {
+    "id": "g3-32",
+    "level": 3,
+    "title": "Adj + 极了 — extremely",
+    "pattern": "Adj / feeling verb + 极了",
+    "explanation": "极了 after an adjective or feeling verb means 'extremely / really': 好极了, 高兴极了. It is informal and expresses strong feeling. Don't put 很 or 非常 in front (很好极了 is wrong), don't use it in 比 sentences, and don't negate it.",
+    "examples": [
+      {"zh": "考试考得很好，她高兴极了。", "py": "Kǎoshì kǎo de hěn hǎo, tā gāoxìng jí le.", "en": "She did really well on the exam and was overjoyed."},
+      {"zh": "这家饭馆的饺子好吃极了。", "py": "Zhè jiā fànguǎn de jiǎozi hǎochī jí le.", "en": "The dumplings at this restaurant are absolutely delicious."},
+      {"zh": "今天热极了，我们去游泳吧。", "py": "Jīntiān rè jí le, wǒmen qù yóuyǒng ba.", "en": "It's extremely hot today — let's go swimming."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "你的汉语说得好___了！", "answer": "极", "options": ["极", "很", "太", "真"], "en": "You speak Chinese extremely well!"},
+      {"type": "order", "tokens": ["这个", "西瓜", "甜", "极了"], "en": "This watermelon is really sweet."}
+    ]
+  },
+  {
+    "id": "g3-33",
+    "level": 3,
+    "title": "其实 — actually, in fact",
+    "pattern": "…, 其实 + real situation",
+    "explanation": "其实 means 'actually / in fact' and introduces the real situation, usually correcting what seems to be true or what someone thinks. It goes at the start of a clause or right after the subject: 他看起来很年轻，其实已经五十多岁了. Unlike English 'actually', it isn't used as an empty filler word.",
+    "examples": [
+      {"zh": "他看起来很年轻，其实已经五十多岁了。", "py": "Tā kàn qǐlai hěn niánqīng, qíshí yǐjīng wǔshí duō suì le.", "en": "He looks young, but he's actually over fifty."},
+      {"zh": "大家都以为她是中国人，其实她是日本人。", "py": "Dàjiā dōu yǐwéi tā shì Zhōngguórén, qíshí tā shì Rìběnrén.", "en": "Everyone thought she was Chinese, but she's actually Japanese."},
+      {"zh": "这个问题其实很简单。", "py": "Zhège wèntí qíshí hěn jiǎndān.", "en": "This problem is actually very simple."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我以为他不会来，___他早就到了。", "answer": "其实", "options": ["其实", "而且", "所以", "因为"], "en": "I thought he wouldn't come, but in fact he had arrived long before."},
+      {"type": "order", "tokens": ["他", "看起来", "很年轻", "其实", "五十多岁了"], "en": "He looks young, but he's actually over fifty."}
+    ]
+  },
+  {
+    "id": "g3-34",
+    "level": 3,
+    "title": "终于 — finally, at last",
+    "pattern": "S + 终于 + V (+ 了)",
+    "explanation": "终于 means 'finally / at last' after waiting, effort or difficulty, and the result is usually one that was hoped for. It goes after the subject and right before the verb, and the sentence normally ends with 了. Compare 最后 ('lastly, in the end'), which mainly marks the last step in a sequence.",
+    "examples": [
+      {"zh": "等了一个小时，公交车终于来了。", "py": "Děng le yí ge xiǎoshí, gōngjiāochē zhōngyú lái le.", "en": "After waiting an hour, the bus finally came."},
+      {"zh": "经过努力，他终于考上了大学。", "py": "Jīngguò nǔlì, tā zhōngyú kǎo shang le dàxué.", "en": "After a lot of hard work, he finally got into university."},
+      {"zh": "作业终于写完了！", "py": "Zuòyè zhōngyú xiě wán le!", "en": "The homework is finally done!"}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "我找了半天，___找到了我的手机。", "answer": "终于", "options": ["终于", "一直", "先", "再"], "en": "I searched for ages and finally found my phone."},
+      {"type": "order", "tokens": ["雨", "终于", "不", "下了"], "en": "The rain has finally stopped."}
+    ]
+  },
+  {
+    "id": "g3-35",
+    "level": 3,
+    "title": "才 vs 就 with times and amounts",
+    "pattern": "time/amount + 就 + V + 了 (early, quick) / time/amount + 才 + V (late, slow)",
+    "explanation": "After a time or amount, 就 shows the speaker feels it was early, quick or easy, and the sentence usually ends in 了; 才 shows it was late, slow or difficult, and doesn't take 了. 他六点就来了 = he came as early as six; 他十点才来 = he didn't come until ten. Before a number, 才 can also mean 'only': 他才五岁.",
+    "examples": [
+      {"zh": "电影七点开始，他六点就来了。", "py": "Diànyǐng qī diǎn kāishǐ, tā liù diǎn jiù lái le.", "en": "The movie started at seven, and he was already here at six."},
+      {"zh": "我等了他一个小时，他才来。", "py": "Wǒ děng le tā yí ge xiǎoshí, tā cái lái.", "en": "I waited for him for an hour before he finally showed up."},
+      {"zh": "她才五岁，就会写很多汉字了。", "py": "Tā cái wǔ suì, jiù huì xiě hěn duō Hànzì le.", "en": "She's only five, but she can already write lots of characters."}
+    ],
+    "drills": [
+      {"type": "fill", "zh": "昨天晚上我十二点___睡觉，所以今天很累。", "answer": "才", "options": ["才", "就", "都", "再"], "en": "I didn't go to bed until twelve last night, so I'm tired today."},
+      {"type": "order", "tokens": ["这个", "孩子", "才", "三岁"], "en": "This child is only three."}
+    ]
+  }
+]

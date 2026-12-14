@@ -1,0 +1,116 @@
+import { useEffect, useRef, useState } from 'preact/hooks';
+import { Download, Upload, Volume2 } from 'lucide-preact';
+import { useApp } from '../store';
+import { defaultState, exportBackup, importBackup, flushState, type Settings as S } from '../../core/store';
+import { setRetention } from '../../core/srs';
+import { hasWebSpeech, offlineModelCached, offlineModelUrl, loadOfflineModel } from '../../speech/recognizer';
+import { hasChineseVoice, speak } from '../../speech/tts';
+
+export function Settings() {
+  const ctx = useApp();
+  const { state, update } = ctx;
+  const s = state.settings;
+  const set = <K extends keyof S>(k: K, v: S[K]) => update((st) => ({ ...st, settings: { ...st.settings, [k]: v } }));
+  const [voice, setVoice] = useState<boolean | null>(null);
+  const [model, setModel] = useState<'unknown' | 'missing' | 'downloading' | 'ready' | 'error'>('unknown');
+  const [confirm, setConfirm] = useState('');
+  const file = useRef<HTMLInputElement>(null);
+  useEffect(() => { hasChineseVoice().then(setVoice); offlineModelCached().then((c) => setModel(c ? 'ready' : 'missing')).catch(() => setModel('missing')); }, []);
+
+  const downloadModel = async () => {
+    setModel('downloading');
+    try {
+      const res = await fetch(offlineModelUrl());
+      if (!res.ok) throw new Error(String(res.status));
+      if ((res.headers.get('content-type') ?? '').includes('html')) throw new Error('missing');
+      // store it in the same cache the service worker serves it from, even if the worker isn't active yet
+      if ('caches' in globalThis) await (await caches.open('vosk-model')).put(new URL(offlineModelUrl(), location.href).href, res);
+      else await res.arrayBuffer();
+      await loadOfflineModel();
+      setModel('ready');
+      ctx.toast('Offline speech model ready. Speaking practice now works without internet.');
+    } catch { setModel('error'); }
+  };
+  const doExport = () => {
+    const url = URL.createObjectURL(exportBackup(state));
+    const a = document.createElement('a');
+    a.href = url; a.download = `hsk-sprint-backup-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  };
+  const doImport = async (f: File) => {
+    try {
+      const n = await importBackup(f);
+      update(() => n); await flushState();
+      ctx.toast(`Backup restored: ${n.lessonsDone} lessons, ${Object.keys(n.deck).length} cards.`);
+    } catch (e) { ctx.toast((e as Error).message); }
+  };
+
+  return (
+    <div class="page settings">
+      <header class="page-head"><h1>Settings</h1></header>
+
+      <section class="panel"><h2>Plan</h2>
+        <div class="setting"><div class="grow"><label class="label" for="start">Course start date</label><p>Lesson 1 was day 1. Moving it changes how far ahead or behind you are, not your progress.</p></div>
+          <input id="start" class="input" type="date" value={s.startDate} onChange={(e) => set('startDate', (e.target as HTMLInputElement).value)} /></div>
+        <div class="setting"><div class="grow"><label class="label" for="cap">Most reviews per session</label><p>Cards past this wait until the next session.</p></div>
+          <select id="cap" class="input" value={s.maxReviews} onChange={(e) => set('maxReviews', +(e.target as HTMLSelectElement).value)}>{[100, 150, 250, 400, 0].map((v) => <option value={v}>{v || 'No limit'}</option>)}</select></div>
+        <div class="setting"><div class="grow"><label class="label" for="ret">Target recall</label><p>Higher means more reviews and better memory. 90% suits a fast pace.</p></div>
+          <select id="ret" class="input" value={s.retention} onChange={(e) => { const v = +(e.target as HTMLSelectElement).value; set('retention', v); setRetention(v); }}>{[0.85, 0.9, 0.93, 0.95].map((v) => <option value={v}>{Math.round(v * 100)}%</option>)}</select></div>
+      </section>
+
+      <section class="panel"><h2>Speech</h2>
+        <Toggle id="speaking" label="Speaking exercises" note="Say words aloud and get them checked. Turn off when you can't talk." checked={s.speaking} onChange={(v) => set('speaking', v)} />
+        <Toggle id="listening" label="Listening exercises" note="Audio questions. Turn off without headphones in quiet places." checked={s.listening} onChange={(v) => set('listening', v)} />
+        <div class="setting"><div class="grow"><label class="label" for="eng">Recognition</label>
+          <p>{hasWebSpeech() ? 'Online uses Google speech in Chrome (most accurate). Offline works anywhere, also without Google services.' : 'This browser has no built-in recognition, so the offline model is used.'}</p></div>
+          <select id="eng" class="input" value={s.engine} onChange={(e) => set('engine', (e.target as HTMLSelectElement).value as S['engine'])}>
+            <option value="auto">Automatic</option><option value="google">Online (Google)</option><option value="offline">Offline</option></select></div>
+        <div class="setting"><div class="grow"><span class="label">Offline speech model</span>
+          <p>{model === 'ready' ? 'Downloaded. Speaking works without internet.' : model === 'downloading' ? 'Downloading about 42 MB…' : model === 'error' ? 'Download failed. Check your connection and try again.' : 'About 42 MB, downloaded once. Needed if Google speech isn\'t available.'}</p></div>
+          {model !== 'ready' && <button class="btn btn-secondary btn-sm" onClick={downloadModel} aria-disabled={model === 'downloading'}><Download size={16} aria-hidden="true" /> {model === 'downloading' ? 'Downloading…' : 'Download'}</button>}</div>
+        <Toggle id="tones" label="Tone checker" note="Analyses your pitch while you speak and shows your tone curves. An estimate." checked={s.toneCheck} onChange={(v) => set('toneCheck', v)} />
+        <div class="setting"><div class="grow"><label class="label" for="rate">Voice speed</label>
+          <p>{voice === false ? 'No Chinese voice found. Install one: Android Settings → Accessibility → Text-to-speech → Google → Install voice data → Chinese (Mandarin).' : 'Speed of the word audio.'}</p></div>
+          <select id="rate" class="input" value={s.ttsRate} onChange={(e) => set('ttsRate', +(e.target as HTMLSelectElement).value)}>{[0.6, 0.75, 0.85, 1].map((v) => <option value={v}>{v === 1 ? 'Normal' : `${Math.round(v * 100)}%`}</option>)}</select>
+          <button class="icon-btn" onClick={() => speak('你好，我们开始学习吧。', s.ttsRate)} aria-label="Test voice"><Volume2 size={20} aria-hidden="true" /></button></div>
+      </section>
+
+      <section class="panel"><h2>Display</h2>
+        <div class="setting"><div class="grow"><label class="label" for="theme">Theme</label><p>System follows your tablet's dark mode.</p></div>
+          <select id="theme" class="input" value={s.theme} onChange={(e) => set('theme', (e.target as HTMLSelectElement).value as S['theme'])}><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+        <Toggle id="tc" label="Tone colours" note="Colour hanzi and pinyin by tone: 1 teal, 2 green, 3 amber, 4 purple. Tone marks stay either way." checked={s.toneColors} onChange={(v) => set('toneColors', v)} />
+      </section>
+
+      <section class="panel"><h2>Backup</h2>
+        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Your progress lives only on this tablet. Export a backup now and then; clearing Chrome's data would erase it.</p>
+        <div class="row gap-3 wrap" style={{ marginTop: 'var(--s-4)' }}>
+          <button class="btn btn-secondary" onClick={doExport}><Download size={18} aria-hidden="true" /> Export backup</button>
+          <button class="btn btn-secondary" onClick={() => file.current?.click()}><Upload size={18} aria-hidden="true" /> Restore from file</button>
+          <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) doImport(f); }} />
+        </div>
+      </section>
+
+      <section class="panel danger-zone"><h2>Reset progress</h2>
+        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Deletes every card, lesson and test result on this tablet. Export a backup first. Type <strong>reset</strong> to confirm.</p>
+        <div class="row gap-3 wrap" style={{ marginTop: 'var(--s-4)' }}>
+          <input class="input" value={confirm} onInput={(e) => setConfirm((e.target as HTMLInputElement).value)} aria-label="Type reset to confirm" placeholder="reset" />
+          <button class="btn btn-danger" aria-disabled={confirm !== 'reset'} onClick={() => { if (confirm !== 'reset') return; update((st) => ({ ...defaultState(), settings: st.settings })); setConfirm(''); ctx.toast('Progress reset.'); }}>Reset all progress</button>
+        </div>
+      </section>
+
+      <section class="credits small muted prose">
+        <h2 style={{ color: 'var(--text)' }}>About</h2>
+        <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Stroke quiz: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
+      </section>
+    </div>
+  );
+}
+
+function Toggle({ id, label, note, checked, onChange }: { id: string; label: string; note: string; checked: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <div class="setting">
+      <div class="grow"><label class="label" for={id}>{label}</label><p>{note}</p></div>
+      <input id={id} type="checkbox" role="switch" class="switch" checked={checked} onChange={(e) => onChange((e.target as HTMLInputElement).checked)} />
+    </div>
+  );
+}
