@@ -3,11 +3,12 @@
 // cc-cedict (English meanings), hsk-sentences-audio (examples), hanzi-writer-data (strokes).
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { toNumbered, normPy } from './pinyin-util.mjs';
 
 const require = createRequire(import.meta.url);
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const nm = (p) => path.join(root, 'node_modules', p);
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 

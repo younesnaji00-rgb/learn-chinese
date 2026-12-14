@@ -140,31 +140,46 @@ h3 { font-size: var(--fs-16); line-height: 1.3; font-weight: var(--w-semibold); 
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
 
 /* ---------- home ---------- */
-.home-grid { display: grid; grid-template-columns: minmax(320px, 400px) 1fr; gap: var(--s-6); align-items: start; }
-@media (max-width: 900px) { .home-grid { grid-template-columns: 1fr; } }
-.today { position: sticky; top: var(--s-6); }
-.lesson-preview { font-size: var(--fs-24); line-height: 1.4; color: var(--text); display: flex; flex-wrap: wrap; gap: 0 var(--s-4); }
-.levels { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s-3); }
+/* two cards to a row on every screen size */
+.cards-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+.card-c { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-3) var(--s-4); min-width: 0; }
+.home-intro { margin: calc(var(--s-3) * -1) 0 var(--s-3); }
+/* only the three actions stay on screen while scrolling */
+.today-bar {
+  position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2);
+  margin: 0 calc(var(--s-4) * -1) var(--s-4); padding: calc(var(--s-2) + env(safe-area-inset-top)) var(--s-4) var(--s-2);
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.today-btn { position: relative; flex-direction: column; gap: 2px; min-height: 60px; padding: var(--s-1) var(--s-2); font-size: var(--fs-14); white-space: normal; text-align: center; line-height: 1.15; }
+.today-btn .count { position: absolute; top: 6px; right: 8px; }
+.today-cards { margin-bottom: var(--s-6); }
+.lesson-preview { font-size: var(--fs-20); line-height: 1.3; color: var(--text); display: flex; flex-wrap: wrap; gap: 0 var(--s-2); }
+.levels { list-style: none; margin: 0; padding: 0; }
 .level-card {
-  display: flex; gap: var(--s-4); align-items: center; padding: var(--s-4) var(--s-5); text-decoration: none; color: inherit;
+  height: 100%; display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-3) var(--s-4); text-decoration: none; color: inherit;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-l);
   transition: background var(--t-fast) var(--ease-out), border-color var(--t-fast) var(--ease-out);
 }
 .level-card.current { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
 @media (hover: hover) { .level-card:hover { background: var(--surface-2); } }
 .level-card:active { background: var(--surface-2); }
-.level-id { width: 56px; height: 56px; flex: none; display: grid; place-items: center; font-size: var(--fs-30); color: var(--text-2); border-radius: var(--r-m); background: var(--surface-2); }
+.level-id { width: 32px; height: 32px; flex: none; display: grid; place-items: center; font-size: var(--fs-18); color: var(--text-2); border-radius: var(--r-s); background: var(--surface-2); }
 .level-card.current .level-id { color: var(--primary-text); background: var(--primary-tint); }
-.level-title { font-size: var(--fs-18); }
-.level-pct { width: 40px; text-align: right; }
+.level-title { font-size: var(--fs-16); }
+.level-now { color: var(--primary-text); font-weight: var(--w-semibold); }
 
 /* ---------- level ---------- */
 .back { margin: calc(var(--s-3) * -1) 0 var(--s-3) calc(var(--s-3) * -1); }
-.level-head { display: flex; gap: var(--s-6); align-items: flex-end; flex-wrap: wrap; }
-.level-actions { flex: none; }
-.section-h { margin: var(--s-7) 0 var(--s-4); }
-.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: var(--s-4); }
-.skill { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-4); }
+.level-head { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-3) var(--s-4); }
+.level-head h1 { font-size: var(--fs-24); }
+.level-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); margin-top: var(--s-1); }
+.level-actions .btn { min-height: 44px; padding: 0 var(--s-3); font-size: var(--fs-14); }
+.section-h { margin: var(--s-6) 0 var(--s-3); }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+.skill { display: flex; flex-direction: column; gap: var(--s-2); padding: var(--s-3); min-width: 0; }
+.skill h3 { font-size: var(--fs-14); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.skill .btn-sm { min-height: 36px; padding: 0 var(--s-2); }
+.skill .row.gap-2 { gap: 6px; }
 .skill .skill-icon { color: var(--text-2); }
 .skill.off { opacity: 0.6; }
 .skill-actions { margin-top: auto; padding-top: var(--s-2); }
@@ -320,7 +335,9 @@ mark { background: var(--primary-tint); color: var(--primary-text); border-radiu
 .score { font-size: var(--fs-48); line-height: 1; letter-spacing: -0.02em; }
 
 /* ---------- review / library / progress / settings ---------- */
-.review-grid, .progress-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s-4); }
+.review-grid, .progress-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
+.review-grid > .panel, .progress-grid > .panel { padding: var(--s-3) var(--s-4); gap: var(--s-2); min-width: 0; }
+.review-grid .btn-sm { white-space: normal; text-align: center; line-height: 1.15; padding: 0 var(--s-2); }
 .seg { display: inline-flex; padding: 3px; background: var(--surface-2); border-radius: var(--r-m); gap: 2px; flex-wrap: wrap; }
 .seg button { min-height: 40px; padding: 0 var(--s-3); border: 0; border-radius: calc(var(--r-m) - 3px); background: transparent; cursor: pointer; font-size: var(--fs-14); font-weight: var(--w-medium); color: var(--text-2); }
 .seg button[aria-selected='true'], .seg button[aria-checked='true'] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px oklch(0% 0 0 / 0.08); }
@@ -376,7 +393,8 @@ mark { background: var(--primary-tint); color: var(--primary-text); border-radiu
   .page { padding: var(--s-4) var(--s-4) var(--s-7); }
   .panel { padding: var(--s-4); border-radius: var(--r-m); }
   .rail a { font-size: 11px; min-height: 52px; gap: 2px; }
-  .skills { grid-template-columns: 1fr; }
+  .skill-about { display: none; }
+  .big-num { font-size: var(--fs-24); }
   .ex { padding: var(--s-4) var(--s-4) 0; gap: var(--s-4); }
   .prompt-en { font-size: var(--fs-20); }
   .options { grid-template-columns: 1fr; }

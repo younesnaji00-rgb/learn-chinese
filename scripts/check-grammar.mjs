@@ -2,7 +2,8 @@
 // Usage: node scripts/check-grammar.mjs 3
 import fs from 'node:fs';
 import path from 'node:path';
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const level = +process.argv[2];
 const file = path.join(root, `src/content/grammar/hsk${level}.json`);
 const chars = JSON.parse(fs.readFileSync(path.join(root, 'public/data/chars.json'), 'utf8'));

@@ -45,18 +45,14 @@ export function Level({ level }: { level: number }) {
     <div class="page">
       <a class="btn btn-ghost back" href="#/"><ArrowLeft size={18} aria-hidden="true" /> Home</a>
       <header class="level-head panel">
-        <div class="stack gap-3 grow">
-          <div class="row gap-3 wrap" style={{ alignItems: 'baseline' }}>
-            <h1>HSK {level}</h1>
-            <span class="muted num">{fmt(p.newWords)} new words · {fmt(p.totalWords)} total · weeks {w.from}–{w.to}</span>
-          </div>
-          <div class="row gap-3">
-            <div class="grow"><Bar value={p.pct} label={`HSK ${level} completion`} ok={p.pct >= 0.999} /></div>
-            <span class="num">{pct(p.pct)}</span>
-          </div>
-          <span class="small muted num">Lessons {p.lessons.done}/{p.lessons.total}{bestMock >= 0 ? ` · Best level test ${bestMock}%` : ''}</span>
+        <div class="row gap-3" style={{ alignItems: 'baseline' }}>
+          <h1>HSK {level}</h1>
+          <span class="small muted num grow">{fmt(p.newWords)} new · {fmt(p.totalWords)} total · weeks {w.from}–{w.to}</span>
+          <span class="num small">{pct(p.pct)}</span>
         </div>
-        <div class="row gap-3 wrap level-actions">
+        <Bar value={p.pct} label={`HSK ${level} completion`} ok={p.pct >= 0.999} />
+        <span class="tiny muted num">Lessons {p.lessons.done}/{p.lessons.total}{bestMock >= 0 ? ` · Best level test ${bestMock}%` : ''}</span>
+        <div class="level-actions">
           {nextHere
             ? <button class="btn btn-primary" onClick={() => ctx.run(lessonSession(course, state.deck, nextHere.n, prefs))}>Learn lesson {nextHere.n} <ArrowRight size={18} aria-hidden="true" /></button>
             : <span class="chip ok"><Check size={14} aria-hidden="true" /> All lessons done</span>}
@@ -79,8 +75,8 @@ export function Level({ level }: { level: number }) {
                 <span class="num small">{pct(sp.pct)}</span>
               </div>
               <Bar value={sp.pct} label={`${m.name} completion`} ok={sp.pct >= 0.999} />
-              <p class="small muted num">{off ? 'Turned off in Settings' : `${fmt(sp.done)} of ${fmt(sp.total)} ${m.unit} done${sp.started > sp.done ? ` · ${fmt(sp.started - sp.done)} started` : ''}`}</p>
-              <p class="small faint">{m.about}</p>
+              <p class="tiny muted num">{off ? 'Turned off in Settings' : `${fmt(sp.done)} of ${fmt(sp.total)} ${m.unit} done${sp.started > sp.done ? ` · ${fmt(sp.started - sp.done)} started` : ''}`}</p>
+              <p class="tiny faint skill-about">{m.about}</p>
               <div class="row gap-2 skill-actions">
                 <button class="btn btn-secondary btn-sm grow" onClick={() => learn(s)}>{s === 'reading' && nextHere ? `Lesson ${nextHere.n}` : 'Learn'}</button>
                 <button class="btn btn-ghost btn-sm" onClick={() => test(s)}>Test</button>
