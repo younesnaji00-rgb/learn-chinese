@@ -1,6 +1,6 @@
 import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight } from 'lucide-preact';
 import type { Skill } from '../../core/types';
-import { useApp } from '../store';
+import { navigate, useApp } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks } from '../plan';
 import { levelProgress } from '../../core/progress';
@@ -30,6 +30,7 @@ export function Level({ level }: { level: number }) {
   const bestMock = levelTests.reduce((b, t) => Math.max(b, t.score), -1);
 
   const learn = (skill: Skill) => {
+    if (skill === 'writing') return navigate(`/copybook/${level}`);
     const plan = skillLearn(course, state.deck, level, skill, state.lessonsDone, now, prefs);
     if (plan.kind === 'lesson') ctx.run(lessonSession(course, state.deck, plan.lesson, prefs));
     else if (plan.kind === 'session') ctx.run(plan.spec);

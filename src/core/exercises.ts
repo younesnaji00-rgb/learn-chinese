@@ -9,7 +9,7 @@ export type Exercise =
   | { type: 'listen'; cardId: string; word: Word; options: Word[]; skill: 'listening' } // audio -> pick hanzi
   | { type: 'tone'; cardId: string; word: Word; options: string[]; answer: string; skill: 'listening' } // audio -> tones
   | { type: 'speak'; cardId: string; word: Word; skill: 'speaking' } // read aloud, scored
-  | { type: 'write'; cardId: string; char: string; skill: 'writing' } // stroke quiz
+  | { type: 'write'; cardId: string; char: string; skill: 'writing'; rounds: Round[] } // copybook writing
   | { type: 'grammar'; cardId: string; grammarId: string; drill: number; skill: 'grammar' }
   | { type: 'sentence-listen'; cardId: string; sentenceId: string; options: string[]; answer: string; skill: 'listening' }
   | { type: 'sentence-read'; cardId: string; sentenceId: string; word: Word; options: Word[]; skill: 'reading' };
@@ -20,6 +20,14 @@ export interface ExercisePrefs { speaking: boolean; listening: boolean }
 const WORD_ROTATION: Exercise['type'][] = ['read', 'listen', 'speak', 'meaning', 'tone', 'speak', 'read', 'listen'];
 
 const toneOf = (pn: string) => pn.split(' ').map((s) => s.slice(-1)).join('');
+
+/** Copybook rounds: trace a faint model, then half the strokes shown, then a blank grid from memory. */
+export type Round = 'trace' | 'half' | 'blank';
+export function roundsFor(card: CardState | undefined): Round[] {
+  if (!card || card.reps === 0) return ['trace', 'half', 'blank'];
+  if (card.stability < 7) return ['half', 'blank'];
+  return ['blank'];
+}
 
 export function rng(seed: number) {
   let s = seed >>> 0 || 1;
@@ -58,7 +66,7 @@ export function toneOptions(word: Word, rand = Math.random): { options: string[]
 
 export function exerciseFor(course: Course, id: string, card: CardState | undefined, known: Set<number>, prefs: ExercisePrefs, rand = Math.random, force?: Exercise['type']): Exercise {
   const { kind, ref } = parseCardId(id);
-  if (kind === 'c') return { type: 'write', cardId: id, char: ref, skill: 'writing' };
+  if (kind === 'c') return { type: 'write', cardId: id, char: ref, skill: 'writing', rounds: roundsFor(card) };
   if (kind === 'g') {
     const g = course.grammarById.get(ref)!;
     return { type: 'grammar', cardId: id, grammarId: ref, drill: (card?.turn ?? 0) % g.drills.length, skill: 'grammar' };

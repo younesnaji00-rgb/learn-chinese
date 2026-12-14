@@ -10,6 +10,7 @@ import type { TestResult } from '../core/testBuilder';
 import { AppCtx, navigate, type Ctx } from './store';
 import { Home } from './screens/Home';
 import { Level } from './screens/Level';
+import { Copybook } from './screens/Copybook';
 import { Review } from './screens/Review';
 import { Library } from './screens/Library';
 import { Progress } from './screens/Progress';
@@ -111,7 +112,7 @@ export function App() {
   const due = dueCount(ctx.state.deck, Date.now());
   const [, top, arg] = route.split('/');
   const nav = [
-    { path: '/', label: 'Home', icon: HomeIcon, match: top === '' || top === 'level' },
+    { path: '/', label: 'Home', icon: HomeIcon, match: top === '' || top === 'level' || top === 'copybook' },
     { path: '/review', label: 'Review', icon: Layers, match: top === 'review', badge: due },
     { path: '/library', label: 'Library', icon: BookOpen, match: top === 'library' },
     { path: '/progress', label: 'Progress', icon: ChartColumn, match: top === 'progress' },
@@ -135,6 +136,7 @@ export function App() {
         </nav>
         <main class="main" ref={mainRef}>
           {top === 'level' ? <Level level={+arg} /> :
+            top === 'copybook' ? <Copybook level={+arg} /> :
             top === 'review' ? <Review /> :
             top === 'library' ? <Library /> :
             top === 'progress' ? <Progress /> :

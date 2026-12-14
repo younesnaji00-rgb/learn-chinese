@@ -1,8 +1,10 @@
-// Grammar drills: fill the gap, or put the words in order.
+// Grammar drills as puzzles: build the whole sentence tile by tile from the English.
+// The grammar point's title stays hidden until you check, so it can't give the answer away.
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { ArrowRight, Check, X, Undo2 } from 'lucide-preact';
+import { ArrowRight, Check, X, Undo2, ThumbsUp } from 'lucide-preact';
+import { pinyin } from 'pinyin-pro';
 import type { Exercise } from '../../core/exercises';
-import { shuffle } from '../../core/exercises';
+import { buildPuzzle, bankOf, isCorrect } from '../../core/grammarPuzzle';
 import { Rating } from '../../core/srs';
 import { useApp } from '../store';
 import { Actions, SentenceAudio, useKey, type ExProps } from './common';
@@ -12,78 +14,75 @@ type Of<T extends Exercise['type']> = Extract<Exercise, { type: T }>;
 export function GrammarCard({ ex, onDone }: ExProps<Of<'grammar'>>) {
   const { course } = useApp();
   const g = course.grammarById.get(ex.grammarId)!;
-  const d = g.drills[ex.drill % g.drills.length];
-  const [picked, setPicked] = useState<number | null>(null);
+  const puzzle = useMemo(() => buildPuzzle(g, ex.drill, course), [ex.cardId, ex.drill]);
+  const bank = useMemo(() => bankOf(puzzle), [puzzle]);
   const [order, setOrder] = useState<number[]>([]);
   const [checked, setChecked] = useState(false);
-  const tokens = useMemo(() => (d.type === 'order' ? shuffleNot(d.tokens) : []), [ex.cardId, ex.drill]);
-  useEffect(() => { setPicked(null); setOrder([]); setChecked(false); }, [ex.cardId, ex.drill]);
+  const [overruled, setOverruled] = useState(false);
+  useEffect(() => { setOrder([]); setChecked(false); setOverruled(false); }, [puzzle]);
 
-  const answerText = d.type === 'fill' ? d.zh.replace('___', d.answer) : d.tokens.join('');
-  const correct = d.type === 'fill'
-    ? picked !== null && d.options[picked] === d.answer
-    : [d.tokens, ...(d.accept ?? [])].some((acc) => acc.join('') === order.map((i) => tokens[i]).join(''));
-  const done = d.type === 'fill' ? picked !== null : checked;
-  const next = () => onDone({ correct, grade: correct ? Rating.Good : Rating.Again });
-  useKey(['Enter'], () => { if (done) next(); else if (d.type === 'order' && order.length === tokens.length) setChecked(true); }, [done, order.length]);
+  const placed = order.map((i) => bank[i]);
+  const correct = isCorrect(puzzle, placed);
+  const answer = puzzle.tiles.join('') + puzzle.end;
+  const ready = order.length > 0;
+  const check = () => { if (ready) setChecked(true); };
+  const next = () => onDone(correct ? { correct: true, grade: Rating.Good } : overruled ? { correct: true, grade: Rating.Hard } : { correct: false, grade: Rating.Again });
+  useKey(['Enter'], () => (checked ? next() : check()), [checked, ready, correct, overruled]);
+  useKey(['Backspace'], () => !checked && setOrder((o) => o.slice(0, -1)), [checked]);
+
+  const ok = correct || overruled;
 
   return (
-    <div class="ex card-ex">
+    <div class="ex card-ex puzzle">
       <div class="prompt center">
-        <span class="eyebrow">{g.title}</span>
-        {d.type === 'fill' ? (
-          <p class="han prompt-sentence" lang="zh-CN">
-            {d.zh.split('___').map((part, i, arr) => (
-              <>{part}{i < arr.length - 1 && <span class={`gap${picked !== null ? (correct ? ' good' : ' bad') : ''}`}>{picked !== null ? d.options[picked] : '　　'}</span>}</>
-            ))}
-          </p>
-        ) : (
-          <div class={`order-line han${checked ? (correct ? ' good' : ' bad') : ''}`} lang="zh-CN" aria-label="Your sentence">
-            {order.length ? order.map((i) => <button class="token placed" onClick={() => !checked && setOrder(order.filter((x) => x !== i))}>{tokens[i]}</button>) : <span class="faint small" lang="en">Tap the words in order</span>}
+        <span class="eyebrow">{checked ? g.title : 'Build the sentence'}</span>
+        <p class="prompt-en puzzle-en">{puzzle.en}</p>
+        <div class={`order-line han${checked ? (ok ? ' good' : ' bad') : ''}`} lang="zh-CN" aria-label="Your sentence" aria-live="polite">
+          {order.length
+            ? order.map((i) => <button class="token placed" onClick={() => !checked && setOrder(order.filter((x) => x !== i))} aria-label={`Remove ${bank[i]}`}>{bank[i]}</button>)
+            : <span class="faint small" lang="en">Tap the words in order</span>}
+          {order.length > 0 && puzzle.end && <span class="order-end">{puzzle.end}</span>}
+        </div>
+        {checked && (
+          <div class="puzzle-reveal stack gap-2">
+            {!correct && <p class="han answer-line" lang="zh-CN">{answer}</p>}
+            <p class="small muted">{pinyin(answer, { toneSandhi: false })}</p>
+            <p class="small"><span class="faint">Pattern</span> <span class="han">{g.pattern}</span></p>
           </div>
         )}
-        <p class="muted">{d.en}</p>
       </div>
 
-      {d.type === 'fill' ? (
-        <div class="options" role="group" aria-label="Answers">
-          {d.options.map((o, i) => {
-            const s = picked === null ? '' : o === d.answer ? ' right' : i === picked ? ' wrong' : ' dim';
-            return <button class={`option${s}`} onClick={() => picked === null && setPicked(i)}><span class="opt-key tiny faint" aria-hidden="true">{i + 1}</span><span class="han opt-han">{o}</span></button>;
-          })}
-        </div>
-      ) : (
-        <div class="token-bank han" lang="zh-CN">
-          {tokens.map((t, i) => <button class="token" disabled={order.includes(i) || checked} onClick={() => setOrder([...order, i])}>{t}</button>)}
+      {!checked && (
+        <div class="token-bank han" lang="zh-CN" role="group" aria-label="Word tiles">
+          {bank.map((t, i) => <button class="token" disabled={order.includes(i)} onClick={() => setOrder([...order, i])}>{t}</button>)}
         </div>
       )}
 
       <Actions>
-        {done ? (
+        {checked ? (
           <>
-            <div class={`verdict ${correct ? 'good' : 'bad'}`} role="status">
-              {correct ? <Check size={20} aria-hidden="true" /> : <X size={20} aria-hidden="true" />}
-              <span>{correct ? 'Correct' : 'Answer:'} <span class="han">{answerText}</span></span>
+            <div class={`verdict ${ok ? 'good' : 'bad'}`} role="status">
+              {ok ? <Check size={20} aria-hidden="true" /> : <X size={20} aria-hidden="true" />}
+              <span>{correct ? 'Correct' : overruled ? 'Counted as correct' : 'Not quite'}</span>
             </div>
-            <SentenceAudio zh={answerText} />
+            <SentenceAudio zh={answer} />
             <span class="grow" />
+            {!correct && !overruled && (
+              <button class="btn btn-ghost btn-sm" onClick={() => setOverruled(true)} title="Use this when your word order is also valid Chinese">
+                <ThumbsUp size={16} aria-hidden="true" /> Mine is also correct
+              </button>
+            )}
             <button class="btn btn-primary btn-lg" onClick={next} autoFocus>Continue <ArrowRight size={20} aria-hidden="true" /></button>
           </>
-        ) : d.type === 'order' ? (
+        ) : (
           <>
             <button class="btn btn-ghost" onClick={() => setOrder(order.slice(0, -1))} disabled={!order.length}><Undo2 size={18} aria-hidden="true" /> Undo</button>
             <span class="grow" />
-            <button class="btn btn-primary btn-lg" onClick={() => order.length === tokens.length ? setChecked(true) : undefined} aria-disabled={order.length !== tokens.length}>Check</button>
+            <span class="small faint num hide-phone">{order.length} placed</span>
+            <button class="btn btn-primary btn-lg" onClick={check} aria-disabled={!ready}>Check</button>
           </>
-        ) : <span class="small faint">Pick the word that fits</span>}
+        )}
       </Actions>
     </div>
   );
-}
-
-/** Shuffle, but never hand back the answer already in order. */
-function shuffleNot(tokens: string[]) {
-  let s = shuffle(tokens.map((_, i) => i));
-  for (let k = 0; k < 5 && s.every((v, i) => v === i); k++) s = shuffle(s);
-  return s.map((i) => tokens[i]);
 }

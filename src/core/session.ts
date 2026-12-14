@@ -168,3 +168,23 @@ export function mockExam(course: Course, deck: Deck, level: number, week: number
 export function learningLeft(deck: Deck, ids: string[], now: number, withinMs = 11 * 60_000): string[] {
   return ids.filter((id) => { const c = deck[id]; return c && (c.state === State.Learning || c.state === State.Relearning) && c.due <= now + withinMs; });
 }
+
+/** Characters of a level in the order the lessons teach them. */
+export function levelCharsInOrder(course: Course, level: number): string[] {
+  const seen = new Set<string>(), out: string[] = [];
+  for (const l of course.lessons) if (l.l === level) for (const c of l.c) if (!seen.has(c) && course.chars[c]?.l === level) { seen.add(c); out.push(c); }
+  for (const [c, info] of Object.entries(course.chars)) if (info.l === level && !seen.has(c)) { seen.add(c); out.push(c); }
+  return out;
+}
+
+/** Copybook practice: a full 字帖 row per character (2 trace, 1 half, 2 from memory; shorter once known). */
+export function copybookSession(course: Course, deck: Deck, chars: string[], level: number): SessionSpec {
+  const steps: Step[] = [];
+  for (const c of chars) {
+    const id = cardId('c', c);
+    const isNew = !deck[id];
+    if (isNew) steps.push({ t: 'learn-char', char: c });
+    steps.push({ t: 'ex', ex: { type: 'write', cardId: id, char: c, skill: 'writing', rounds: isNew ? ['trace', 'trace', 'half', 'blank', 'blank'] : ['half', 'blank', 'blank'] } });
+  }
+  return { title: `HSK ${level} · Copybook`, mode: 'study', steps, drainLearning: false };
+}

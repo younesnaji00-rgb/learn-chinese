@@ -93,7 +93,7 @@ export function buildMockExam(course: Course, deck: Deck, level: number, now: nu
     items.push({ ex: { type: 'grammar', cardId: cardId('g', g.id), grammarId: g.id, drill: Math.floor(rand() * g.drills.length), skill: 'grammar' } });
   // Writing: 8 characters of the level
   const chars = shuffle(Object.entries(course.chars).filter(([, c]) => c.l === level).map(([c]) => c), rand).slice(0, 8);
-  for (const c of chars) items.push({ ex: { type: 'write', cardId: cardId('c', c), char: c, skill: 'writing' } });
+  for (const c of chars) items.push({ ex: { type: 'write', cardId: cardId('c', c), char: c, skill: 'writing', rounds: ['blank'] } });
   // Speaking: 6 words
   if (prefs.speaking) for (const w of levelWords.slice(30, 36)) items.push({ ex: { type: 'speak', cardId: cardId('w', w.id), word: w, skill: 'speaking' } });
   void deck;

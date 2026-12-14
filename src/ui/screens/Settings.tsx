@@ -5,6 +5,8 @@ import { defaultState, exportBackup, importBackup, flushState, type Settings as 
 import { setRetention } from '../../core/srs';
 import { hasWebSpeech, offlineModelCached, offlineModelUrl, loadOfflineModel } from '../../speech/recognizer';
 import { hasChineseVoice, speak } from '../../speech/tts';
+import { WritingPad } from '../parts/WritingPad';
+import { useCharData } from '../ex/write';
 
 export function Settings() {
   const ctx = useApp();
@@ -76,13 +78,24 @@ export function Settings() {
       </section>
 
       <section class="panel"><h2>Display</h2>
-        <div class="setting"><div class="grow"><label class="label" for="theme">Theme</label><p>System follows your tablet's dark mode.</p></div>
+        <div class="setting"><div class="grow"><label class="label" for="theme">Theme</label><p>System follows your device's dark mode.</p></div>
           <select id="theme" class="input" value={s.theme} onChange={(e) => set('theme', (e.target as HTMLSelectElement).value as S['theme'])}><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
         <Toggle id="tc" label="Tone colours" note="Colour hanzi and pinyin by tone: 1 teal, 2 green, 3 amber, 4 purple. Tone marks stay either way." checked={s.toneColors} onChange={(v) => set('toneColors', v)} />
       </section>
 
+      <section class="panel"><h2>Writing</h2>
+        <div class="setting"><div class="grow"><label class="label" for="grid">Practice grid</label><p>田字格 has a cross; 米字格 adds diagonals.</p></div>
+          <select id="grid" class="input" value={s.grid} onChange={(e) => set('grid', (e.target as HTMLSelectElement).value as S['grid'])}><option value="tian">田字格</option><option value="mi">米字格</option></select></div>
+        <div class="setting"><div class="grow"><label class="label" for="ink">Ink</label><p>Brush varies more and tapers stroke ends; pen is even.</p></div>
+          <select id="ink" class="input" value={s.ink} onChange={(e) => set('ink', (e.target as HTMLSelectElement).value as S['ink'])}><option value="brush">Brush</option><option value="pen">Pen</option></select></div>
+        <div class="setting"><div class="grow"><label class="label" for="pres">Pressure</label><p>Stylus: how much pressure changes the line. Finger: uses contact size and speed, since most phones don't report finger pressure.</p></div>
+          <select id="pres" class="input" value={s.pressure} onChange={(e) => set('pressure', +(e.target as HTMLSelectElement).value as S['pressure'])}><option value={0}>Off</option><option value={1}>Gentle</option><option value={2}>Normal</option><option value={3}>Strong</option></select></div>
+        <Toggle id="stylus" label="Stylus only" note="Ignore fingers and palms on the writing pad. (Once you use a pen on a card, touches are ignored for that card anyway.)" checked={s.stylusOnly} onChange={(v) => set('stylusOnly', v)} />
+        <InkTry />
+      </section>
+
       <section class="panel"><h2>Backup</h2>
-        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Your progress lives only on this tablet. Export a backup now and then; clearing Chrome's data would erase it.</p>
+        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Your progress lives only on this device. Export a backup now and then (clearing Chrome's data would erase it), and use it to move your progress between your phone and tablet.</p>
         <div class="row gap-3 wrap" style={{ marginTop: 'var(--s-4)' }}>
           <button class="btn btn-secondary" onClick={doExport}><Download size={18} aria-hidden="true" /> Export backup</button>
           <button class="btn btn-secondary" onClick={() => file.current?.click()}><Upload size={18} aria-hidden="true" /> Restore from file</button>
@@ -91,7 +104,7 @@ export function Settings() {
       </section>
 
       <section class="panel danger-zone"><h2>Reset progress</h2>
-        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Deletes every card, lesson and test result on this tablet. Export a backup first. Type <strong>reset</strong> to confirm.</p>
+        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Deletes every card, lesson and test result on this device. Export a backup first. Type <strong>reset</strong> to confirm.</p>
         <div class="row gap-3 wrap" style={{ marginTop: 'var(--s-4)' }}>
           <input class="input" value={confirm} onInput={(e) => setConfirm((e.target as HTMLInputElement).value)} aria-label="Type reset to confirm" placeholder="reset" />
           <button class="btn btn-danger" aria-disabled={confirm !== 'reset'} onClick={() => { if (confirm !== 'reset') return; update((st) => ({ ...defaultState(), settings: st.settings })); setConfirm(''); ctx.toast('Progress reset.'); }}>Reset all progress</button>
@@ -100,7 +113,7 @@ export function Settings() {
 
       <section class="credits small muted prose">
         <h2 style={{ color: 'var(--text)' }}>About</h2>
-        <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Stroke quiz: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
+        <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Stroke animation: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
       </section>
     </div>
   );
@@ -111,6 +124,21 @@ function Toggle({ id, label, note, checked, onChange }: { id: string; label: str
     <div class="setting">
       <div class="grow"><label class="label" for={id}>{label}</label><p>{note}</p></div>
       <input id={id} type="checkbox" role="switch" class="switch" checked={checked} onChange={(e) => onChange((e.target as HTMLInputElement).checked)} />
+    </div>
+  );
+}
+
+/** A small pad to try the ink settings on 永 (it has all eight basic strokes). */
+function InkTry() {
+  const { state } = useApp();
+  const { data } = useCharData('永');
+  const [k, setK] = useState(0);
+  if (!data) return null;
+  const st = state.settings;
+  return (
+    <div class="setting" style={{ alignItems: 'flex-start' }}>
+      <div class="grow"><span class="label">Try it</span><p>Trace 永 to feel the ink. It starts over when you finish.</p></div>
+      <WritingPad key={k} data={data} size={180} round="trace" settings={{ grid: st.grid, ink: st.ink, pressure: st.pressure, stylusOnly: st.stylusOnly }} onComplete={() => setTimeout(() => setK((x) => x + 1), 900)} />
     </div>
   );
 }

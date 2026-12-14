@@ -55,7 +55,7 @@ export function SpeakCard({ ex, onDone }: ExProps<Of<'speak'>>) {
             // this device can't share the mic: turn the parallel tone check off and ask to retry
             update((s) => ({ ...s, settings: { ...s.settings, toneCheck: false } }));
             await rec.stop();
-            setPhase('error'); setErr('Your tablet can\'t run speech recognition and the tone checker at the same time, so the tone checker is now off (Settings). Tap the mic again.');
+            setPhase('error'); setErr('This device can\'t run speech recognition and the tone checker at the same time, so the tone checker is now off (Settings). Tap the mic again.');
             return;
           }
           throw e;

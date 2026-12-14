@@ -62,6 +62,12 @@
   --warn: var(--warn-500); --warn-bg: var(--warn-50); --warn-text: var(--warn-700);
   --bad: var(--bad-500); --bad-bg: var(--bad-50); --bad-text: var(--bad-700);
   --track: var(--n-200);
+  /* copybook (字帖): green practice grid, grey model strokes, ink */
+  --grid: oklch(60% 0.13 148);
+  --grid-soft: oklch(60% 0.13 148 / 0.55);
+  --ghost: oklch(80% 0.006 75);
+  --ink: oklch(20% 0.01 60);
+  --paper: oklch(99.2% 0.004 85);
 
   /* type: Inter for UI, the system CJK face (MiSans on HyperOS) for hanzi */
   --font-ui: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -111,6 +117,11 @@
   --warn: oklch(78% 0.13 72); --warn-bg: oklch(28% 0.04 72); --warn-text: oklch(85% 0.10 72);
   --bad: oklch(68% 0.16 27); --bad-bg: oklch(28% 0.05 27); --bad-text: oklch(82% 0.10 27);
   --track: oklch(100% 0 0 / 0.10);
+  --grid: oklch(62% 0.10 148);
+  --grid-soft: oklch(62% 0.10 148 / 0.5);
+  --ghost: oklch(42% 0.008 75);
+  --ink: oklch(95% 0.008 80);
+  --paper: oklch(21% 0.009 70);
   --tone-1: oklch(74% 0.10 200);
   --tone-2: oklch(75% 0.12 150);
   --tone-3: oklch(80% 0.12 70);

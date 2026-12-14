@@ -17,6 +17,10 @@ export interface Settings {
   voiceRef: number; // learner's median pitch in Hz (learned automatically)
   theme: 'system' | 'light' | 'dark';
   toneColors: boolean;
+  grid: 'tian' | 'mi'; // 田字格 or 米字格
+  ink: 'brush' | 'pen';
+  pressure: 0 | 1 | 2 | 3; // off, gentle, normal, strong
+  stylusOnly: boolean; // ignore finger touches on the writing pad
 }
 
 export interface DayLog { reviews: number; correct: number; learned: number; minutes: number }
@@ -34,7 +38,7 @@ export interface AppState {
 export function defaultState(now = new Date()): AppState {
   return {
     version: 1,
-    settings: { startDate: dayToISO(dayNumber(now)), engine: 'auto', speaking: true, listening: true, toneCheck: true, retention: 0.9, maxReviews: 250, ttsRate: 0.85, voiceRef: 0, theme: 'system', toneColors: true },
+    settings: { startDate: dayToISO(dayNumber(now)), engine: 'auto', speaking: true, listening: true, toneCheck: true, retention: 0.9, maxReviews: 250, ttsRate: 0.85, voiceRef: 0, theme: 'system', toneColors: true, grid: 'tian', ink: 'brush', pressure: 2, stylusOnly: false },
     deck: {}, lessonsDone: 0, tests: [], log: {}, streak: { last: '', count: 0 },
   };
 }

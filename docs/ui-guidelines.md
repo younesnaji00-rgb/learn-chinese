@@ -14,4 +14,5 @@ The interface follows the design skills in `CLAUDE SKILLS/`, mainly `My skills/u
 | Motion < 250 ms, respects reduced motion | Fades and bar fills only; `prefers-reduced-motion` turns them off |
 | Results: headline score, change vs. last and best, then next action | `Results.tsx`: big %, "x of y right", change vs. last and best, per-skill bars, missed items, then "Review missed now" / "Done" |
 | Progress is always visible | Every level card, skill card, lesson and session shows a bar or count |
-| Tablet first | Left rail in landscape, bottom bar in portrait; writing canvas blocks page scroll; finger and stylus both work |
+| Copybook writing | Modelled on a printed 字帖: green 田/米字格, solid model cell, grey trace cells, blank cells, stroke-by-stroke breakdown. The newest stroke is highlighted in the accent, not red, because red means "wrong" |
+| Phone and tablet | Left rail on wide screens, bottom bar on phones and in portrait; one-column cards and full-width pad under 520px; writing canvas blocks page scroll; palm rejection once a pen is used |

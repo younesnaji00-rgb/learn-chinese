@@ -1,13 +1,14 @@
 # HSK Sprint
 
-A Chinese course for the **2025 HSK syllabus, levels 1–5** (3,600 words, 1,527 characters, 173 grammar points), paced to finish by **31 Dec 2027**. It installs on an Android tablet as an offline app.
+A Chinese course for the **2025 HSK syllabus, levels 1–5** (3,600 words, 1,527 characters, 173 grammar points), paced to finish by **31 Dec 2027**. It installs on Android phones and tablets as an offline app.
 
 **Open it:** https://younesnaji00-rgb.github.io/learn-chinese/ (in Chrome, then ⋮ → *Install app*).
 
 - 288 daily mini-lessons (6 a week) that become spaced-repetition flashcards (FSRS)
 - A test every 7th day on everything learned so far, plus an HSK-style mock exam per level and a practice test any time
 - Speaking: Google speech recognition when available, an offline Vosk model otherwise, and an offline tone checker
-- Writing: stroke-by-stroke handwriting quiz with finger or stylus
+- Writing: copybook (字帖) practice — trace, half the strokes, then from memory — with pressure-sensitive ink for stylus and finger; every stroke checked for shape, direction and order
+- Grammar: build each sentence tile by tile from the English, with distractor words
 - Progress per level and per skill (reading, listening, speaking, writing, grammar); backup/restore in Settings
 
 ## Develop
