@@ -1,5 +1,5 @@
 // Persistent progress in IndexedDB, plus JSON backup export/import.
-import { get, set } from 'idb-keyval';
+import { get, set, del } from 'idb-keyval';
 import type { Deck } from './srs';
 import type { TestResult } from './testBuilder';
 import type { Engine } from '../speech/recognizer';
@@ -43,24 +43,53 @@ export function defaultState(now = new Date()): AppState {
   };
 }
 
-const KEY = 'hsk-sprint-state';
+// ---------- learner profiles: each person's progress is stored separately ----------
+export interface Profile { id: string; name: string }
+export interface ProfileList { active: string; list: Profile[] }
 
-export async function loadState(): Promise<AppState> {
-  const s = (await get(KEY)) as AppState | undefined;
+const LEGACY_KEY = 'hsk-sprint-state';
+const PROFILES_KEY = 'hsk-sprint-profiles';
+const stateKey = (id: string) => `hsk-sprint-state:${id}`;
+export const newProfileId = () => Math.random().toString(36).slice(2, 10);
+
+/** The profile list; on first run after the update, the old single progress becomes profile "Me". */
+export async function loadProfiles(): Promise<ProfileList> {
+  const p = (await get(PROFILES_KEY)) as ProfileList | undefined;
+  if (p?.list?.length) return p;
+  const id = newProfileId();
+  const legacy = await get(LEGACY_KEY);
+  if (legacy) await set(stateKey(id), legacy);
+  const fresh = { active: id, list: [{ id, name: 'Me' }] };
+  await set(PROFILES_KEY, fresh);
+  return fresh;
+}
+export async function saveProfiles(p: ProfileList) { await set(PROFILES_KEY, p); }
+export async function deleteProfileData(id: string) { await del(stateKey(id)); }
+
+let activeId = '';
+export async function loadState(profileId: string): Promise<AppState> {
+  await flushState();
+  activeId = profileId;
+  const s = (await get(stateKey(profileId))) as AppState | undefined;
   if (!s) return defaultState();
   const d = defaultState();
   return { ...d, ...s, settings: { ...d.settings, ...s.settings } };
 }
+export async function writeState(profileId: string, s: AppState) { await set(stateKey(profileId), s); }
 
-let pending: AppState | null = null;
+let pending: { id: string; s: AppState } | null = null;
 let timer: ReturnType<typeof setTimeout> | null = null;
-/** Debounced save, so rapid reviews don't hammer IndexedDB. */
+/** Debounced save, so rapid reviews don't hammer IndexedDB. Always saves to the profile it was loaded for. */
 export function saveState(s: AppState) {
-  pending = s;
+  pending = { id: activeId, s };
   if (timer) return;
-  timer = setTimeout(async () => { timer = null; if (pending) await set(KEY, pending); }, 400);
+  timer = setTimeout(async () => { timer = null; const p = pending; pending = null; if (p) await set(stateKey(p.id), p.s); }, 400);
 }
-export async function flushState() { if (timer) { clearTimeout(timer); timer = null; } if (pending) await set(KEY, pending); }
+export async function flushState() {
+  if (timer) { clearTimeout(timer); timer = null; }
+  const p = pending; pending = null;
+  if (p) await set(stateKey(p.id), p.s);
+}
 
 export function exportBackup(s: AppState): Blob {
   return new Blob([JSON.stringify({ app: 'hsk-sprint', exported: new Date().toISOString(), state: s })], { type: 'application/json' });

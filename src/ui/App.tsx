@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Home as HomeIcon, Layers, BookOpen, ChartColumn, Settings as Cog } from 'lucide-preact';
 import { registerSW } from 'virtual:pwa-register';
 import { loadCourse } from '../core/course';
-import { loadState, saveState, flushState, type AppState } from '../core/store';
+import { loadState, saveState, flushState, loadProfiles, saveProfiles, deleteProfileData, writeState, newProfileId, defaultState, type AppState, type ProfileList } from '../core/store';
+import { mergeStates } from '../core/merge';
+import { syncConfig, saveSyncConfig, syncProfile, downloadProfile, SyncError } from '../core/sync';
+import { ProfilePicker } from './screens/ProfilePicker';
 import { setRetention } from '../core/srs';
 import { dueCount, type SessionSpec } from '../core/session';
 import type { Course } from '../core/types';
@@ -40,11 +43,49 @@ export function App() {
   const route = useHash();
   const mainRef = useRef<HTMLElement>(null);
 
+  const [profiles, setProfiles] = useState<ProfileList | null>(null);
+  const [picking, setPicking] = useState(false);
+  const [syncing, setSyncing] = useState(false);
+  const stateRef = useRef<AppState | null>(null);
+  stateRef.current = state;
+  const profilesRef = useRef<ProfileList | null>(null);
+  profilesRef.current = profiles;
+
+  const open = async (list: ProfileList, id: string) => {
+    const s = await loadState(id);
+    const next = { ...list, active: id };
+    await saveProfiles(next);
+    setProfiles(next); setState(s); setRetention(s.settings.retention); setPicking(false);
+    void runSync(next, s, true);
+  };
+
+  /** Two-way sync of the active learner (if this device is connected). Returns a message for the UI. */
+  const runSync = async (list = profilesRef.current, cur = stateRef.current, quiet = false): Promise<string> => {
+    const conf = syncConfig();
+    if (!conf || !list || !cur) return 'Sync is not set up on this device.';
+    const profile = list.list.find((p) => p.id === list.active)!;
+    setSyncing(true);
+    try {
+      await flushState();
+      const r = await syncProfile(conf, profile, cur, list.list);
+      saveSyncConfig(r.config);
+      if (r.changed && profilesRef.current?.active === profile.id) setState((s) => { const n = mergeStates(s!, r.state); saveState(n); return n; });
+      return r.changed ? 'Synced: progress from your other device was added.' : 'Synced. Everything is up to date.';
+    } catch (e) {
+      const msg = e instanceof SyncError ? e.message : 'Sync failed.';
+      if (!quiet) return msg;
+      return msg;
+    } finally { setSyncing(false); }
+  };
+
   useEffect(() => {
-    Promise.all([loadCourse(), loadState()]).then(([c, s]) => { setCourse(c); setState(s); setRetention(s.settings.retention); })
-      .catch((e) => setError(String(e?.message ?? e)));
+    Promise.all([loadCourse(), loadProfiles()]).then(async ([c, list]) => {
+      setCourse(c); setProfiles(list);
+      if (list.list.length > 1) setPicking(true); // shared device: ask who's learning
+      else await open(list, list.active);
+    }).catch((e) => setError(String(e?.message ?? e)));
     registerSW({ immediate: true });
-    const save = () => { void flushState(); };
+    const save = () => { void flushState(); if (document.visibilityState === 'hidden' && syncConfig()) void runSync(undefined, undefined, true); };
     addEventListener('pagehide', save);
     document.addEventListener('visibilitychange', save);
     return () => { removeEventListener('pagehide', save); document.removeEventListener('visibilitychange', save); };
@@ -68,8 +109,41 @@ export function App() {
 
   const ctx = useMemo<Ctx | null>(() => {
     if (!course || !state) return null;
+    const list = profiles!;
     return {
       course, state,
+      profile: list.list.find((p) => p.id === list.active)!,
+      profiles: list.list,
+      syncing,
+      switchProfile: (id) => { void flushState().then(() => open(list, id)); },
+      pickLearner: () => { void flushState().then(() => setPicking(true)); },
+      addProfile: async (name, from) => {
+        const id = from?.id ?? newProfileId();
+        const next = { active: list.active, list: [...list.list.filter((p) => p.id !== id), { id, name }] };
+        await writeState(id, from?.state ?? defaultState());
+        await saveProfiles(next); setProfiles(next);
+        return id;
+      },
+      renameProfile: async (id, name) => { const next = { ...list, list: list.list.map((p) => (p.id === id ? { ...p, name } : p)) }; await saveProfiles(next); setProfiles(next); },
+      removeProfile: async (id) => {
+        if (id === list.active || list.list.length < 2) return;
+        const next = { ...list, list: list.list.filter((p) => p.id !== id) };
+        await deleteProfileData(id); await saveProfiles(next); setProfiles(next);
+      },
+      /** Re-key this learner to an id from the sync file (same person on another device), then merge. */
+      linkProfile: async (localId, remote) => {
+        await flushState();
+        const local = localId === list.active ? stateRef.current! : await loadState(localId);
+        const conf = syncConfig();
+        const theirs = conf ? await downloadProfile(conf, remote.id) : null;
+        const merged = theirs ? mergeStates(local, theirs) : local;
+        await writeState(remote.id, merged);
+        if (remote.id !== localId) await deleteProfileData(localId);
+        const next = { active: list.active === localId ? remote.id : list.active, list: list.list.filter((p) => p.id !== localId && p.id !== remote.id).concat({ id: remote.id, name: remote.name }) };
+        await saveProfiles(next);
+        await open(next, next.active);
+      },
+      syncNow: () => runSync(),
       now: () => Date.now(),
       update: (fn) => setState((s) => { const n = fn(s!); saveState(n); return n; }),
       run: (spec, back = location.hash.slice(1) || '/') => { setResult(null); setSession({ spec, back }); },
@@ -79,7 +153,7 @@ export function App() {
         setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), action ? 7000 : 4000);
       },
     };
-  }, [course, state]);
+  }, [course, state, profiles, syncing]);
 
   if (error) return (
     <div class="page stack gap-4">
@@ -88,6 +162,7 @@ export function App() {
       <button class="btn btn-primary" onClick={() => location.reload()}>Reload</button>
     </div>
   );
+  if (picking && course && profiles) return <ProfilePicker profiles={profiles.list} onPick={(id) => void open(profiles, id)} />;
   if (!ctx) return <Loading />;
 
   if (session) return (
@@ -95,6 +170,7 @@ export function App() {
       <Session spec={session.spec} onExit={(r) => {
         const back = session.back;
         setSession(null);
+        if (syncConfig()) setTimeout(() => void runSync(undefined, undefined, true), 1500);
         if (r) {
           const same = ctx.state.tests.filter((t) => t.kind === r.kind && t.level === r.level && t.skill === r.skill && t.date < r.date);
           setResult({ r, back, prev: same[same.length - 1], best: same.reduce<TestResult | undefined>((b, t) => (!b || t.score > b.score ? t : b), undefined) });

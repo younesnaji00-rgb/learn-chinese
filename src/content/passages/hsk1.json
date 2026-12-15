@@ -1,0 +1,63 @@
+[
+  {
+    "id": "p1-01", "level": 1, "type": "dialogue", "title": "Meeting someone new",
+    "lines": ["男：你好！我叫高大明。你叫什么名字？", "女：你好！我叫白小雨。", "男：认识你很高兴。你是学生吗？", "女：不是，我是老师。你呢？", "男：我是医生。"],
+    "en": ["Man: Hello! I'm Gao Daming. What's your name?", "Woman: Hello! I'm Bai Xiaoyu.", "Man: Nice to meet you. Are you a student?", "Woman: No, I'm a teacher. And you?", "Man: I'm a doctor."],
+    "questions": [
+      { "zh": "女的叫什么名字？", "en": "What is the woman's name?", "options": ["高小雨", "白小雨", "白大明"], "optionsEn": ["Gao Xiaoyu", "Bai Xiaoyu", "Bai Daming"], "answer": 1 },
+      { "zh": "女的做什么工作？", "en": "What does the woman do?", "options": ["学生", "医生", "司机", "老师"], "optionsEn": ["student", "doctor", "driver", "teacher"], "answer": 3 },
+      { "zh": "男的做什么工作？", "en": "What does the man do?", "options": ["医生", "老师", "学生"], "optionsEn": ["doctor", "teacher", "student"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p1-02", "level": 1, "type": "text", "title": "My family",
+    "lines": ["我家有四口人：爸爸、妈妈、哥哥和我。", "爸爸是医生，妈妈在学校工作。", "哥哥二十岁，他喜欢看电影。", "我家还有一只小猫。"],
+    "en": ["There are four people in my family: Dad, Mom, my older brother and me.", "Dad is a doctor, and Mom works at a school.", "My brother is twenty; he likes watching movies.", "My family also has a little cat."],
+    "questions": [
+      { "zh": "我家有几口人？", "en": "How many people are in my family?", "options": ["三口", "五口", "四口"], "optionsEn": ["three", "five", "four"], "answer": 2 },
+      { "zh": "妈妈在哪儿工作？", "en": "Where does Mom work?", "options": ["学校", "医院", "公司", "家里"], "optionsEn": ["at a school", "at a hospital", "at a company", "at home"], "answer": 0 },
+      { "zh": "哥哥喜欢做什么？", "en": "What does the older brother like to do?", "options": ["看书", "喝茶", "唱歌", "看电影"], "optionsEn": ["read books", "drink tea", "sing", "watch movies"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p1-03", "level": 1, "type": "dialogue", "title": "Buying apples",
+    "lines": ["女：你好，苹果怎么卖？", "男：三块钱一个。", "女：太贵了！有没有便宜一点的？", "男：这些两块钱一个。", "女：好，我买六个。"],
+    "en": ["Woman: Hello, how much are the apples?", "Man: Three yuan each.", "Woman: That's too expensive! Do you have cheaper ones?", "Man: These are two yuan each.", "Woman: OK, I'll buy six."],
+    "questions": [
+      { "zh": "女的想买什么？", "en": "What does the woman want to buy?", "options": ["鸡蛋", "苹果", "牛奶"], "optionsEn": ["eggs", "apples", "milk"], "answer": 1 },
+      { "zh": "女的买了几个？", "en": "How many did the woman buy?", "options": ["两个", "三个", "六个"], "optionsEn": ["two", "three", "six"], "answer": 2 },
+      { "zh": "她买的苹果多少钱一个？", "en": "How much is each apple she bought?", "options": ["三块", "两块", "六块", "五块"], "optionsEn": ["3 yuan", "2 yuan", "6 yuan", "5 yuan"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p1-04", "level": 1, "type": "text", "title": "Daming's Saturday",
+    "lines": ["今天是星期六，天气很好，不冷也不热。", "上午大明和朋友去看电影。", "中午他们在朋友家吃饭。", "下午三点大明回家睡觉。"],
+    "en": ["Today is Saturday. The weather is nice, neither cold nor hot.", "In the morning Daming and a friend went to see a movie.", "At noon they ate at the friend's home.", "At three in the afternoon Daming went home to sleep."],
+    "questions": [
+      { "zh": "今天星期几？", "en": "What day is it today?", "options": ["星期六", "星期五", "星期日"], "optionsEn": ["Saturday", "Friday", "Sunday"], "answer": 0 },
+      { "zh": "今天天气怎么样？", "en": "What is the weather like today?", "options": ["很冷", "很热", "下雨", "很好"], "optionsEn": ["very cold", "very hot", "raining", "very nice"], "answer": 3 },
+      { "zh": "中午他们在哪儿吃饭？", "en": "Where did they eat at noon?", "options": ["学校", "朋友家", "大明家"], "optionsEn": ["at school", "at the friend's home", "at Daming's home"], "answer": 1 },
+      { "zh": "大明几点回家？", "en": "What time did Daming go home?", "options": ["两点", "四点", "三点"], "optionsEn": ["2:00", "4:00", "3:00"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p1-05", "level": 1, "type": "dialogue", "title": "A phone call",
+    "lines": ["女：喂，你现在在哪儿？", "男：我在医院。我妈妈病了。", "女：她现在怎么样？", "男：好多了。我下午回公司。"],
+    "en": ["Woman: Hello, where are you now?", "Man: I'm at the hospital. My mom is sick.", "Woman: How is she now?", "Man: Much better. I'll go back to the office this afternoon."],
+    "questions": [
+      { "zh": "男的现在在哪儿？", "en": "Where is the man now?", "options": ["公司", "医院", "家里"], "optionsEn": ["at the office", "at the hospital", "at home"], "answer": 1 },
+      { "zh": "谁病了？", "en": "Who is sick?", "options": ["他爸爸", "他姐姐", "他妈妈", "他儿子"], "optionsEn": ["his dad", "his older sister", "his mom", "his son"], "answer": 2 },
+      { "zh": "男的下午去哪儿？", "en": "Where will the man go this afternoon?", "options": ["医院", "学校", "公司"], "optionsEn": ["the hospital", "school", "the office"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p1-06", "level": 1, "type": "text", "title": "My friend Wenwen",
+    "lines": ["我的朋友叫文文，她是学生，今年十八岁。", "她喜欢喝茶，不喜欢喝牛奶。", "她家有一只小狗，小狗叫白白。"],
+    "en": ["My friend is called Wenwen. She is a student and is eighteen this year.", "She likes drinking tea but doesn't like drinking milk.", "Her family has a little dog called Baibai."],
+    "questions": [
+      { "zh": "文文今年多大？", "en": "How old is Wenwen this year?", "options": ["十八岁", "八岁", "十岁", "二十八岁"], "optionsEn": ["18", "8", "10", "28"], "answer": 0 },
+      { "zh": "文文喜欢喝什么？", "en": "What does Wenwen like to drink?", "options": ["茶", "牛奶", "水"], "optionsEn": ["tea", "milk", "water"], "answer": 0 },
+      { "zh": "白白是什么？", "en": "What is Baibai?", "options": ["一只猫", "一个学生", "文文的朋友", "一只狗"], "optionsEn": ["a cat", "a student", "Wenwen's friend", "a dog"], "answer": 3 }
+    ]
+  }
+]

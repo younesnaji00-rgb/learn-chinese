@@ -1,0 +1,580 @@
+[
+  {
+    "id": "p5-01", "level": 5, "type": "dialogue", "title": "A Job Interview",
+    "lines": [
+      "男：你好，请先简单介绍一下你自己吧。",
+      "女：您好，我叫李静，去年大学毕业，学的是市场营销。毕业以后，我在一家广告公司工作了一年，主要负责跟客户联系。",
+      "男：那你为什么想离开现在的公司呢？",
+      "女：说实话，那儿的同事和领导都很好，但是公司规模比较小，发展的机会有限。我希望能在更大的平台上锻炼自己。",
+      "男：我们这个职位经常要出差，有时候一个月要出去两三次，你能接受吗？",
+      "女：没问题。我觉得出差能认识更多的人，还能了解不同城市的市场情况，对我来说是很好的学习机会。",
+      "男：好的。那你对工资有什么要求？",
+      "女：我更看重的是学习和发展的机会，工资按照公司的规定就可以。",
+      "男：好，我们会在一周之内通知你结果。"
+    ],
+    "en": [
+      "Man: Hello, please start by briefly introducing yourself.",
+      "Woman: Hello, my name is Li Jing. I graduated from university last year and majored in marketing. After graduating I worked for a year at an advertising company, mainly responsible for keeping in touch with clients.",
+      "Man: So why do you want to leave your current company?",
+      "Woman: To be honest, the colleagues and managers there are very nice, but the company is fairly small and the chances for growth are limited. I hope to develop myself on a bigger platform.",
+      "Man: This position involves frequent business trips, sometimes two or three a month. Can you accept that?",
+      "Woman: No problem. I think business trips let you meet more people and learn about the markets in different cities. For me it's a great learning opportunity.",
+      "Man: All right. What are your salary expectations?",
+      "Woman: What I value more is the chance to learn and grow. For salary, the company's standard rules are fine.",
+      "Man: Good. We will let you know the result within a week."
+    ],
+    "questions": [
+      { "zh": "女的现在在哪儿工作？", "en": "Where does the woman work now?",
+        "options": ["一所大学", "一家广告公司", "一家银行", "一家旅行社"],
+        "optionsEn": ["A university", "An advertising company", "A bank", "A travel agency"], "answer": 1 },
+      { "zh": "女的为什么想换工作？", "en": "Why does the woman want to change jobs?",
+        "options": ["和同事关系不好", "工资太低", "发展机会有限", "公司离家太远"],
+        "optionsEn": ["She doesn't get along with colleagues", "The salary is too low", "Limited chances for growth", "The company is too far from home"], "answer": 2 },
+      { "zh": "对于出差，女的是什么态度？", "en": "What is the woman's attitude toward business trips?",
+        "options": ["愿意接受", "有点儿担心", "希望少出差", "要求多给工资"],
+        "optionsEn": ["Willing to accept them", "A bit worried", "Hopes to travel less", "Asks for more pay"], "answer": 0 },
+      { "zh": "这段对话最可能发生在什么场合？", "en": "Where does this conversation most likely take place?",
+        "options": ["公司会议", "朋友聚会", "毕业典礼", "招聘面试"],
+        "optionsEn": ["A company meeting", "A party with friends", "A graduation ceremony", "A job interview"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-02", "level": 5, "type": "text", "title": "The Heads-Down Tribe",
+    "lines": [
+      "现在，无论是在地铁上、饭桌上，还是在马路边，我们都能看到很多人低着头看手机。人们把这样的人叫做“低头族”。",
+      "手机确实给我们的生活带来了很多方便：我们可以随时了解新闻、和朋友聊天、在网上购物，甚至出门都不用带钱包。然而，长时间低头看手机，不仅对眼睛不好，还会影响人与人之间的交流。在有的家庭里，吃饭的时候每个人都在看自己的手机，几乎没有人说话。",
+      "专家建议，大家可以给自己定一些规定，比如吃饭时不看手机，睡觉前一个小时把手机放到一边。这样不但对身体有好处，也能让我们有更多时间陪伴家人和朋友。"
+    ],
+    "en": [
+      "Nowadays, whether on the subway, at the dinner table or by the roadside, we can see many people looking down at their phones. People call them the \"heads-down tribe\".",
+      "Phones really have made our lives much more convenient: we can follow the news at any time, chat with friends, shop online, and even go out without a wallet. However, looking down at a phone for long periods is not only bad for the eyes, it also affects communication between people. In some families, everyone looks at their own phone during meals and almost nobody talks.",
+      "Experts suggest that we set some rules for ourselves, such as not looking at the phone while eating and putting it aside an hour before bed. This is not only good for our health but also gives us more time to spend with family and friends."
+    ],
+    "questions": [
+      { "zh": "“低头族”指的是什么人？", "en": "Who does the \"heads-down tribe\" refer to?",
+        "options": ["喜欢低头走路的人", "经常看手机的人", "不爱说话的人", "身体不好的人"],
+        "optionsEn": ["People who walk with their heads down", "People who are always looking at their phones", "People who don't like to talk", "People in poor health"], "answer": 1 },
+      { "zh": "根据第二段，长时间看手机会带来什么问题？", "en": "According to paragraph 2, what problem does long phone use cause?",
+        "options": ["花钱越来越多", "学习成绩下降", "影响人与人的交流", "容易丢东西"],
+        "optionsEn": ["Spending more and more money", "Falling grades", "It affects communication between people", "Losing things easily"], "answer": 2 },
+      { "zh": "专家建议人们怎么做？", "en": "What do experts suggest people do?",
+        "options": ["睡前一小时不看手机", "不要在网上购物", "每天只用一小时手机", "换一个新手机"],
+        "optionsEn": ["Not look at the phone an hour before bed", "Not shop online", "Use the phone only one hour a day", "Get a new phone"], "answer": 0 },
+      { "zh": "作者对手机的看法是什么？", "en": "What is the author's view of phones?",
+        "options": ["只有坏处", "只有好处", "应该完全不用", "有好处，但要合理使用"],
+        "optionsEn": ["They only do harm", "They only do good", "We should stop using them completely", "They are useful but should be used sensibly"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-03", "level": 5, "type": "text", "title": "The Old Man Who Lost His Horse",
+    "lines": [
+      "古时候，在中国北方住着一位老人。有一天，他家的一匹马跑丢了。邻居们听说以后，都来安慰他。老人却笑着说：“丢了一匹马，谁知道这不是一件好事呢？”",
+      "过了几个月，那匹马自己跑回来了，还带回来另一匹好马。邻居们都来祝贺他。老人却说：“多了一匹马，谁知道这不是一件坏事呢？”",
+      "老人的儿子很喜欢骑这匹新来的马。有一次，他从马上摔了下来，把腿摔断了。邻居们又来安慰老人，老人还是很平静地说：“谁知道这不是好事呢？”",
+      "一年以后，发生了战争，村里的年轻人都被叫去参军，很多人都没能回来。老人的儿子因为腿受过伤，不用上战场，留在了家里。",
+      "这个故事告诉我们，好事和坏事并不是一成不变的，在一定的条件下，它们会互相转化。"
+    ],
+    "en": [
+      "Long ago, an old man lived in northern China. One day, one of his horses ran away. When the neighbours heard, they all came to comfort him. But the old man smiled and said: \"I've lost a horse, but who knows that this isn't a good thing?\"",
+      "A few months later the horse came back by itself, bringing another fine horse with it. The neighbours all came to congratulate him. But the old man said: \"I've gained a horse, but who knows that this isn't a bad thing?\"",
+      "The old man's son loved riding the new horse. One time he fell off and broke his leg. The neighbours came to comfort the old man again, and he still calmly said: \"Who knows that this isn't a good thing?\"",
+      "A year later war broke out. The young men of the village were all called up into the army, and many never came back. Because the old man's son had injured his leg, he did not have to fight and stayed at home.",
+      "This story tells us that good and bad things are not fixed; under certain conditions they can turn into each other."
+    ],
+    "questions": [
+      { "zh": "马跑丢以后，老人是什么态度？", "en": "How did the old man react after the horse ran away?",
+        "options": ["非常难过", "很生气", "很平静", "很后悔"],
+        "optionsEn": ["Very sad", "Very angry", "Very calm", "Full of regret"], "answer": 2 },
+      { "zh": "那匹马回来的时候，发生了什么？", "en": "What happened when the horse came back?",
+        "options": ["它受了伤", "它带回来另一匹马", "它被邻居买走了", "它变得很瘦"],
+        "optionsEn": ["It was injured", "It brought back another horse", "It was bought by a neighbour", "It had become very thin"], "answer": 1 },
+      { "zh": "老人的儿子为什么没有上战场？", "en": "Why didn't the old man's son go to war?",
+        "options": ["他年纪太小", "他要照顾老人", "他不会骑马", "他的腿受过伤"],
+        "optionsEn": ["He was too young", "He had to look after his father", "He couldn't ride a horse", "He had injured his leg"], "answer": 3 },
+      { "zh": "这个故事主要想说明什么？", "en": "What is the main point of this story?",
+        "options": ["坏事有时也能变成好事", "养马很不容易", "要和邻居搞好关系", "年轻人应该多锻炼"],
+        "optionsEn": ["A bad thing can sometimes turn into a good thing", "Raising horses is hard", "Get along well with your neighbours", "Young people should exercise more"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p5-04", "level": 5, "type": "dialogue", "title": "Trouble Sleeping",
+    "lines": [
+      "女：医生，我最近总是睡不好，晚上躺在床上一两个小时都睡不着。",
+      "男：这种情况有多长时间了？",
+      "女：差不多一个月了。最近公司的事情特别多，压力很大。",
+      "男：你睡觉前一般做什么？",
+      "女：一般会躺在床上看手机，有时候还会回复工作上的邮件。",
+      "男：这可能就是原因之一。手机的光会影响睡眠，而且睡前处理工作会让大脑一直处于紧张状态。我建议你睡前一个小时别看手机，可以听听音乐，或者看看书。",
+      "女：那我需要吃药吗？",
+      "男：先不用吃药。你每天下午可以出去散散步，晚上别喝咖啡和浓茶。如果两个星期以后还没有好转，再来找我。",
+      "女：好的，谢谢医生。"
+    ],
+    "en": [
+      "Woman: Doctor, I haven't been sleeping well lately. At night I lie in bed for an hour or two and can't fall asleep.",
+      "Man: How long has this been going on?",
+      "Woman: About a month. There's been a lot going on at work recently and I'm under a lot of pressure.",
+      "Man: What do you usually do before going to sleep?",
+      "Woman: I usually lie in bed looking at my phone, and sometimes I reply to work emails.",
+      "Man: That may be one of the reasons. The light from the phone affects sleep, and dealing with work before bed keeps your brain tense. I suggest you stop using your phone an hour before bed; you could listen to some music or read a book.",
+      "Woman: So do I need to take medicine?",
+      "Man: No medicine for now. You could go for a walk every afternoon, and avoid coffee and strong tea in the evening. If it hasn't improved in two weeks, come back and see me.",
+      "Woman: OK, thank you, doctor."
+    ],
+    "questions": [
+      { "zh": "女的哪里不舒服？", "en": "What is the woman's problem?",
+        "options": ["头疼", "胃不舒服", "眼睛疼", "晚上睡不着觉"],
+        "optionsEn": ["Headache", "Stomach trouble", "Sore eyes", "She can't fall asleep at night"], "answer": 3 },
+      { "zh": "女的最近为什么压力很大？", "en": "Why has the woman been under pressure lately?",
+        "options": ["工作太多", "要搬家", "孩子生病了", "要参加考试"],
+        "optionsEn": ["Too much work", "She is moving house", "Her child is ill", "She has an exam"], "answer": 0 },
+      { "zh": "医生认为女的睡不好的原因可能是什么？", "en": "What does the doctor think may be causing her poor sleep?",
+        "options": ["晚饭吃得太多", "睡前看手机、处理工作", "运动太多", "房间太吵"],
+        "optionsEn": ["Eating too much at dinner", "Using her phone and doing work before bed", "Exercising too much", "The room is too noisy"], "answer": 1 },
+      { "zh": "关于吃药，医生是什么意思？", "en": "What does the doctor mean about medicine?",
+        "options": ["必须马上吃药", "要吃两个星期的药", "现在先不用吃药", "只能在晚上吃药"],
+        "optionsEn": ["She must take medicine right away", "She needs two weeks of medicine", "No medicine for now", "Medicine only at night"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p5-05", "level": 5, "type": "text", "title": "Sorting Rubbish Starts with Me",
+    "lines": [
+      "近年来，越来越多的中国城市开始实行垃圾分类。以上海为例，居民需要把生活垃圾分成四类：可回收物、有害垃圾、湿垃圾和干垃圾。刚开始的时候，很多人觉得很麻烦，扔个垃圾还要想半天。但是慢慢地，大家都习惯了。",
+      "垃圾分类有很多好处。首先，可以回收的东西，比如旧报纸、塑料瓶等，能够被重新利用，节约资源。其次，分类以后，需要处理的垃圾减少了，对环境的污染也小了。",
+      "当然，要真正做好垃圾分类，光靠政府的规定是不够的，更需要每个人从自己做起，养成良好的习惯。"
+    ],
+    "en": [
+      "In recent years, more and more Chinese cities have started sorting rubbish. Take Shanghai: residents must divide household waste into four types: recyclables, hazardous waste, wet waste and dry waste. At first many people found it a hassle; throwing something away took a lot of thought. But gradually everyone got used to it.",
+      "Sorting rubbish has many benefits. First, recyclable items such as old newspapers and plastic bottles can be reused, saving resources. Second, after sorting there is less waste to process, so pollution of the environment is reduced.",
+      "Of course, to really do it well, government rules alone are not enough. Even more, everyone needs to start with themselves and form good habits."
+    ],
+    "questions": [
+      { "zh": "刚开始实行垃圾分类时，很多人觉得怎么样？", "en": "How did many people feel when rubbish sorting first started?",
+        "options": ["很麻烦", "很有意思", "很简单", "没有用"],
+        "optionsEn": ["It was a hassle", "It was interesting", "It was easy", "It was useless"], "answer": 0 },
+      { "zh": "根据上文，下面哪种东西属于可回收物？", "en": "According to the text, which of these is recyclable?",
+        "options": ["剩饭剩菜", "用过的电池", "水果皮", "旧报纸"],
+        "optionsEn": ["Leftover food", "Used batteries", "Fruit peel", "Old newspapers"], "answer": 3 },
+      { "zh": "作者认为，做好垃圾分类最需要什么？", "en": "What does the author think is most needed to sort rubbish well?",
+        "options": ["政府多宣传", "提高处理技术", "每个人养成好习惯", "增加垃圾桶的数量"],
+        "optionsEn": ["More government publicity", "Better processing technology", "Everyone forming good habits", "More rubbish bins"], "answer": 2 },
+      { "zh": "最适合做上文标题的是：", "en": "Which is the best title for the text?",
+        "options": ["上海的生活", "垃圾分类，从我做起", "怎样节约用水", "城市的发展"],
+        "optionsEn": ["Life in Shanghai", "Sorting rubbish starts with me", "How to save water", "The development of cities"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p5-06", "level": 5, "type": "dialogue", "title": "From Banker to Bookseller",
+    "lines": [
+      "女：今天我们请到了一家书店的老板李先生。李先生，听说您以前在银行工作，为什么后来决定开书店呢？",
+      "男：我从小就喜欢看书，一直有一个开书店的梦想。在银行工作了八年，虽然收入不错，但我总觉得生活里少了点儿什么。三十五岁那年，我终于下决心辞职了。",
+      "女：现在很多人都在网上买书，开书店容易吗？",
+      "男：确实不容易。刚开始的两年，书店一直在亏钱。后来我改变了想法，不光卖书，还在店里卖咖啡，每个周末举办读书活动，请作家来和读者交流。慢慢地，来的人越来越多了。",
+      "女：在您看来，一家好书店最重要的是什么？",
+      "男：我觉得书店不只是卖书的地方，更应该是一个让人们安静下来、互相交流的空间。",
+      "女：您后悔离开银行吗？",
+      "男：从来没有。做自己喜欢的事，再累也值得。"
+    ],
+    "en": [
+      "Woman: Today our guest is Mr Li, the owner of a bookshop. Mr Li, I hear you used to work at a bank. Why did you later decide to open a bookshop?",
+      "Man: I've loved reading since I was a child and always dreamed of opening a bookshop. I worked at the bank for eight years; the income was good, but I always felt something was missing from my life. The year I turned thirty-five, I finally made up my mind to quit.",
+      "Woman: These days many people buy books online. Is it easy to run a bookshop?",
+      "Man: It really isn't. For the first two years the shop kept losing money. Then I changed my approach: besides books I started selling coffee, and every weekend we hold reading events and invite writers to talk with readers. Gradually more and more people came.",
+      "Woman: In your view, what matters most for a good bookshop?",
+      "Man: I think a bookshop isn't just a place that sells books; it should be a space where people can calm down and talk with each other.",
+      "Woman: Do you regret leaving the bank?",
+      "Man: Never. When you do what you love, it's worth it no matter how tiring."
+    ],
+    "questions": [
+      { "zh": "李先生以前是做什么的？", "en": "What did Mr Li do before?",
+        "options": ["作家", "老师", "银行职员", "记者"],
+        "optionsEn": ["Writer", "Teacher", "Bank employee", "Journalist"], "answer": 2 },
+      { "zh": "书店刚开的时候情况怎么样？", "en": "How did the bookshop do when it first opened?",
+        "options": ["一直在亏钱", "顾客非常多", "很快就赚钱了", "只卖咖啡"],
+        "optionsEn": ["It kept losing money", "It had lots of customers", "It made money quickly", "It only sold coffee"], "answer": 0 },
+      { "zh": "李先生认为书店最重要的是什么？", "en": "What does Mr Li think matters most for a bookshop?",
+        "options": ["书的价格便宜", "书的数量多", "位置方便", "是人们安静交流的空间"],
+        "optionsEn": ["Cheap books", "A large number of books", "A convenient location", "Being a quiet space for people to connect"], "answer": 3 },
+      { "zh": "对于辞职开书店，李先生是什么态度？", "en": "How does Mr Li feel about quitting to open a bookshop?",
+        "options": ["有点儿后悔", "从不后悔", "觉得太累了", "打算回银行"],
+        "optionsEn": ["A little regretful", "He has never regretted it", "He finds it too tiring", "He plans to go back to the bank"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p5-07", "level": 5, "type": "text", "title": "Why Unfinished Tasks Stick in Our Minds",
+    "lines": [
+      "心理学家发现了一个有趣的现象：人们对没有完成的事情，往往比对已经完成的事情记得更清楚。",
+      "这个发现来自一家餐厅。一位心理学家注意到，餐厅的服务员能准确地记住每张桌子的客人点了什么菜，而且从来不用笔写下来。可是，客人付完钱离开以后，服务员很快就把这些内容忘得干干净净。",
+      "后来，心理学家做了很多次实验，证明了一件事情一旦开始了却没有结束，人的大脑就会一直想着它，直到它被完成为止。",
+      "这个现象对我们的学习和工作很有用。比如，如果你很难开始做一件事，可以先告诉自己“只做五分钟”。一旦开始了，你的大脑就会想办法让你把它做完。"
+    ],
+    "en": [
+      "Psychologists have found an interesting phenomenon: people often remember unfinished tasks more clearly than finished ones.",
+      "This discovery came from a restaurant. A psychologist noticed that the waiters could accurately remember what each table had ordered without ever writing it down. But once the customers paid and left, the waiters quickly forgot all of it completely.",
+      "Later, after many experiments, psychologists showed that once something has been started but not finished, the brain keeps thinking about it until it is done.",
+      "This phenomenon is useful for study and work. For example, if you find it hard to start something, tell yourself \"just five minutes\". Once you've started, your brain will find a way to make you finish it."
+    ],
+    "questions": [
+      { "zh": "服务员什么时候会忘记客人点的菜？", "en": "When do the waiters forget what customers ordered?",
+        "options": ["上菜以前", "客人付钱离开以后", "第二天早上", "客人点完菜以后"],
+        "optionsEn": ["Before serving the food", "After the customers pay and leave", "The next morning", "Right after the customers order"], "answer": 1 },
+      { "zh": "心理学家发现，人们对什么事情记得更清楚？", "en": "What did psychologists find people remember more clearly?",
+        "options": ["已经完成的事", "别人的事", "没有完成的事", "很久以前的事"],
+        "optionsEn": ["Finished tasks", "Other people's affairs", "Unfinished tasks", "Things from long ago"], "answer": 2 },
+      { "zh": "如果很难开始做一件事，作者建议怎么做？", "en": "What does the author suggest if it's hard to start something?",
+        "options": ["先做五分钟", "请别人帮忙", "等心情好了再做", "把它写在本子上"],
+        "optionsEn": ["Do it for five minutes first", "Ask someone for help", "Wait until you're in a good mood", "Write it in a notebook"], "answer": 0 },
+      { "zh": "这段话主要介绍了什么？", "en": "What does this passage mainly introduce?",
+        "options": ["服务员的工作", "餐厅的管理方法", "怎样提高记忆力", "一种心理现象和它的用处"],
+        "optionsEn": ["A waiter's job", "How restaurants are managed", "How to improve memory", "A psychological phenomenon and its uses"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-08", "level": 5, "type": "dialogue", "title": "Rent or Buy?",
+    "lines": [
+      "男：最近我在网上看了几套房子，我们是不是该考虑买房了？",
+      "女：现在房价这么高，就算我们付得起首付，以后每个月还得还银行很多钱，压力太大了。",
+      "男：可是一直租房也不是办法啊。房租每年都在涨，而且房东随时可能不租给我们了。",
+      "女：话是这么说，但如果买了房，我们这几年就没钱出去旅行，也没钱学习新东西了。我觉得年轻的时候，投资自己比买房子更重要。",
+      "男：那你的意思是再等等？",
+      "女：对，等我们的工作再稳定一点儿，存够了钱再说。反正现在住的地方离公司很近，挺方便的。",
+      "男：好吧，那我们先定个计划，每个月把收入的三分之一存起来。",
+      "女：这个主意不错。"
+    ],
+    "en": [
+      "Man: I've been looking at some flats online recently. Shouldn't we think about buying a place?",
+      "Woman: House prices are so high now. Even if we could afford the down payment, we'd have to pay the bank a lot every month. That's too much pressure.",
+      "Man: But renting forever isn't a solution either. The rent goes up every year, and the landlord could stop renting to us at any time.",
+      "Woman: That's true, but if we bought a flat we'd have no money to travel or learn new things for the next few years. I think when you're young, investing in yourself matters more than buying a home.",
+      "Man: So you mean we should wait a bit?",
+      "Woman: Yes. Let's wait until our jobs are more stable and we've saved enough. Anyway, where we live now is close to work and very convenient.",
+      "Man: All right, then let's make a plan first and save a third of our income every month.",
+      "Woman: Good idea."
+    ],
+    "questions": [
+      { "zh": "男的为什么想买房子？", "en": "Why does the man want to buy a home?",
+        "options": ["房租越来越贵", "想换个大房子", "房价要下降了", "想离公司近一点儿"],
+        "optionsEn": ["Rent keeps getting more expensive", "He wants a bigger place", "House prices are about to fall", "He wants to live closer to work"], "answer": 0 },
+      { "zh": "女的认为年轻的时候什么更重要？", "en": "What does the woman think matters more when you're young?",
+        "options": ["早点儿买房", "投资自己", "多存钱", "找个好工作"],
+        "optionsEn": ["Buying a home early", "Investing in yourself", "Saving more money", "Finding a good job"], "answer": 1 },
+      { "zh": "关于他们现在住的地方，可以知道什么？", "en": "What do we learn about where they live now?",
+        "options": ["房租很便宜", "房子很大", "离公司很近", "马上要搬走"],
+        "optionsEn": ["The rent is cheap", "It's very big", "It's close to work", "They're moving out soon"], "answer": 2 },
+      { "zh": "他们最后决定怎么做？", "en": "What do they finally decide to do?",
+        "options": ["马上买房", "继续找房子", "向银行借钱", "每个月存一部分钱"],
+        "optionsEn": ["Buy a home right away", "Keep looking at flats", "Borrow money from the bank", "Save part of their income every month"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-09", "level": 5, "type": "text", "title": "Plants Have a Language Too",
+    "lines": [
+      "科学家研究发现，植物虽然不能走路，也不会发出声音，但是它们也有自己的“语言”。",
+      "当一棵植物被虫子吃的时候，它会放出一种特殊的气味。附近的植物“闻”到这种气味以后，就会马上做好准备，在叶子里产生一些虫子不喜欢的物质。这样，虫子再来的时候，就不太愿意吃它们的叶子了。",
+      "更有意思的是，有的植物还能通过这种气味“请”来帮手。有一些虫子专门吃那些伤害植物的小虫子，它们闻到气味以后，就会飞过来帮助植物解决麻烦。",
+      "这些发现说明，植物的世界远比我们想象的复杂。"
+    ],
+    "en": [
+      "Scientists have found that although plants cannot walk or make sounds, they have their own \"language\".",
+      "When a plant is being eaten by insects, it releases a special smell. After nearby plants \"smell\" it, they immediately get ready and produce substances in their leaves that insects dislike. So when the insects come again, they are less willing to eat those leaves.",
+      "Even more interesting, some plants can use this smell to \"invite\" helpers. Some insects specialise in eating the small insects that harm plants; when they smell it, they fly over and help the plant solve its problem.",
+      "These discoveries show that the world of plants is far more complex than we imagine."
+    ],
+    "questions": [
+      { "zh": "植物被虫子吃的时候会怎么样？", "en": "What does a plant do when insects eat it?",
+        "options": ["发出声音", "叶子变颜色", "放出一种气味", "马上死去"],
+        "optionsEn": ["It makes a sound", "Its leaves change colour", "It releases a smell", "It dies at once"], "answer": 2 },
+      { "zh": "附近的植物闻到气味后会做什么？", "en": "What do nearby plants do after smelling it?",
+        "options": ["做好准备保护自己", "长得更快", "开出花来", "把气味传得更远"],
+        "optionsEn": ["Get ready to protect themselves", "Grow faster", "Start flowering", "Spread the smell further"], "answer": 0 },
+      { "zh": "第三段中的“帮手”指的是什么？", "en": "What does \"helpers\" in paragraph 3 refer to?",
+        "options": ["科学家", "附近的植物", "种植物的农民", "吃害虫的虫子"],
+        "optionsEn": ["Scientists", "Nearby plants", "Farmers who grow plants", "Insects that eat harmful insects"], "answer": 3 },
+      { "zh": "这段话主要谈的是什么？", "en": "What is the passage mainly about?",
+        "options": ["怎样种植物", "植物之间怎样传递信息", "虫子的生活习惯", "科学家的工作"],
+        "optionsEn": ["How to grow plants", "How plants pass on messages to each other", "The habits of insects", "The work of scientists"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p5-10", "level": 5, "type": "text", "title": "Praise the Effort, Not the Brains",
+    "lines": [
+      "很多父母喜欢表扬孩子“你真聪明”，认为这样能让孩子更自信。然而，一项研究却发现，这种表扬方式不一定有好效果。",
+      "研究人员把一些孩子分成两组，让他们完成同样的题目。完成以后，第一组孩子听到的表扬是“你真聪明”，第二组听到的是“你真努力”。接下来，研究人员让孩子们自己选择下一次要做的题目：一种比较简单，一种比较难。结果，被表扬聪明的孩子大部分选择了简单的题，因为他们害怕做错了就不再“聪明”了；而被表扬努力的孩子，大多数选择了有挑战性的题。",
+      "因此，专家建议，父母表扬孩子的时候，应该多表扬他们的努力和过程，而不是天生的能力。"
+    ],
+    "en": [
+      "Many parents like to praise their children by saying \"You're so clever\", thinking it will make them more confident. However, one study found that this kind of praise doesn't necessarily work well.",
+      "Researchers divided some children into two groups and gave them the same problems. Afterwards, the first group was praised with \"You're so clever\" and the second with \"You worked so hard\". Then the researchers let the children choose their next set of problems: one easier, one harder. Most of the children praised for being clever chose the easy problems, because they were afraid that if they got things wrong they would no longer be \"clever\"; most of those praised for effort chose the challenging ones.",
+      "Therefore experts suggest that when praising children, parents should focus on their effort and the process rather than their natural ability."
+    ],
+    "questions": [
+      { "zh": "被表扬“聪明”的孩子大多选择了什么题目？", "en": "What problems did most children praised as \"clever\" choose?",
+        "options": ["比较难的", "比较简单的", "跟以前一样的", "别人选的"],
+        "optionsEn": ["The harder ones", "The easier ones", "The same as before", "The ones others chose"], "answer": 1 },
+      { "zh": "这些孩子为什么这样选择？", "en": "Why did these children choose that way?",
+        "options": ["他们觉得难题没意思", "老师要求他们这样做", "他们害怕做错", "他们想早点儿回家"],
+        "optionsEn": ["They found hard problems boring", "The teacher told them to", "They were afraid of getting it wrong", "They wanted to go home early"], "answer": 2 },
+      { "zh": "专家建议父母多表扬孩子的什么？", "en": "What do experts suggest parents praise more?",
+        "options": ["聪明", "长相", "成绩", "努力和过程"],
+        "optionsEn": ["Cleverness", "Looks", "Grades", "Effort and process"], "answer": 3 },
+      { "zh": "这段话主要想告诉我们什么？", "en": "What is the main message of this passage?",
+        "options": ["表扬孩子要讲究方法", "孩子越聪明越好", "父母应该少表扬孩子", "难题对孩子没有好处"],
+        "optionsEn": ["Praise children in the right way", "The cleverer the child the better", "Parents should praise less", "Hard problems are bad for children"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p5-11", "level": 5, "type": "dialogue", "title": "Working from Home",
+    "lines": [
+      "女：小张，听说公司打算让大家每周在家工作两天，你觉得怎么样？",
+      "男：我挺赞成的。我每天上下班路上要花将近两个小时，在家工作的话，这些时间就可以省下来了。",
+      "女：可是在家里很容易分心吧？我家孩子还小，我怕根本没法专心工作。",
+      "男：这倒是个问题。不过你可以在家里准备一个单独的房间，规定好工作时间，让家人知道这个时候别打扰你。",
+      "女：另外，大家不在一起，开会和交流也不太方便。",
+      "男：现在网上开会已经很方便了。当然，有些需要当面讨论的事情，可以放在来公司的那三天处理。",
+      "女：听你这么一说，好像也有道理。那我先试试看吧。"
+    ],
+    "en": [
+      "Woman: Xiao Zhang, I hear the company plans to let everyone work from home two days a week. What do you think?",
+      "Man: I'm all for it. I spend nearly two hours a day commuting. Working from home, I could save that time.",
+      "Woman: But isn't it easy to get distracted at home? My child is still small; I'm afraid I won't be able to concentrate at all.",
+      "Man: That is a problem. But you could set up a separate room at home, fix your working hours, and let your family know not to disturb you then.",
+      "Woman: Also, when we're not together, meetings and communication aren't so convenient.",
+      "Man: Online meetings are very convenient now. Of course, things that need to be discussed face to face can be handled on the three days we come in.",
+      "Woman: When you put it that way, it does make sense. I'll give it a try first."
+    ],
+    "questions": [
+      { "zh": "男的为什么赞成在家工作？", "en": "Why does the man support working from home?",
+        "options": ["可以多睡一会儿", "能节省路上的时间", "可以照顾孩子", "工资会提高"],
+        "optionsEn": ["He can sleep longer", "It saves commuting time", "He can look after his child", "His salary will rise"], "answer": 1 },
+      { "zh": "女的担心什么？", "en": "What is the woman worried about?",
+        "options": ["在家容易分心", "工资会减少", "找不到工作", "网上开会太贵"],
+        "optionsEn": ["Getting distracted at home", "Her pay being cut", "Not finding a job", "Online meetings being expensive"], "answer": 0 },
+      { "zh": "男的建议女的怎么做？", "en": "What does the man suggest the woman do?",
+        "options": ["把孩子送到老人家", "每天去公司上班", "准备一个单独的房间", "换一份工作"],
+        "optionsEn": ["Send her child to the grandparents", "Go to the office every day", "Set up a separate room", "Change jobs"], "answer": 2 },
+      { "zh": "女的最后是什么态度？", "en": "What is the woman's attitude in the end?",
+        "options": ["坚决反对", "非常生气", "完全不关心", "愿意试一试"],
+        "optionsEn": ["Firmly against it", "Very angry", "Doesn't care at all", "Willing to give it a try"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-12", "level": 5, "type": "text", "title": "Red Envelopes Go Online",
+    "lines": [
+      "在中国，春节的时候，老人给孩子发红包是一个传统习惯。红包里装着钱，表达的是对孩子的祝福，希望他们在新的一年里平平安安、健健康康。",
+      "过去，红包都是用红色的纸做的，只有见了面才能给。但是随着手机支付的普及，现在很多人开始在网上发红包。不仅大人给孩子发，朋友、同事之间也经常互相发。大家在群里抢红包，虽然每次抢到的钱并不多，却觉得非常热闹，很有意思。",
+      "不过，也有人认为，网上红包虽然方便，却少了一些传统的味道。在他们看来，红包里最重要的不是钱，而是亲人之间面对面的关心和祝福。"
+    ],
+    "en": [
+      "In China, it is a tradition for older people to give children red envelopes at Spring Festival. The envelopes contain money and express good wishes for the children, hoping they will be safe and healthy in the new year.",
+      "In the past, red envelopes were made of red paper and could only be given in person. But as mobile payment has spread, many people now send red envelopes online. Not only do adults send them to children; friends and colleagues often send them to each other too. Everyone grabs red envelopes in group chats; although the amount each time is small, people find it lively and fun.",
+      "However, some people think that online red envelopes, though convenient, lack some of the traditional feeling. In their view, what matters most is not the money but the care and good wishes shared face to face between family members."
+    ],
+    "questions": [
+      { "zh": "传统的红包主要表达什么？", "en": "What does a traditional red envelope mainly express?",
+        "options": ["对孩子的祝福", "对老人的感谢", "对朋友的道歉", "对工作的奖励"],
+        "optionsEn": ["Good wishes for children", "Thanks to the elderly", "An apology to friends", "A reward for work"], "answer": 0 },
+      { "zh": "和过去相比，现在的红包有什么变化？", "en": "Compared with the past, how have red envelopes changed?",
+        "options": ["钱越来越少", "只有孩子能收", "可以在网上发", "不再用红色"],
+        "optionsEn": ["The money keeps shrinking", "Only children can receive them", "They can be sent online", "They are no longer red"], "answer": 2 },
+      { "zh": "人们在群里抢红包时有什么感觉？", "en": "How do people feel when grabbing red envelopes in group chats?",
+        "options": ["很紧张", "很热闹、有意思", "很浪费时间", "很不公平"],
+        "optionsEn": ["Nervous", "Lively and fun", "A waste of time", "Unfair"], "answer": 1 },
+      { "zh": "有人认为网上红包少了什么？", "en": "What do some people think online red envelopes lack?",
+        "options": ["方便", "钱", "人数", "传统的味道"],
+        "optionsEn": ["Convenience", "Money", "Participants", "The traditional feeling"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-13", "level": 5, "type": "text", "title": "City Library Opens Round the Clock",
+    "lines": [
+      "近日，本市图书馆推出了二十四小时自助借书服务。市民只要带上身份证，就可以在任何时间到图书馆一楼的自助区借书和还书。",
+      "据图书馆工作人员介绍，过去图书馆每天晚上九点关门，很多上班族下班后来不及去借书，周末去的时候人又特别多。这项新服务推出以后，受到了市民的普遍欢迎。开放的第一个月，自助区的借书人数就超过了一万人次，其中晚上十点以后来借书的读者占了三分之一。",
+      "一位在附近公司上班的读者说：“我经常加班到很晚，以前根本没时间来图书馆。现在下班顺路就能借几本书，太方便了。”",
+      "据了解，图书馆下一步还计划在全市的地铁站设立更多的自助借书点。"
+    ],
+    "en": [
+      "Recently, the city library launched a 24-hour self-service lending service. Residents just need to bring their ID card to borrow and return books at any time in the self-service area on the library's ground floor.",
+      "According to library staff, the library used to close at 9 p.m. every day, so many office workers couldn't get there after work, and at weekends it was very crowded. Since the new service was launched it has been widely welcomed by residents. In the first month, more than ten thousand visits were made to the self-service area, and a third of the borrowers came after 10 p.m.",
+      "A reader who works at a nearby company said: \"I often work late and never used to have time to come to the library. Now I can borrow a few books on my way home. It's so convenient.\"",
+      "It is understood that the library next plans to set up more self-service lending points in subway stations across the city."
+    ],
+    "questions": [
+      { "zh": "图书馆推出了什么新服务？", "en": "What new service has the library launched?",
+        "options": ["网上借书", "二十四小时自助借书", "送书上门", "免费读书活动"],
+        "optionsEn": ["Online borrowing", "24-hour self-service borrowing", "Home delivery of books", "Free reading events"], "answer": 1 },
+      { "zh": "以前很多上班族为什么借书不方便？", "en": "Why was it inconvenient for office workers to borrow books before?",
+        "options": ["图书馆离家太远", "借书要花钱", "书的种类太少", "下班后图书馆已经关门"],
+        "optionsEn": ["The library was too far from home", "Borrowing cost money", "There were too few kinds of books", "The library was closed after work"], "answer": 3 },
+      { "zh": "第一个月，晚上十点以后借书的人大约占多少？", "en": "In the first month, roughly what share of borrowers came after 10 p.m.?",
+        "options": ["一半", "四分之一", "三分之一", "十分之一"],
+        "optionsEn": ["Half", "A quarter", "A third", "A tenth"], "answer": 2 },
+      { "zh": "图书馆下一步打算做什么？", "en": "What does the library plan to do next?",
+        "options": ["在地铁站设立借书点", "延长周末开放时间", "增加工作人员", "买更多的新书"],
+        "optionsEn": ["Set up lending points in subway stations", "Extend weekend opening hours", "Hire more staff", "Buy more new books"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p5-14", "level": 5, "type": "dialogue", "title": "Running a Half Marathon",
+    "lines": [
+      "男：听说你下个月要去参加马拉松比赛？真了不起！",
+      "女：哪里哪里，我只参加半程的，二十一公里左右。",
+      "男：那也很厉害了。你是什么时候开始跑步的？",
+      "女：两年前吧。那时候我工作压力特别大，身体也不太好，经常感冒。朋友建议我试试跑步，我就开始了。",
+      "男：一开始肯定很难坚持吧？",
+      "女：是啊，最开始跑一公里就累得不行，好几次都想放弃。后来我加入了一个跑步小组，大家每周一起跑三次，互相鼓励，慢慢就坚持下来了。",
+      "男：跑步以后，你有什么变化吗？",
+      "女：变化可大了。不但很少生病了，而且心情也好多了。遇到烦心事，出去跑一会儿，回来就觉得轻松多了。",
+      "男：听你这么说，我也想试试了。",
+      "女：欢迎啊，下次跟我们一起跑吧！"
+    ],
+    "en": [
+      "Man: I hear you're running a marathon next month? That's amazing!",
+      "Woman: Oh, not really. I'm only doing the half, about twenty-one kilometres.",
+      "Man: That's still impressive. When did you start running?",
+      "Woman: About two years ago. Back then I was under a lot of pressure at work, my health wasn't great and I often caught colds. A friend suggested I try running, so I started.",
+      "Man: It must have been hard to keep going at first?",
+      "Woman: Yes. At the beginning I was exhausted after one kilometre and wanted to give up several times. Then I joined a running group. We run together three times a week and encourage each other, and gradually I kept it up.",
+      "Man: Have you noticed any changes since you started running?",
+      "Woman: Huge changes. I rarely get sick now, and I'm in a much better mood. When something's bothering me, I go out for a run and come back feeling much more relaxed.",
+      "Man: Hearing you say that, I want to try too.",
+      "Woman: You're welcome to! Come running with us next time!"
+    ],
+    "questions": [
+      { "zh": "女的下个月要做什么？", "en": "What is the woman doing next month?",
+        "options": ["去外地旅行", "参加跑步比赛", "换一份工作", "去医院检查"],
+        "optionsEn": ["Travelling out of town", "Taking part in a running race", "Changing jobs", "Getting a check-up at the hospital"], "answer": 1 },
+      { "zh": "女的为什么开始跑步？", "en": "Why did the woman start running?",
+        "options": ["想减肥", "喜欢比赛", "压力大，身体不好", "朋友要她陪"],
+        "optionsEn": ["To lose weight", "She likes competing", "She was stressed and in poor health", "A friend wanted company"], "answer": 2 },
+      { "zh": "女的是怎么坚持下来的？", "en": "How did the woman manage to keep it up?",
+        "options": ["和小组的人互相鼓励", "请了专业老师", "每天跑二十公里", "参加了很多比赛"],
+        "optionsEn": ["She and her group encouraged each other", "She hired a professional coach", "She ran twenty kilometres a day", "She entered many races"], "answer": 0 },
+      { "zh": "跑步给女的带来了什么变化？", "en": "What change has running brought her?",
+        "options": ["工作更忙了", "朋友变少了", "常常感冒", "心情好多了"],
+        "optionsEn": ["She's busier at work", "She has fewer friends", "She often catches colds", "Her mood is much better"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-15", "level": 5, "type": "text", "title": "In Praise of Boredom",
+    "lines": [
+      "现代人似乎很害怕无聊。排队的时候看手机，坐车的时候听音乐，就连吃饭的时候也要看视频。好像只要有一分钟什么都不做，就是在浪费时间。",
+      "但是我认为，适当的无聊对人是有好处的。当我们什么都不做的时候，大脑并没有休息，而是在整理过去的信息，把不同的想法联系起来。很多人都有这样的经验：好主意往往不是在会议室里想出来的，而是在洗澡、散步或者什么都不想的时候突然出现的。",
+      "所以，下次当你感到无聊的时候，不要急着拿起手机。给自己留一点儿空白的时间，说不定会有意想不到的收获。"
+    ],
+    "en": [
+      "People today seem very afraid of being bored. They look at their phones while queuing, listen to music on the bus, and even watch videos while eating. It's as if spending a single minute doing nothing were a waste of time.",
+      "But I believe a certain amount of boredom is good for us. When we do nothing, the brain isn't resting; it is sorting through past information and connecting different ideas. Many people have had this experience: good ideas often don't come up in the meeting room, but appear suddenly in the shower, on a walk, or when we're thinking about nothing at all.",
+      "So next time you feel bored, don't rush to pick up your phone. Leave yourself a little empty time; you may gain something unexpected."
+    ],
+    "questions": [
+      { "zh": "第一段主要说明了什么？", "en": "What does the first paragraph mainly show?",
+        "options": ["现代人很害怕无聊", "现代人工作很忙", "手机越来越便宜", "排队浪费时间"],
+        "optionsEn": ["Modern people are afraid of boredom", "Modern people are busy at work", "Phones are getting cheaper", "Queuing wastes time"], "answer": 0 },
+      { "zh": "作者认为，人什么都不做时，大脑在做什么？", "en": "According to the author, what is the brain doing when we do nothing?",
+        "options": ["完全休息", "整理信息、联系想法", "准备睡觉", "记新的单词"],
+        "optionsEn": ["Resting completely", "Sorting information and connecting ideas", "Getting ready to sleep", "Memorising new words"], "answer": 1 },
+      { "zh": "根据上文，好主意常常在什么时候出现？", "en": "According to the text, when do good ideas often appear?",
+        "options": ["开会时", "看手机时", "散步时", "上课时"],
+        "optionsEn": ["In meetings", "While looking at a phone", "While taking a walk", "In class"], "answer": 2 },
+      { "zh": "作者的观点是什么？", "en": "What is the author's opinion?",
+        "options": ["应该一直让自己很忙", "无聊是浪费时间", "手机让生活更好", "适当的无聊对人有好处"],
+        "optionsEn": ["We should always keep busy", "Boredom is a waste of time", "Phones make life better", "Some boredom is good for us"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p5-16", "level": 5, "type": "dialogue", "title": "A Noisy Washing Machine",
+    "lines": [
+      "女：您好，这里是客服中心，请问有什么可以帮您的？",
+      "男：你好，我上周在你们网站上买了一台洗衣机，昨天刚送到。可是安装好以后，一用就发出很大的声音。",
+      "女：非常抱歉，给您带来了麻烦。请问您能提供一下订单号码吗？",
+      "男：订单号码我已经发到你们的邮箱了，还附了一段视频。",
+      "女：好的，我看到了。从视频来看，可能是运输过程中有零件松了。我们明天上午安排师傅上门检查，您看可以吗？",
+      "男：明天上午我要上班，能不能改到下午？",
+      "女：没问题，那就明天下午两点到四点之间。如果师傅修不好，我们会直接给您换一台新的。",
+      "男：好，谢谢。希望这次能把问题解决。",
+      "女：不客气，祝您生活愉快。"
+    ],
+    "en": [
+      "Woman: Hello, this is the customer service centre. How can I help you?",
+      "Man: Hello, last week I bought a washing machine on your website and it was delivered yesterday. But after it was installed, it makes a very loud noise as soon as I use it.",
+      "Woman: I'm very sorry for the trouble. Could you give me your order number, please?",
+      "Man: I've already sent the order number to your email, with a video attached.",
+      "Woman: OK, I see it. From the video, a part may have come loose during transport. We can arrange for a technician to come and check it tomorrow morning. Would that work for you?",
+      "Man: I have to work tomorrow morning. Could we change it to the afternoon?",
+      "Woman: No problem, tomorrow afternoon between two and four, then. If the technician can't fix it, we'll replace it with a new one.",
+      "Man: OK, thanks. I hope that solves the problem this time.",
+      "Woman: You're welcome. Have a nice day."
+    ],
+    "questions": [
+      { "zh": "男的为什么打电话？", "en": "Why is the man calling?",
+        "options": ["新洗衣机声音很大", "想买一台洗衣机", "洗衣机一直没送到", "想问洗衣机的价格"],
+        "optionsEn": ["His new washing machine is very noisy", "He wants to buy a washing machine", "The washing machine never arrived", "He wants to ask the price"], "answer": 0 },
+      { "zh": "客服认为问题可能是什么原因造成的？", "en": "What does customer service think caused the problem?",
+        "options": ["男的使用方法不对", "洗衣机质量太差", "安装的时候出了错", "运输时零件松了"],
+        "optionsEn": ["The man used it wrongly", "The machine is poor quality", "A mistake during installation", "A part came loose during transport"], "answer": 3 },
+      { "zh": "师傅什么时候上门？", "en": "When will the technician come?",
+        "options": ["今天下午", "明天上午", "明天下午", "后天上午"],
+        "optionsEn": ["This afternoon", "Tomorrow morning", "Tomorrow afternoon", "The morning after tomorrow"], "answer": 2 },
+      { "zh": "如果师傅修不好，会怎么样？", "en": "What will happen if the technician can't fix it?",
+        "options": ["给男的退钱", "给男的换一台新的", "再派一个师傅", "让男的自己修"],
+        "optionsEn": ["The man gets a refund", "The man gets a new one", "Another technician is sent", "The man fixes it himself"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p5-17", "level": 5, "type": "text", "title": "Don't Sit Too Long",
+    "lines": [
+      "很多上班族每天要在电脑前坐八个小时以上，下班回到家，又坐在沙发上看电视。有研究表明，长时间坐着对健康的危害，并不比抽烟小。",
+      "人坐着的时候，身体用掉的能量很少，血流得也比较慢。时间长了，容易引起肥胖、腰疼等问题。更让人担心的是，即使每周去健身房锻炼几次，也不能完全解决久坐带来的问题。",
+      "那么，应该怎么办呢？专家建议，每坐四十分钟到一个小时，就应该站起来活动五分钟，比如去倒杯水、伸伸腰。打电话的时候，也可以站着打。这些小习惯看起来很简单，但如果能坚持下去，对身体会有很大的帮助。"
+    ],
+    "en": [
+      "Many office workers sit in front of a computer for more than eight hours a day, then go home and sit on the sofa watching TV. Research shows that sitting for long periods is no less harmful to health than smoking.",
+      "When we sit, the body uses very little energy and blood flows more slowly. Over time this can lead to problems such as obesity and back pain. More worrying still, even going to the gym several times a week cannot fully solve the problems caused by sitting too long.",
+      "So what should we do? Experts suggest that for every forty minutes to an hour of sitting, you should stand up and move around for five minutes, for example to pour a glass of water or stretch your back. You can also stand while making phone calls. These small habits look simple, but if you stick to them they can help your body a great deal."
+    ],
+    "questions": [
+      { "zh": "根据上文，长时间坐着对健康的危害怎么样？", "en": "According to the text, how harmful is sitting for long periods?",
+        "options": ["比抽烟小得多", "不比抽烟小", "只影响眼睛", "没有什么危害"],
+        "optionsEn": ["Much less harmful than smoking", "No less harmful than smoking", "It only affects the eyes", "Not harmful at all"], "answer": 1 },
+      { "zh": "关于去健身房锻炼，可以知道什么？", "en": "What do we learn about going to the gym?",
+        "options": ["能完全解决久坐的问题", "每天都要去", "不能完全解决久坐的问题", "比站起来活动更有用"],
+        "optionsEn": ["It fully solves the problems of sitting", "You must go every day", "It can't fully solve the problems of sitting", "It's more useful than standing up and moving"], "answer": 2 },
+      { "zh": "专家建议人们怎么做？", "en": "What do experts suggest?",
+        "options": ["每天去健身房", "少看电视多看书", "不要坐沙发", "坐一段时间就站起来活动"],
+        "optionsEn": ["Go to the gym every day", "Watch less TV and read more", "Don't sit on sofas", "Get up and move after sitting for a while"], "answer": 3 },
+      { "zh": "最适合做上文标题的是：", "en": "Which is the best title for the text?",
+        "options": ["别坐太久", "怎样减肥", "上班族的生活", "健身房的好处"],
+        "optionsEn": ["Don't sit too long", "How to lose weight", "The life of office workers", "The benefits of gyms"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p5-18", "level": 5, "type": "text", "title": "Two Shoe Salesmen",
+    "lines": [
+      "有一家鞋厂想打开新的市场，就派了两个销售员到一个很远的地方去调查。",
+      "到了那里，他们发现当地的人都不穿鞋。第一个销售员很失望，马上给老板发消息：“这里的人根本不穿鞋，没有市场，我明天就回去。”",
+      "第二个销售员却非常兴奋，他也给老板发了消息：“太好了！这里的人都还没有鞋穿，市场非常大！我打算留下来。”",
+      "后来，第二个销售员在那里住了下来。他先了解当地人的生活习惯，发现他们经常在石头很多的山路上走，脚很容易受伤。于是，他根据当地人的需要，设计了一种又轻又结实的鞋，结果大受欢迎。",
+      "同样的情况，不同的人会看到完全不同的机会。有时候，决定成功的并不是环境，而是我们看问题的角度。"
+    ],
+    "en": [
+      "A shoe factory wanted to open up a new market, so it sent two salesmen to a faraway place to look into it.",
+      "When they arrived, they found that the local people didn't wear shoes. The first salesman was very disappointed and immediately messaged his boss: \"People here don't wear shoes at all. There's no market. I'm coming back tomorrow.\"",
+      "The second salesman, however, was very excited. He also messaged the boss: \"Great! Nobody here has shoes yet. The market is huge! I plan to stay.\"",
+      "Later, the second salesman settled there. He first learned about the local way of life and found that people often walked on rocky mountain paths and easily hurt their feet. So, based on their needs, he designed a light and sturdy shoe, and it became a big hit.",
+      "In the same situation, different people can see completely different opportunities. Sometimes what decides success is not the environment but the angle from which we look at a problem."
+    ],
+    "questions": [
+      { "zh": "两个销售员去那个地方做什么？", "en": "Why did the two salesmen go to that place?",
+        "options": ["旅游", "调查市场", "看望朋友", "找工作"],
+        "optionsEn": ["To travel", "To research the market", "To visit friends", "To look for work"], "answer": 1 },
+      { "zh": "第一个销售员为什么很失望？", "en": "Why was the first salesman disappointed?",
+        "options": ["那里交通不方便", "老板不支持他", "当地人不穿鞋", "鞋的价格太高"],
+        "optionsEn": ["Transport there was poor", "His boss didn't support him", "The locals didn't wear shoes", "The shoes were too expensive"], "answer": 2 },
+      { "zh": "第二个销售员是怎样打开市场的？", "en": "How did the second salesman open up the market?",
+        "options": ["降低鞋的价格", "请当地人做广告", "送给每个人一双鞋", "根据当地人的需要设计鞋"],
+        "optionsEn": ["By lowering prices", "By getting locals to advertise", "By giving everyone a pair of shoes", "By designing shoes for local needs"], "answer": 3 },
+      { "zh": "这个故事告诉我们什么？", "en": "What does this story tell us?",
+        "options": ["看问题的角度很重要", "做销售员很辛苦", "环境决定一切", "不要相信老板"],
+        "optionsEn": ["The way you look at a problem matters", "Being a salesman is hard work", "Environment decides everything", "Don't trust your boss"], "answer": 0 }
+    ]
+  }
+]

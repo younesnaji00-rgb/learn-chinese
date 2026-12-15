@@ -1,0 +1,242 @@
+[
+  {
+    "id": "p3-01", "level": 3, "type": "dialogue", "title": "Weekend at the Library",
+    "lines": [
+      "男：小雨，你周末打算做什么？",
+      "女：我想去图书馆借几本书，下个月有考试。",
+      "男：图书馆周末也开门吗？",
+      "女：开，上午九点到下午五点。你要不要跟我一起去？",
+      "男：好啊，我也需要复习数学。那我们几点见？",
+      "女：八点半在学校门口见吧。"
+    ],
+    "en": [
+      "Man: Xiaoyu, what are you planning to do this weekend?",
+      "Woman: I want to go to the library to borrow a few books. I have an exam next month.",
+      "Man: Is the library open on weekends too?",
+      "Woman: Yes, from 9 a.m. to 5 p.m. Do you want to come with me?",
+      "Man: Sure, I need to review math too. So what time shall we meet?",
+      "Woman: Let's meet at the school gate at half past eight."
+    ],
+    "questions": [
+      { "zh": "女的为什么要去图书馆？", "en": "Why does the woman want to go to the library?", "options": ["下个月有考试", "想看电影", "要去工作", "想见朋友"], "optionsEn": ["she has an exam next month", "she wants to watch a film", "she has to work", "she wants to see a friend"], "answer": 0 },
+      { "zh": "图书馆周末几点关门？", "en": "What time does the library close on weekends?", "options": ["上午九点", "下午五点", "八点半", "晚上六点"], "optionsEn": ["9 a.m.", "5 p.m.", "8:30", "6 p.m."], "answer": 1 },
+      { "zh": "男的需要复习什么？", "en": "What does the man need to review?", "options": ["汉语", "历史", "数学", "音乐"], "optionsEn": ["Chinese", "history", "math", "music"], "answer": 2 },
+      { "zh": "他们在哪儿见面？", "en": "Where will they meet?", "options": ["图书馆里", "公园门口", "男的家", "学校门口"], "optionsEn": ["inside the library", "at the park gate", "at the man's home", "at the school gate"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p3-02", "level": 3, "type": "text", "title": "Elevator Notice",
+    "lines": [
+      "大家好！",
+      "我们楼的电梯坏了，这个星期三和星期四要检查和换新的。",
+      "这两天大家只能走楼梯，请注意安全。",
+      "如果家里有老人或者孩子需要帮助，可以给我们打电话：8253 6618。",
+      "给大家带来的不方便，请多多理解！",
+      "三号楼服务中心"
+    ],
+    "en": [
+      "Hello everyone!",
+      "The elevator in our building is broken. This Wednesday and Thursday it will be checked and replaced with a new one.",
+      "On these two days everyone can only use the stairs. Please be careful.",
+      "If you have elderly people or children at home who need help, you can call us: 8253 6618.",
+      "We are sorry for the inconvenience and ask for your understanding!",
+      "Building 3 Service Center"
+    ],
+    "questions": [
+      { "zh": "电梯什么时候不能用？", "en": "When can the elevator not be used?", "options": ["星期一和星期二", "星期二和星期三", "星期三和星期四", "星期四和星期五"], "optionsEn": ["Monday and Tuesday", "Tuesday and Wednesday", "Wednesday and Thursday", "Thursday and Friday"], "answer": 2 },
+      { "zh": "这两天大家怎么上下楼？", "en": "How will people go up and down on these two days?", "options": ["坐电梯", "走楼梯", "打电话", "找服务员"], "optionsEn": ["take the elevator", "use the stairs", "make a phone call", "find an attendant"], "answer": 1 },
+      { "zh": "谁可以打电话请服务中心帮助？", "en": "Who can call the service center for help?", "options": ["家里有老人或孩子的人", "想换新电梯的人", "要搬家的人", "找工作的人"], "optionsEn": ["people with elderly people or children at home", "people who want a new elevator", "people who are moving", "people looking for work"], "answer": 0 },
+      { "zh": "这段话主要告诉大家什么？", "en": "What is this notice mainly telling people?", "options": ["楼里要来新邻居", "服务中心换了电话", "星期三要开会", "电梯要检查，这两天不能用"], "optionsEn": ["new neighbors are moving in", "the service center changed its number", "there is a meeting on Wednesday", "the elevator will be checked and can't be used for two days"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p3-03", "level": 3, "type": "dialogue", "title": "Buying a Shirt",
+    "lines": [
+      "女：您好，这件白衬衫有大一点儿的吗？",
+      "男：有，您平时穿多大的？",
+      "女：我一般穿中号，可是这件中号有点儿小。",
+      "男：那您试试这件大号的吧。我们还有蓝色的。",
+      "女：大号的正合适。多少钱一件？",
+      "男：一件一百八十块。今天买两件只要三百块。",
+      "女：那我要一件白的、一件蓝的。"
+    ],
+    "en": [
+      "Woman: Hello, do you have this white shirt in a bigger size?",
+      "Man: Yes. What size do you usually wear?",
+      "Woman: I usually wear a medium, but this medium is a bit small.",
+      "Man: Then try this large one. We also have it in blue.",
+      "Woman: The large fits just right. How much is one?",
+      "Man: One is 180 yuan. Today if you buy two, it's only 300.",
+      "Woman: Then I'll take one white and one blue."
+    ],
+    "questions": [
+      { "zh": "女的想买什么？", "en": "What does the woman want to buy?", "options": ["裙子", "裤子", "衬衫", "鞋"], "optionsEn": ["a skirt", "trousers", "a shirt", "shoes"], "answer": 2 },
+      { "zh": "女的为什么要换一件？", "en": "Why does the woman want a different one?", "options": ["颜色不好看", "太贵了", "衣服有点儿脏", "中号的有点儿小"], "optionsEn": ["the color isn't nice", "it's too expensive", "it's a bit dirty", "the medium is a bit small"], "answer": 3 },
+      { "zh": "女的一共要花多少钱？", "en": "How much will the woman spend in total?", "options": ["一百八十块", "三百块", "三百六十块", "一百五十块"], "optionsEn": ["180 yuan", "300 yuan", "360 yuan", "150 yuan"], "answer": 1 },
+      { "zh": "女的最后买了什么颜色的？", "en": "Which colors does the woman buy in the end?", "options": ["白色和蓝色", "只有白色", "只有蓝色", "白色和黑色"], "optionsEn": ["white and blue", "only white", "only blue", "white and black"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p3-04", "level": 3, "type": "text", "title": "Grandpa's Phone",
+    "lines": [
+      "我爷爷今年七十岁了。以前他不喜欢用手机，觉得太难了。",
+      "去年冬天，我送给他一个新手机，教他怎么打电话、发照片。",
+      "刚开始，他总是忘记，常常给我打电话问问题。",
+      "现在他不但会用手机看新闻，还会在网上买东西。",
+      "他说：“学新东西让我觉得自己年轻了。”"
+    ],
+    "en": [
+      "My grandpa is seventy this year. He used to dislike using a mobile phone; he thought it was too hard.",
+      "Last winter I gave him a new phone and taught him how to make calls and send photos.",
+      "At first he kept forgetting and often called me to ask questions.",
+      "Now he can not only read the news on his phone, but also buy things online.",
+      "He says: \"Learning new things makes me feel young.\""
+    ],
+    "questions": [
+      { "zh": "爷爷以前为什么不喜欢用手机？", "en": "Why didn't Grandpa like using a phone before?", "options": ["觉得太难了", "觉得太贵了", "眼睛不好", "没有时间"], "optionsEn": ["he thought it was too hard", "he thought it was too expensive", "his eyes were bad", "he had no time"], "answer": 0 },
+      { "zh": "手机是谁送给爷爷的？", "en": "Who gave Grandpa the phone?", "options": ["奶奶", "爸爸", "“我”", "爷爷的朋友"], "optionsEn": ["Grandma", "Dad", "the writer (\"I\")", "Grandpa's friend"], "answer": 2 },
+      { "zh": "爷爷现在会做什么？", "en": "What can Grandpa do now?", "options": ["给别人发电子邮件", "在网上教学生", "去商店卖手机", "在网上买东西"], "optionsEn": ["send people emails", "teach students online", "sell phones in a shop", "buy things online"], "answer": 3 },
+      { "zh": "爷爷觉得学新东西怎么样？", "en": "How does Grandpa feel about learning new things?", "options": ["很累", "让他觉得年轻", "没有意思", "太难了"], "optionsEn": ["it's tiring", "it makes him feel young", "it's boring", "it's too hard"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p3-05", "level": 3, "type": "dialogue", "title": "Catching a Cold",
+    "lines": [
+      "男：你的脸色不太好，怎么了？",
+      "女：我从昨天晚上开始头疼，还有点儿发烧。",
+      "男：是不是感冒了？最近天气变化很大。",
+      "女：可能是。我昨天出门的时候穿得太少了。",
+      "男：你应该去医院检查一下，今天别去上班了。",
+      "女：好，我先给经理打个电话，请一天假。"
+    ],
+    "en": [
+      "Man: You don't look well. What's wrong?",
+      "Woman: I've had a headache since last night, and a bit of a fever.",
+      "Man: Did you catch a cold? The weather has been changing a lot lately.",
+      "Woman: Maybe. I wore too little when I went out yesterday.",
+      "Man: You should go to the hospital for a checkup. Don't go to work today.",
+      "Woman: OK, I'll call my manager first and ask for a day off."
+    ],
+    "questions": [
+      { "zh": "女的怎么了？", "en": "What is wrong with the woman?", "options": ["眼睛疼", "头疼，有点儿发烧", "腿疼", "不想吃饭"], "optionsEn": ["her eyes hurt", "headache and a slight fever", "her leg hurts", "she doesn't want to eat"], "answer": 1 },
+      { "zh": "女的觉得自己为什么感冒了？", "en": "Why does the woman think she caught a cold?", "options": ["吃得太少", "睡得太晚", "昨天穿得太少", "工作太累"], "optionsEn": ["she ate too little", "she went to bed too late", "she wore too little yesterday", "work was too tiring"], "answer": 2 },
+      { "zh": "男的让女的做什么？", "en": "What does the man tell the woman to do?", "options": ["去医院检查", "多喝水", "去上班", "去买药"], "optionsEn": ["go to the hospital for a checkup", "drink more water", "go to work", "go buy medicine"], "answer": 0 },
+      { "zh": "女的接下来要做什么？", "en": "What will the woman do next?", "options": ["去上班", "去买衣服", "给医生打电话", "给经理打电话请假"], "optionsEn": ["go to work", "go buy clothes", "call a doctor", "call her manager to ask for leave"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p3-06", "level": 3, "type": "text", "title": "A Note for a Roommate",
+    "lines": [
+      "小李：",
+      "我今天下午要去机场接我妈妈，可能晚上十点以后才回来。",
+      "冰箱里有我昨天做的饺子，你饿了就自己拿出来吃吧。",
+      "还有，我放在外边的衣服如果干了，请帮我拿进来，晚上可能会下雨。",
+      "谢谢！小张"
+    ],
+    "en": [
+      "Xiao Li,",
+      "This afternoon I'm going to the airport to pick up my mom. I may not be back until after 10 p.m.",
+      "There are dumplings I made yesterday in the fridge. If you get hungry, just take them out and eat.",
+      "Also, if the clothes I left outside are dry, please bring them in for me. It may rain tonight.",
+      "Thanks! Xiao Zhang"
+    ],
+    "questions": [
+      { "zh": "小张今天下午要去哪儿？", "en": "Where is Xiao Zhang going this afternoon?", "options": ["火车站", "机场", "医院", "超市"], "optionsEn": ["the train station", "the airport", "the hospital", "the supermarket"], "answer": 1 },
+      { "zh": "小张大概几点回来？", "en": "Roughly when will Xiao Zhang be back?", "options": ["下午三点", "晚上八点", "晚上十点以后", "明天早上"], "optionsEn": ["3 p.m.", "8 p.m.", "after 10 p.m.", "tomorrow morning"], "answer": 2 },
+      { "zh": "冰箱里有什么？", "en": "What is in the fridge?", "options": ["蛋糕", "水果", "牛奶", "饺子"], "optionsEn": ["cake", "fruit", "milk", "dumplings"], "answer": 3 },
+      { "zh": "小张为什么请小李拿衣服？", "en": "Why does Xiao Zhang ask Xiao Li to bring in the clothes?", "options": ["晚上可能会下雨", "衣服太脏了", "小李要穿", "外边风太大"], "optionsEn": ["it may rain tonight", "the clothes are too dirty", "Xiao Li wants to wear them", "it's too windy outside"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p3-07", "level": 3, "type": "dialogue", "title": "Going Home for the Holiday",
+    "lines": [
+      "女：下个月放假，你回老家吗？",
+      "男：回，不过火车票太难买了，我还没买到。",
+      "女：你可以坐飞机啊，现在机票比较便宜。",
+      "男：真的吗？坐飞机要多长时间？",
+      "女：两个多小时，坐火车要十二个小时呢。",
+      "男：那我晚上上网看看机票。"
+    ],
+    "en": [
+      "Woman: We have a holiday next month. Are you going back to your hometown?",
+      "Man: Yes, but train tickets are so hard to get. I still haven't got one.",
+      "Woman: You could fly. Plane tickets are fairly cheap now.",
+      "Man: Really? How long does the flight take?",
+      "Woman: A little over two hours. The train takes twelve hours.",
+      "Man: Then I'll look at plane tickets online tonight."
+    ],
+    "questions": [
+      { "zh": "男的下个月打算做什么？", "en": "What is the man planning to do next month?", "options": ["去上海旅游", "回老家", "去国外出差", "在家休息"], "optionsEn": ["travel to Shanghai", "go back to his hometown", "go abroad on business", "rest at home"], "answer": 1 },
+      { "zh": "男的为什么还没买火车票？", "en": "Why hasn't the man bought a train ticket yet?", "options": ["票太贵了", "不想坐火车", "火车票很难买", "没有时间"], "optionsEn": ["tickets are too expensive", "he doesn't want to take the train", "train tickets are hard to get", "he has no time"], "answer": 2 },
+      { "zh": "坐火车需要多长时间？", "en": "How long does the train take?", "options": ["两个多小时", "十个小时", "两天", "十二个小时"], "optionsEn": ["a little over two hours", "ten hours", "two days", "twelve hours"], "answer": 3 },
+      { "zh": "女的让男的怎么回去？", "en": "How does the woman suggest the man go back?", "options": ["坐飞机", "坐火车", "开车", "坐船"], "optionsEn": ["by plane", "by train", "by car", "by boat"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p3-08", "level": 3, "type": "text", "title": "No Time to Exercise?",
+    "lines": [
+      "很多人说自己太忙，没有时间锻炼身体。我觉得这不是真的问题。",
+      "其实锻炼不一定要去很远的地方，也不需要很多时间。",
+      "比如，上下班的时候可以不坐电梯，走楼梯；吃完晚饭可以去附近的公园走走。",
+      "每天花二十分钟，坚持一年，你会发现身体比以前好多了。"
+    ],
+    "en": [
+      "Many people say they are too busy and have no time to exercise. I don't think that's the real problem.",
+      "In fact, exercising doesn't require going somewhere far, and it doesn't take a lot of time.",
+      "For example, going to and from work you can take the stairs instead of the elevator; after dinner you can take a walk in a nearby park.",
+      "Spend twenty minutes a day, keep it up for a year, and you'll find your health is much better than before."
+    ],
+    "questions": [
+      { "zh": "很多人为什么不锻炼身体？", "en": "Why do many people not exercise?", "options": ["觉得自己太忙", "不喜欢运动", "身体不好", "没有钱"], "optionsEn": ["they think they're too busy", "they don't like sports", "they are in poor health", "they have no money"], "answer": 0 },
+      { "zh": "下面哪个是文中说的锻炼方法？", "en": "Which of these is a way of exercising mentioned in the text?", "options": ["游泳", "走楼梯", "打篮球", "骑自行车"], "optionsEn": ["swimming", "taking the stairs", "playing basketball", "cycling"], "answer": 1 },
+      { "zh": "作者认为锻炼需要什么？", "en": "What does the writer think exercising requires?", "options": ["很多钱", "去很远的地方", "每天花一点儿时间，一直坚持", "一个好老师"], "optionsEn": ["a lot of money", "going somewhere far away", "a little time each day, kept up over time", "a good teacher"], "answer": 2 },
+      { "zh": "这段话主要想告诉我们什么？", "en": "What is the main point of this passage?", "options": ["锻炼身体很难", "上班很累", "坐电梯不安全", "锻炼不一定要花很多时间"], "optionsEn": ["exercising is hard", "work is tiring", "elevators are unsafe", "exercise doesn't have to take a lot of time"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p3-09", "level": 3, "type": "dialogue", "title": "Preparing for a Meeting",
+    "lines": [
+      "男：李经理，明天上午的会议还是九点开吗？",
+      "女：不，换到十点了。张先生坐八点半的飞机，九点到不了。",
+      "男：好的。会议室需要准备什么？",
+      "女：请准备十瓶水，再把电脑和灯检查一下。",
+      "男：没问题。还要给大家发电子邮件吗？",
+      "女：要，你今天下班以前发吧。"
+    ],
+    "en": [
+      "Man: Manager Li, is tomorrow morning's meeting still at nine?",
+      "Woman: No, it's been moved to ten. Mr. Zhang is on the 8:30 flight and can't make it by nine.",
+      "Man: OK. What needs to be prepared in the meeting room?",
+      "Woman: Please get ten bottles of water ready, and check the computer and the lights.",
+      "Man: No problem. Should I also email everyone?",
+      "Woman: Yes, send it before you leave work today."
+    ],
+    "questions": [
+      { "zh": "明天的会议几点开始？", "en": "What time does tomorrow's meeting start?", "options": ["八点半", "九点", "九点半", "十点"], "optionsEn": ["8:30", "9:00", "9:30", "10:00"], "answer": 3 },
+      { "zh": "会议为什么换时间了？", "en": "Why was the meeting time changed?", "options": ["会议室坏了", "张先生九点到不了", "李经理生病了", "大家都很忙"], "optionsEn": ["the meeting room is out of order", "Mr. Zhang can't arrive by nine", "Manager Li is ill", "everyone is busy"], "answer": 1 },
+      { "zh": "男的不需要准备什么？", "en": "What does the man NOT need to prepare?", "options": ["蛋糕", "水", "电脑", "灯"], "optionsEn": ["cake", "water", "the computer", "the lights"], "answer": 0 },
+      { "zh": "男的今天下班以前要做什么？", "en": "What does the man have to do before leaving work today?", "options": ["去机场接人", "买飞机票", "给大家发电子邮件", "打扫会议室"], "optionsEn": ["pick someone up at the airport", "buy plane tickets", "email everyone", "clean the meeting room"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p3-10", "level": 3, "type": "text", "title": "A Greener City",
+    "lines": [
+      "我住的城市以前环境不太好，街上车很多，河水也很脏。",
+      "这几年，城市变化很大。河边种了很多树和花草，还有了一个新公园。",
+      "现在很多人骑自行车或者坐地铁上班，空气比以前好多了。",
+      "周末的时候，我常常和家人去河边走走，看看鸟，感觉非常舒服。"
+    ],
+    "en": [
+      "The city I live in used to have a poor environment: lots of cars on the streets and a dirty river.",
+      "In the last few years the city has changed a lot. Many trees, flowers and plants were planted along the river, and there is a new park.",
+      "Now many people cycle or take the subway to work, and the air is much better than before.",
+      "On weekends I often walk by the river with my family and watch the birds. It feels wonderful."
+    ],
+    "questions": [
+      { "zh": "以前这个城市的河怎么样？", "en": "What was the city's river like before?", "options": ["很干净", "很脏", "很小", "没有鸟"], "optionsEn": ["very clean", "very dirty", "very small", "had no birds"], "answer": 1 },
+      { "zh": "河边现在有什么？", "en": "What is by the river now?", "options": ["很多商店", "很多车", "一个新公园", "一个大超市"], "optionsEn": ["many shops", "many cars", "a new park", "a big supermarket"], "answer": 2 },
+      { "zh": "为什么空气比以前好了？", "en": "Why is the air better than before?", "options": ["很多人骑自行车或坐地铁", "城市里人少了", "天气变冷了", "下雨多了"], "optionsEn": ["many people cycle or take the subway", "fewer people live in the city", "the weather got colder", "it rains more"], "answer": 0 },
+      { "zh": "这段话主要说什么？", "en": "What is this passage mainly about?", "options": ["怎么骑自行车", "周末去哪儿玩", "河边的鸟很多", "城市的环境变好了"], "optionsEn": ["how to ride a bike", "where to go on weekends", "there are many birds by the river", "the city's environment has improved"], "answer": 3 }
+    ]
+  }
+]

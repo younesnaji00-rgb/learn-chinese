@@ -71,7 +71,7 @@ export function Session({ spec, onExit }: { spec: SessionSpec; onExit: (r?: Test
             // a right answer counts for that skill; in a skill test it also "tests you out" of a word you hadn't met
             if (!deck[ex.cardId] && spec.test!.kind === 'skill') deck = review(introduce(deck, [ex.cardId], now), ex.cardId, Rating.Good, now, ex.skill);
             else deck = creditSkill(deck, ex.cardId, ex.skill);
-          } else if (deck[ex.cardId]) deck = markFailed(deck, ex.cardId, now);
+          } else if (deck[ex.cardId]) deck = markFailed(deck, ex.cardId, now, ex.skill);
         }
         return logDay({ ...s, deck, tests: [...s.tests, result] }, { minutes, reviews: graded.length, correct: graded.filter((a) => a.r.correct).length });
       });

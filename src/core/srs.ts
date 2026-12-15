@@ -15,6 +15,10 @@ export interface CardState {
   turn: number;
   /** correct answers per skill: drives the completion bars */
   skills?: Partial<Record<Skill, number>>;
+  /** wrong answers, for the mistakes notebook */
+  misses?: number;
+  lastMiss?: number;
+  missBy?: Partial<Record<Skill, number>>;
 }
 
 export type Deck = Record<string, CardState>;
@@ -50,7 +54,12 @@ export function review(deck: Deck, id: string, grade: Grade, now: number, skill?
   if (!c) return deck;
   const rec = scheduler.next(toCard(c), new Date(now), grade);
   const skills = skill && grade >= Rating.Hard ? { ...c.skills, [skill]: (c.skills?.[skill] ?? 0) + 1 } : c.skills;
-  return { ...deck, [id]: fromCard(rec.card, { added: c.added, turn: c.turn + 1, skills }) };
+  const next = fromCard(rec.card, { added: c.added, turn: c.turn + 1, skills });
+  if (grade === Rating.Again) {
+    next.misses = (c.misses ?? 0) + 1; next.lastMiss = now;
+    next.missBy = skill ? { ...c.missBy, [skill]: (c.missBy?.[skill] ?? 0) + 1 } : c.missBy;
+  } else { next.misses = c.misses; next.lastMiss = c.lastMiss; next.missBy = c.missBy; }
+  return { ...deck, [id]: next };
 }
 
 /** Credit a skill without touching the schedule (e.g. a correct answer in a practice test). */
@@ -94,9 +103,9 @@ export function weakCards(deck: Deck, now: number, n: number, filter: (id: strin
 }
 
 /** A test miss: count it as a lapse and bring the card back for review today. */
-export function markFailed(deck: Deck, id: string, now: number): Deck {
+export function markFailed(deck: Deck, id: string, now: number, skill?: Skill): Deck {
   if (!deck[id]) return deck;
-  return review(deck, id, Rating.Again, now);
+  return review(deck, id, Rating.Again, now, skill);
 }
 
 export function formatInterval(ms: number): string {

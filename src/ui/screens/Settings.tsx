@@ -6,6 +6,7 @@ import { setRetention } from '../../core/srs';
 import { hasWebSpeech, offlineModelCached, offlineModelUrl, loadOfflineModel } from '../../speech/recognizer';
 import { hasChineseVoice, speak } from '../../speech/tts';
 import { WritingPad } from '../parts/WritingPad';
+import { LearnersPanel, SyncPanel } from '../parts/SyncPanel';
 import { useCharData } from '../ex/write';
 
 export function Settings() {
@@ -94,8 +95,11 @@ export function Settings() {
         <InkTry />
       </section>
 
+      <LearnersPanel />
+      <SyncPanel />
+
       <section class="panel"><h2>Backup</h2>
-        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>Your progress lives only on this device. Export a backup now and then (clearing Chrome's data would erase it), and use it to move your progress between your phone and tablet.</p>
+        <p class="small muted prose" style={{ marginTop: 'var(--s-2)' }}>A backup file of {ctx.profile.name}'s progress. Useful even with sync: clearing Chrome's data erases everything on this device.</p>
         <div class="row gap-3 wrap" style={{ marginTop: 'var(--s-4)' }}>
           <button class="btn btn-secondary" onClick={doExport}><Download size={18} aria-hidden="true" /> Export backup</button>
           <button class="btn btn-secondary" onClick={() => file.current?.click()}><Upload size={18} aria-hidden="true" /> Restore from file</button>

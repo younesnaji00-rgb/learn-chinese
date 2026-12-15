@@ -1,3 +1,4 @@
+import { initial } from './ProfilePicker';
 import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers } from 'lucide-preact';
 import { useApp, navigate } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
@@ -33,6 +34,11 @@ export function Home() {
           <h1>{firstRun ? 'HSK 1 to 5 by 31 Dec 2027' : next ? `Lesson ${next.n} is next` : 'All 288 lessons done'}</h1>
         </div>
         <div class="row gap-2 wrap">
+          {ctx.profiles.length > 1 && (
+            <button class="btn btn-ghost btn-sm profile-chip" onClick={ctx.pickLearner} title="Switch learner">
+              <span class="avatar sm" aria-hidden="true">{initial(ctx.profile.name)}</span>{ctx.profile.name}
+            </button>
+          )}
           <span class={`chip ${paceClass}`}>{pace}</span>
           {state.streak.count > 1 && <span class="chip"><Flame size={14} aria-hidden="true" /> {state.streak.count}-day streak</span>}
         </div>

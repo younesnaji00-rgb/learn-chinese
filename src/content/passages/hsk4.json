@@ -1,0 +1,358 @@
+[
+  {
+    "id": "p4-01", "level": 4, "type": "dialogue", "title": "A Job Interview",
+    "lines": [
+      "女：你好，请先简单介绍一下你自己。",
+      "男：您好，我叫李明，去年大学毕业，专业是国际经济。",
+      "女：你为什么想来我们公司工作？",
+      "男：贵公司在这个方面很有名，我希望能在这里学到更多东西。另外，我以前在一家银行工作过半年，有一些经验。",
+      "女：我们这个工作经常需要加班，有时候还要去外地出差，你觉得有问题吗？",
+      "男：没问题。我年轻，不怕辛苦。",
+      "女：好的，我们下周会给你打电话通知结果。"
+    ],
+    "en": [
+      "Woman: Hello. Please start by briefly introducing yourself.",
+      "Man: Hello, my name is Li Ming. I graduated from university last year, majoring in international economics.",
+      "Woman: Why do you want to work at our company?",
+      "Man: Your company is well known in this field, and I hope to learn more here. Also, I worked at a bank for half a year before, so I have some experience.",
+      "Woman: This job often requires overtime, and sometimes business trips to other cities. Is that a problem for you?",
+      "Man: No problem. I'm young and not afraid of hard work.",
+      "Woman: Good. We will call you next week to let you know the result."
+    ],
+    "questions": [
+      { "zh": "男的是什么时候大学毕业的？", "en": "When did the man graduate from university?", "options": ["今年", "去年", "前年", "三年前"], "optionsEn": ["this year", "last year", "the year before last", "three years ago"], "answer": 1 },
+      { "zh": "男的以前在哪儿工作过？", "en": "Where did the man work before?", "options": ["大学", "医院", "银行", "学校"], "optionsEn": ["a university", "a hospital", "a bank", "a school"], "answer": 2 },
+      { "zh": "关于这个工作，下面哪个是对的？", "en": "Which statement about this job is true?", "options": ["经常要加班", "不需要出差", "工资很高", "每天早上八点上班"], "optionsEn": ["it often involves overtime", "no business travel is needed", "the salary is very high", "work starts at 8 every morning"], "answer": 0 },
+      { "zh": "这段对话最可能发生在哪儿？", "en": "Where does this conversation most likely take place?", "options": ["银行", "大学", "饭馆", "公司"], "optionsEn": ["a bank", "a university", "a restaurant", "a company"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-02", "level": 4, "type": "text", "title": "New Library Hours",
+    "lines": [
+      "读者朋友们：",
+      "为了给大家提供更好的阅读环境，从下个月一号开始，本馆开放时间改为早上八点到晚上十点。",
+      "同时，二层新开了一个电子阅读室，读者可以在那里免费上网、查资料。",
+      "请注意：馆内禁止大声说话和吃东西，手机请调成静音。",
+      "借书时请带好借书证，每人每次最多可以借五本，借书时间为一个月。",
+      "谢谢大家的支持！",
+      "市图书馆"
+    ],
+    "en": [
+      "Dear readers,",
+      "To provide everyone with a better reading environment, starting on the 1st of next month the library will be open from 8 a.m. to 10 p.m.",
+      "Also, a new electronic reading room has opened on the second floor, where readers can go online and look up materials for free.",
+      "Please note: talking loudly and eating are not allowed in the library, and phones should be set to silent.",
+      "Please bring your library card when borrowing books. Each person may borrow at most five books at a time, for one month.",
+      "Thank you all for your support!",
+      "City Library"
+    ],
+    "questions": [
+      { "zh": "从下个月开始，图书馆几点关门？", "en": "From next month, what time does the library close?", "options": ["晚上八点", "晚上九点", "晚上十点", "晚上十一点"], "optionsEn": ["8 p.m.", "9 p.m.", "10 p.m.", "11 p.m."], "answer": 2 },
+      { "zh": "在电子阅读室可以做什么？", "en": "What can you do in the electronic reading room?", "options": ["免费上网", "喝咖啡", "大声讨论", "看电影"], "optionsEn": ["go online for free", "drink coffee", "have loud discussions", "watch films"], "answer": 0 },
+      { "zh": "每次最多可以借几本书？", "en": "At most how many books can you borrow at a time?", "options": ["三本", "四本", "六本", "五本"], "optionsEn": ["three", "four", "six", "five"], "answer": 3 },
+      { "zh": "在图书馆里，下面哪个是不允许的？", "en": "Which of these is NOT allowed in the library?", "options": ["看报纸", "吃东西", "上网查资料", "借书"], "optionsEn": ["reading newspapers", "eating", "looking things up online", "borrowing books"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p4-03", "level": 4, "type": "dialogue", "title": "A Skirt Bought Online",
+    "lines": [
+      "女：你看，这是我在网上买的裙子，今天刚寄到。",
+      "男：颜色挺漂亮的，你怎么好像不太高兴？",
+      "女：照片上看起来很好，可是穿上以后才发现太长了，而且质量也一般。",
+      "男：那你可以联系卖家，换一条短一点儿的。",
+      "女：我已经问过了，他们说七天之内可以免费换，但是要我自己付快递费。",
+      "男：那也不错，比在商店里买便宜多了。",
+      "女：话是这么说，不过以后买衣服我还是去商店试试再买吧。"
+    ],
+    "en": [
+      "Woman: Look, this is the skirt I bought online. It just arrived today.",
+      "Man: The color is quite pretty. Why do you seem unhappy?",
+      "Woman: It looked great in the photo, but after putting it on I found it's too long, and the quality is only so-so.",
+      "Man: Then you can contact the seller and exchange it for a shorter one.",
+      "Woman: I already asked. They said I can exchange it for free within seven days, but I have to pay the delivery fee myself.",
+      "Man: That's not bad. It's still much cheaper than buying in a shop.",
+      "Woman: That's true, but from now on I'll go to a shop and try clothes on before buying."
+    ],
+    "questions": [
+      { "zh": "女的为什么不高兴？", "en": "Why is the woman unhappy?", "options": ["裙子太短了", "裙子太长，质量也一般", "颜色不好看", "快递太慢了"], "optionsEn": ["the skirt is too short", "the skirt is too long and the quality is so-so", "the color is ugly", "the delivery was too slow"], "answer": 1 },
+      { "zh": "关于换裙子，下面哪个是对的？", "en": "Which is true about exchanging the skirt?", "options": ["什么时候都可以换", "要去商店换", "七天之内可以换", "不能换"], "optionsEn": ["it can be exchanged any time", "it must be exchanged in a shop", "it can be exchanged within seven days", "it can't be exchanged"], "answer": 2 },
+      { "zh": "换裙子的时候，谁付快递费？", "en": "Who pays the delivery fee for the exchange?", "options": ["卖家", "男的", "快递公司", "女的"], "optionsEn": ["the seller", "the man", "the delivery company", "the woman"], "answer": 3 },
+      { "zh": "女的以后买衣服可能会怎么做？", "en": "How will the woman probably buy clothes in the future?", "options": ["去商店试了再买", "只在网上买", "让男的帮她买", "不再买裙子了"], "optionsEn": ["try them on in a shop before buying", "only buy online", "have the man buy them for her", "stop buying skirts"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p4-04", "level": 4, "type": "text", "title": "The Honest Taxi Driver",
+    "lines": [
+      "上个星期五，我坐出租车去机场。因为时间很紧，下车的时候我很着急，把钱包忘在了车上。",
+      "到了机场我才发现，钱包里不但有钱，还有我的身份证和银行卡。我急得不知道怎么办，只好先给家里打电话。",
+      "没想到半个小时以后，一个我不认识的号码打来电话，原来是那位出租车司机。",
+      "他在我的钱包里找到了我的名片，就按照上面的电话联系了我，还专门把钱包送到了机场。",
+      "我想给他一些钱表示感谢，他却笑着拒绝了，说：“这是我应该做的。”"
+    ],
+    "en": [
+      "Last Friday I took a taxi to the airport. Because I was short on time, I was in a hurry when I got out and left my wallet in the car.",
+      "Only at the airport did I realize that my wallet held not only money but also my ID card and bank card. I was so worried I didn't know what to do, so I called home first.",
+      "Unexpectedly, half an hour later a number I didn't recognize called. It turned out to be the taxi driver.",
+      "He had found my business card in the wallet, contacted me at the number on it, and even brought the wallet to the airport himself.",
+      "I wanted to give him some money to thank him, but he refused with a smile and said, \"This is what I should do.\""
+    ],
+    "questions": [
+      { "zh": "“我”把钱包忘在哪儿了？", "en": "Where did the writer leave the wallet?", "options": ["机场", "出租车上", "家里", "饭馆里"], "optionsEn": ["at the airport", "in the taxi", "at home", "in a restaurant"], "answer": 1 },
+      { "zh": "司机是怎么联系到“我”的？", "en": "How did the driver get in touch with the writer?", "options": ["看了钱包里的名片", "问了机场的人", "打了警察的电话", "看了身份证上的地址"], "optionsEn": ["he looked at the business card in the wallet", "he asked people at the airport", "he called the police", "he looked at the address on the ID card"], "answer": 0 },
+      { "zh": "司机为什么没有要“我”的钱？", "en": "Why didn't the driver take the writer's money?", "options": ["钱太少了", "他很忙", "他觉得这是应该做的", "他不认识我"], "optionsEn": ["it was too little", "he was busy", "he felt it was the right thing to do", "he didn't know the writer"], "answer": 2 },
+      { "zh": "这个司机是一个什么样的人？", "en": "What kind of person is the driver?", "options": ["粗心的人", "幽默的人", "懒的人", "热心诚实的人"], "optionsEn": ["careless", "humorous", "lazy", "warm-hearted and honest"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-05", "level": 4, "type": "dialogue", "title": "Planning a Holiday Trip",
+    "lines": [
+      "男：国庆节放假，咱们去云南旅游怎么样？",
+      "女：好啊，不过假期人太多，机票和宾馆可能都很贵。",
+      "男：我查过了，如果现在就订，机票能打七折。",
+      "女：那宾馆呢？",
+      "男：我看好了一家，离景点很近，价格也不高，就是房间小一点儿。",
+      "女：房间小没关系，干净就行。对了，你别忘了提前看看那边的天气，带合适的衣服。",
+      "男：放心吧，我都准备好了。"
+    ],
+    "en": [
+      "Man: How about traveling to Yunnan for the National Day holiday?",
+      "Woman: Sounds good, but there are so many people during the holiday. Flights and hotels might be expensive.",
+      "Man: I've checked. If we book now, we can get 30% off the flights.",
+      "Woman: What about the hotel?",
+      "Man: I've picked one. It's close to the sights and not expensive, though the rooms are a bit small.",
+      "Woman: Small rooms are fine as long as they're clean. Oh, and don't forget to check the weather there in advance and bring suitable clothes.",
+      "Man: Don't worry, I've got everything ready."
+    ],
+    "questions": [
+      { "zh": "他们打算什么时候去旅游？", "en": "When are they planning to travel?", "options": ["暑假", "春节", "国庆节", "周末"], "optionsEn": ["summer vacation", "Spring Festival", "National Day holiday", "the weekend"], "answer": 2 },
+      { "zh": "女的一开始担心什么？", "en": "What is the woman worried about at first?", "options": ["假期人多，东西贵", "天气不好", "没有时间", "男的不认识路"], "optionsEn": ["crowds and high prices during the holiday", "bad weather", "not having time", "the man not knowing the way"], "answer": 0 },
+      { "zh": "男的看好的宾馆怎么样？", "en": "What is the hotel the man picked like?", "options": ["很贵，但是房间很大", "离景点近，房间小", "离机场很近", "不太干净"], "optionsEn": ["expensive but with big rooms", "close to the sights, with small rooms", "very close to the airport", "not very clean"], "answer": 1 },
+      { "zh": "女的提醒男的做什么？", "en": "What does the woman remind the man to do?", "options": ["早点儿订票", "多带点儿钱", "带上护照", "看看那边的天气"], "optionsEn": ["book tickets early", "bring more money", "bring his passport", "check the weather there"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-06", "level": 4, "type": "text", "title": "Phones and the People Around Us",
+    "lines": [
+      "现在，手机已经成了很多人生活中最重要的东西。不管是在地铁上、饭桌旁，还是在床上，人们都在低着头看手机。",
+      "手机确实给我们的生活带来了很多方便：可以随时联系朋友，可以在网上购物、看新闻。但是，我们和身边人的交流却越来越少了。",
+      "有一次我去朋友家吃饭，一家四口人坐在一起，每个人都在看自己的手机，几乎没有人说话。",
+      "我认为，手机只是一个工具，我们不应该因为它而忘记了身边的人。"
+    ],
+    "en": [
+      "Today the mobile phone has become the most important thing in many people's lives. Whether on the subway, at the dinner table or in bed, people have their heads down looking at their phones.",
+      "Phones really have made our lives more convenient: we can contact friends any time, shop online and read the news. But we talk less and less with the people around us.",
+      "Once I went to a friend's home for dinner. The family of four sat together, but everyone was looking at their own phone and almost nobody spoke.",
+      "I think a phone is just a tool. We shouldn't forget the people around us because of it."
+    ],
+    "questions": [
+      { "zh": "作者觉得手机带来了什么好处？", "en": "What benefit of phones does the writer mention?", "options": ["让人更健康", "可以随时联系朋友", "让人睡得更好", "让家人交流更多"], "optionsEn": ["they make people healthier", "you can contact friends any time", "they help people sleep better", "families talk more"], "answer": 1 },
+      { "zh": "作者在朋友家看到了什么？", "en": "What did the writer see at the friend's home?", "options": ["大家一起做饭", "大家都在聊天", "每个人都在看手机", "朋友在打电话"], "optionsEn": ["everyone cooking together", "everyone chatting", "everyone looking at their phones", "the friend on the phone"], "answer": 2 },
+      { "zh": "“几乎没有人说话”的意思是：", "en": "\"Almost nobody spoke\" means:", "options": ["说话的人非常少", "只有一个人说话", "大家都在大声说话", "说话的人很多"], "optionsEn": ["very few people were talking", "only one person was talking", "everyone was talking loudly", "many people were talking"], "answer": 0 },
+      { "zh": "作者主要想说明什么？", "en": "What is the writer's main point?", "options": ["手机太贵了", "应该多在网上购物", "年轻人不应该用手机", "不要因为手机忘记身边的人"], "optionsEn": ["phones are too expensive", "we should shop online more", "young people shouldn't use phones", "don't let phones make us forget the people around us"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-07", "level": 4, "type": "dialogue", "title": "Can't Sleep",
+    "lines": [
+      "女：你最近怎么了？看起来很累。",
+      "男：这段时间工作压力太大，每天晚上都睡不着，有时候到三四点还醒着。",
+      "女：睡前你是不是一直在看手机？",
+      "男：是啊，躺在床上睡不着，就拿手机看看新闻。",
+      "女：这样只会更难睡着。你睡前可以听听音乐，或者洗个热水澡，让自己放松一下。",
+      "男：好，我试试。可是白天的工作做不完，怎么办？",
+      "女：把事情按重要的程度排排顺序，先做最重要的。",
+      "男：有道理，谢谢你。"
+    ],
+    "en": [
+      "Woman: What's wrong with you lately? You look tired.",
+      "Man: Work has been really stressful. I can't sleep at night; sometimes I'm still awake at three or four.",
+      "Woman: Are you looking at your phone the whole time before bed?",
+      "Man: Yes. When I can't sleep in bed, I pick up my phone and read the news.",
+      "Woman: That only makes it harder to fall asleep. Before bed you could listen to some music or take a hot shower to relax.",
+      "Man: OK, I'll try. But I can't finish my work during the day. What should I do?",
+      "Woman: Put your tasks in order of importance and do the most important ones first.",
+      "Man: That makes sense. Thank you."
+    ],
+    "questions": [
+      { "zh": "男的最近为什么睡不着？", "en": "Why can't the man sleep lately?", "options": ["工作压力大", "身体不舒服", "邻居声音太大", "喝了太多咖啡"], "optionsEn": ["work stress", "he feels unwell", "the neighbors are too loud", "he drank too much coffee"], "answer": 0 },
+      { "zh": "男的睡不着的时候常常做什么？", "en": "What does the man often do when he can't sleep?", "options": ["听音乐", "看书", "看手机", "洗澡"], "optionsEn": ["listen to music", "read a book", "look at his phone", "take a shower"], "answer": 2 },
+      { "zh": "女的认为睡前可以做什么？", "en": "What does the woman think he could do before bed?", "options": ["看新闻", "吃点儿东西", "运动", "听音乐或洗热水澡"], "optionsEn": ["read the news", "eat something", "exercise", "listen to music or take a hot shower"], "answer": 3 },
+      { "zh": "对于做不完的工作，女的有什么办法？", "en": "What does the woman suggest for unfinished work?", "options": ["请别人帮忙", "先做最重要的事", "晚上加班", "跟经理说"], "optionsEn": ["ask others for help", "do the most important things first", "work overtime at night", "talk to the manager"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p4-08", "level": 4, "type": "text", "title": "Plastic Bags",
+    "lines": [
+      "每次去超市购物，很多人都会买几个塑料袋来装东西。",
+      "塑料袋虽然方便，但是用完就扔，会给环境带来很大的污染。",
+      "一个塑料袋常常只用二十几分钟，却要过几百年才会在土里消失。",
+      "为了保护环境，我们可以从小事做起：去超市时带上自己的购物袋，少用一次性的筷子和杯子，把能再用的东西留下来。",
+      "如果每个人都能这样做，我们的城市一定会更干净、更美丽。"
+    ],
+    "en": [
+      "Every time they go shopping at the supermarket, many people buy a few plastic bags to carry their things.",
+      "Plastic bags are convenient, but they are thrown away after use and cause serious pollution to the environment.",
+      "A plastic bag is often used for only about twenty minutes, yet it takes hundreds of years to disappear in the soil.",
+      "To protect the environment, we can start with small things: bring our own shopping bags to the supermarket, use fewer disposable chopsticks and cups, and keep things that can be used again.",
+      "If everyone does this, our cities will surely be cleaner and more beautiful."
+    ],
+    "questions": [
+      { "zh": "塑料袋有什么问题？", "en": "What is the problem with plastic bags?", "options": ["不够方便", "价格太高", "会污染环境", "装不了很多东西"], "optionsEn": ["they aren't convenient enough", "they are too expensive", "they pollute the environment", "they can't hold much"], "answer": 2 },
+      { "zh": "一个塑料袋常常用多长时间？", "en": "How long is a plastic bag usually used?", "options": ["二十几分钟", "几天", "几百年", "一个月"], "optionsEn": ["about twenty minutes", "a few days", "hundreds of years", "a month"], "answer": 0 },
+      { "zh": "下面哪个不是作者提到的做法？", "en": "Which of these is NOT something the writer suggests?", "options": ["带自己的购物袋", "少用一次性的杯子", "少用一次性的筷子", "多坐公共汽车"], "optionsEn": ["bring your own shopping bag", "use fewer disposable cups", "use fewer disposable chopsticks", "take the bus more often"], "answer": 3 },
+      { "zh": "这段话主要说的是什么？", "en": "What is this passage mainly about?", "options": ["怎么去超市购物", "保护环境要从小事做起", "塑料袋的历史", "城市越来越干净"], "optionsEn": ["how to shop at a supermarket", "protecting the environment starts with small things", "the history of plastic bags", "cities are getting cleaner"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "p4-09", "level": 4, "type": "dialogue", "title": "Renting an Apartment",
+    "lines": [
+      "男：你好，我在网上看到你们这儿有房子出租，想来看看。",
+      "女：欢迎。这套房子两室一厅，在十二层，有电梯。",
+      "男：房子挺亮的，厨房也很干净。每个月房租多少？",
+      "女：四千五，水电费另外付。如果你租一年以上，每个月可以便宜两百。",
+      "男：离这儿最近的地铁站远吗？我每天要坐地铁上班。",
+      "女：不远，走路五分钟就到了，附近还有超市和医院，生活很方便。",
+      "男：听起来不错。我能不能先跟我女朋友商量一下，明天再给您答复？",
+      "女：当然可以。"
+    ],
+    "en": [
+      "Man: Hello, I saw online that you have an apartment for rent here, and I'd like to take a look.",
+      "Woman: Welcome. This apartment has two bedrooms and a living room. It's on the 12th floor, with an elevator.",
+      "Man: It's quite bright, and the kitchen is clean too. How much is the rent per month?",
+      "Woman: 4,500, with water and electricity paid separately. If you rent for more than a year, it's 200 cheaper per month.",
+      "Man: Is the nearest subway station far from here? I take the subway to work every day.",
+      "Woman: Not far, a five-minute walk. There's also a supermarket and a hospital nearby, so it's very convenient.",
+      "Man: Sounds good. Could I discuss it with my girlfriend first and give you an answer tomorrow?",
+      "Woman: Of course."
+    ],
+    "questions": [
+      { "zh": "这套房子在几层？", "en": "Which floor is the apartment on?", "options": ["二层", "十层", "十二层", "二十层"], "optionsEn": ["2nd", "10th", "12th", "20th"], "answer": 2 },
+      { "zh": "如果租一年以上，每个月房租是多少？", "en": "If you rent for more than a year, what is the monthly rent?", "options": ["四千三", "四千五", "四千七", "五千"], "optionsEn": ["4,300", "4,500", "4,700", "5,000"], "answer": 0 },
+      { "zh": "关于房子附近，下面哪个是对的？", "en": "Which is true about the area around the apartment?", "options": ["没有超市", "离地铁站很近", "离医院很远", "没有公共汽车"], "optionsEn": ["there's no supermarket", "it's close to the subway station", "it's far from a hospital", "there are no buses"], "answer": 1 },
+      { "zh": "男的为什么今天不决定？", "en": "Why doesn't the man decide today?", "options": ["他觉得房子太贵", "他不喜欢厨房", "他想再看看别的房子", "他要先跟女朋友商量"], "optionsEn": ["he thinks it's too expensive", "he doesn't like the kitchen", "he wants to see other places", "he wants to discuss it with his girlfriend first"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-10", "level": 4, "type": "text", "title": "Learning Piano at Thirty",
+    "lines": [
+      "小时候，妈妈让我学钢琴，可是我觉得每天练琴太无聊了，学了半年就放弃了。",
+      "工作以后，有一次我去听了一场音乐会，被一位钢琴家的演出深深吸引了。三十岁那年，我终于下决心重新开始学钢琴。",
+      "刚开始，我的手指一点儿也不听话，常常弹错。但是我没有放弃，每天下班后都坚持练习一个小时。现在，我已经能弹好几首简单的歌了。",
+      "我发现，学习一件事情什么时候开始都不晚，重要的是要有兴趣，并且能坚持下去。"
+    ],
+    "en": [
+      "When I was little, my mom made me learn piano, but I found daily practice too boring and gave up after half a year.",
+      "After I started working, I once went to a concert and was deeply drawn in by a pianist's performance. The year I turned thirty, I finally decided to start learning piano again.",
+      "At first my fingers wouldn't do what I wanted, and I often played wrong notes. But I didn't give up; every day after work I practiced for an hour. Now I can already play quite a few simple songs.",
+      "I've found that it's never too late to start learning something. What matters is having interest and being able to keep going."
+    ],
+    "questions": [
+      { "zh": "“我”小时候为什么不学钢琴了？", "en": "Why did the writer stop learning piano as a child?", "options": ["妈妈不让学", "觉得练琴太无聊", "家里没有钢琴", "学习太忙"], "optionsEn": ["Mom wouldn't allow it", "practice felt too boring", "there was no piano at home", "schoolwork was too busy"], "answer": 1 },
+      { "zh": "是什么让“我”又想学钢琴了？", "en": "What made the writer want to learn piano again?", "options": ["一位朋友", "妈妈的话", "一本书", "一场音乐会"], "optionsEn": ["a friend", "something Mom said", "a book", "a concert"], "answer": 3 },
+      { "zh": "“我”现在练琴的习惯是什么？", "en": "What is the writer's practice habit now?", "options": ["每天下班后练一个小时", "周末练两个小时", "每天早上练", "只在晚上十点以后练"], "optionsEn": ["an hour every day after work", "two hours on weekends", "every morning", "only after 10 p.m."], "answer": 0 },
+      { "zh": "这段话主要想告诉我们什么？", "en": "What is the main message of this passage?", "options": ["学钢琴很难", "小孩子应该学钢琴", "学东西什么时候开始都不晚", "音乐会很有意思"], "optionsEn": ["learning piano is hard", "children should learn piano", "it's never too late to start learning", "concerts are interesting"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p4-11", "level": 4, "type": "dialogue", "title": "Preparing for a Language Exam",
+    "lines": [
+      "女：听说你打算去国外读硕士？",
+      "男：对，我正在申请国外的大学，但是得先通过语言考试。",
+      "女：考试难吗？你准备得怎么样了？",
+      "男：阅读还可以，听力比较差，我总是听不懂说得快的人。",
+      "女：我以前也有这个问题。你可以每天听半小时新闻，先听懂大概意思，再一句一句地听。",
+      "男：这个办法好。另外，你知道写作怎么提高吗？",
+      "女：多读多写，写完以后请老师帮你改一改。",
+      "男：好的，太感谢了！"
+    ],
+    "en": [
+      "Woman: I heard you're planning to do a master's degree abroad?",
+      "Man: Yes, I'm applying to universities abroad, but first I have to pass a language exam.",
+      "Woman: Is the exam hard? How is your preparation going?",
+      "Man: Reading is OK, but my listening is weak. I can never understand people who speak fast.",
+      "Woman: I used to have that problem too. You could listen to the news for half an hour a day: first get the general idea, then listen sentence by sentence.",
+      "Man: That's a good method. Also, do you know how to improve writing?",
+      "Woman: Read a lot and write a lot, and after you write, ask a teacher to correct it.",
+      "Man: OK, thanks so much!"
+    ],
+    "questions": [
+      { "zh": "男的打算去国外做什么？", "en": "What does the man plan to do abroad?", "options": ["工作", "旅游", "读硕士", "看朋友"], "optionsEn": ["work", "travel", "do a master's degree", "visit friends"], "answer": 2 },
+      { "zh": "男的哪方面比较差？", "en": "Which skill is the man weak in?", "options": ["阅读", "听力", "写作", "说话"], "optionsEn": ["reading", "listening", "writing", "speaking"], "answer": 1 },
+      { "zh": "女的让男的每天怎么练听力？", "en": "How does the woman suggest he practice listening every day?", "options": ["听半小时新闻", "看外国电影", "跟外国人聊天", "听音乐"], "optionsEn": ["listen to the news for half an hour", "watch foreign films", "chat with foreigners", "listen to music"], "answer": 0 },
+      { "zh": "关于写作，女的觉得应该怎么做？", "en": "What does the woman think he should do about writing?", "options": ["每天写日记", "只看书不写", "去上写作课", "多读多写，请老师改"], "optionsEn": ["keep a diary every day", "only read, not write", "take a writing class", "read and write a lot and have a teacher correct it"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-12", "level": 4, "type": "text", "title": "Tour Guides Wanted",
+    "lines": [
+      "阳光旅行社招聘",
+      "我们是一家有二十年历史的旅行社，因为发展需要，现在招聘导游三名。",
+      "要求：一、大学毕业，对专业没有要求；二、年龄在二十二到三十五岁之间，身体健康，能适应经常出差；三、普通话标准，会说外语的优先；四、性格活泼，有责任心，有工作经验的更好。",
+      "我们给员工提供不错的工资，每年还有一次免费旅游的机会。",
+      "有兴趣的朋友请在本月三十号以前把简历发到公司的电子邮箱。"
+    ],
+    "en": [
+      "Sunshine Travel Agency is hiring",
+      "We are a travel agency with twenty years of history. Because of our growth, we are now hiring three tour guides.",
+      "Requirements: 1. University graduate, any major; 2. Aged 22 to 35, in good health, able to handle frequent travel; 3. Standard Mandarin; speakers of a foreign language preferred; 4. Lively personality and a sense of responsibility; work experience is a plus.",
+      "We offer staff a good salary, plus one free trip every year.",
+      "If you are interested, please send your CV to the company email address before the 30th of this month."
+    ],
+    "questions": [
+      { "zh": "这个旅行社要招聘几名导游？", "en": "How many tour guides is the agency hiring?", "options": ["两名", "三名", "五名", "二十名"], "optionsEn": ["two", "three", "five", "twenty"], "answer": 1 },
+      { "zh": "下面哪个人最可能符合要求？", "en": "Who most likely meets the requirements?", "options": ["四十岁、身体不太好的人", "没有大学毕业的人", "二十五岁、大学毕业、普通话很好的人", "不愿意出差的人"], "optionsEn": ["a 40-year-old in poor health", "someone without a university degree", "a 25-year-old university graduate with good Mandarin", "someone unwilling to travel for work"], "answer": 2 },
+      { "zh": "关于这个工作，下面哪个是对的？", "en": "Which is true about this job?", "options": ["每年有一次免费旅游", "不需要出差", "必须是旅游专业的", "只要女的"], "optionsEn": ["there is a free trip every year", "no business travel is needed", "you must have a tourism major", "only women are hired"], "answer": 0 },
+      { "zh": "想申请这个工作的人应该做什么？", "en": "What should people who want to apply do?", "options": ["给公司打电话", "直接去公司面试", "去旅行社报名", "在本月三十号以前发简历"], "optionsEn": ["call the company", "go straight to the company for an interview", "sign up at the agency", "send a CV before the 30th of this month"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-13", "level": 4, "type": "dialogue", "title": "A Birthday Present",
+    "lines": [
+      "男：下周六是小林的生日，你准备送她什么礼物？",
+      "女：我还没想好。她好像什么都不缺。",
+      "男：我听说她最近对做蛋糕很感兴趣，你可以送她一本做蛋糕的书。",
+      "女：这个主意不错！不过她可能已经有了。",
+      "男：要不送她一套做蛋糕的工具？我们俩一起买，一人出一半钱。",
+      "女：好啊，那我们这个周末一起去商场看看吧。",
+      "男：行，周六上午十点，我在商场门口等你。"
+    ],
+    "en": [
+      "Man: Next Saturday is Xiao Lin's birthday. What are you going to give her?",
+      "Woman: I haven't decided yet. She seems to have everything.",
+      "Man: I heard she's been really into baking cakes lately. You could give her a book on baking cakes.",
+      "Woman: That's a good idea! But she might already have one.",
+      "Man: How about a set of cake-baking tools? The two of us can buy it together and each pay half.",
+      "Woman: Great, then let's go to the mall together this weekend.",
+      "Man: OK, Saturday at 10 a.m. I'll wait for you at the mall entrance."
+    ],
+    "questions": [
+      { "zh": "小林的生日是什么时候？", "en": "When is Xiao Lin's birthday?", "options": ["这周六", "下周日", "下周六", "这周日"], "optionsEn": ["this Saturday", "next Sunday", "next Saturday", "this Sunday"], "answer": 2 },
+      { "zh": "小林最近对什么感兴趣？", "en": "What has Xiao Lin been interested in lately?", "options": ["做蛋糕", "画画儿", "唱歌", "打网球"], "optionsEn": ["baking cakes", "painting", "singing", "playing tennis"], "answer": 0 },
+      { "zh": "他们最后决定送什么礼物？", "en": "What present do they finally decide on?", "options": ["一本书", "一套做蛋糕的工具", "一个蛋糕", "一件衣服"], "optionsEn": ["a book", "a set of cake-baking tools", "a cake", "a piece of clothing"], "answer": 1 },
+      { "zh": "他们打算什么时候去买礼物？", "en": "When do they plan to go buy the present?", "options": ["今天晚上", "下周六", "周日下午", "这周六上午"], "optionsEn": ["tonight", "next Saturday", "Sunday afternoon", "this Saturday morning"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p4-14", "level": 4, "type": "text", "title": "From Car to Subway",
+    "lines": [
+      "我家离公司有二十多公里。以前我每天开车上班，路上经常堵车，有时候要一个半小时才能到。",
+      "开车不但浪费时间，停车也很麻烦，而且油费也越来越贵。",
+      "去年，我家附近修了地铁站，我就改坐地铁上班了。现在只需要四十分钟，又准时又便宜。",
+      "在地铁上，我还可以看看书、听听音乐，心情也比以前好多了。",
+      "虽然早上地铁里人很多，有时候还没有座位，但是我觉得比开车轻松多了。"
+    ],
+    "en": [
+      "My home is more than twenty kilometers from my company. I used to drive to work every day, and there was often a traffic jam; sometimes it took an hour and a half to get there.",
+      "Driving not only wasted time; parking was also a hassle, and fuel kept getting more expensive.",
+      "Last year a subway station was built near my home, so I switched to taking the subway to work. Now it takes only forty minutes, and it's punctual and cheap.",
+      "On the subway I can also read and listen to music, and I'm in a much better mood than before.",
+      "Although the subway is crowded in the morning and sometimes there's no seat, I find it much more relaxing than driving."
+    ],
+    "questions": [
+      { "zh": "“我”以前开车上班要多长时间？", "en": "How long did the writer's drive to work take before?", "options": ["四十分钟", "二十分钟", "有时候要一个半小时", "两个小时"], "optionsEn": ["forty minutes", "twenty minutes", "sometimes an hour and a half", "two hours"], "answer": 2 },
+      { "zh": "下面哪个不是作者说的开车的问题？", "en": "Which is NOT a problem with driving that the writer mentions?", "options": ["浪费时间", "停车麻烦", "油费贵", "容易出事故"], "optionsEn": ["it wastes time", "parking is a hassle", "fuel is expensive", "accidents happen easily"], "answer": 3 },
+      { "zh": "“我”为什么改坐地铁了？", "en": "Why did the writer switch to the subway?", "options": ["家附近修了地铁站", "买不起车", "公司让坐地铁", "车坏了"], "optionsEn": ["a subway station was built near home", "couldn't afford a car", "the company required it", "the car broke down"], "answer": 0 },
+      { "zh": "作者觉得坐地铁怎么样？", "en": "What does the writer think of taking the subway?", "options": ["人少，很舒服", "比开车轻松多了", "比开车慢", "太贵了"], "optionsEn": ["it's uncrowded and comfortable", "it's much more relaxing than driving", "it's slower than driving", "it's too expensive"], "answer": 1 }
+    ]
+  }
+]

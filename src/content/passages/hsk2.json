@@ -1,0 +1,64 @@
+[
+  {
+    "id": "p2-01", "level": 2, "type": "dialogue", "title": "Asking the way to the station",
+    "lines": ["男：你好，请问火车站怎么走？", "女：往前走，到第二个路口往右走，就在你的左边。", "男：离这儿远吗？走路要多长时间？", "女：不太远，走路十分钟就到了。", "男：谢谢你！", "女：不客气。"],
+    "en": ["Man: Hello, excuse me, how do I get to the train station?", "Woman: Go straight ahead, turn right at the second intersection, and it's on your left.", "Man: Is it far from here? How long does it take on foot?", "Woman: Not very far, it's only ten minutes on foot.", "Man: Thank you!", "Woman: You're welcome."],
+    "questions": [
+      { "zh": "男的要去哪儿？", "en": "Where does the man want to go?", "options": ["机场", "书店", "火车站", "医院"], "optionsEn": ["the airport", "the bookstore", "the train station", "the hospital"], "answer": 2 },
+      { "zh": "到第二个路口要怎么走？", "en": "Which way should he go at the second intersection?", "options": ["往左走", "往右走", "往后走"], "optionsEn": ["turn left", "turn right", "go back"], "answer": 1 },
+      { "zh": "走路要多长时间？", "en": "How long does it take on foot?", "options": ["五分钟", "二十分钟", "一个小时", "十分钟"], "optionsEn": ["5 minutes", "20 minutes", "an hour", "10 minutes"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p2-02", "level": 2, "type": "text", "title": "Grandpa keeps fit",
+    "lines": ["我爷爷今年七十岁了，但是身体非常好。", "他每天早上六点起床，跑步半个小时。", "下午他喜欢在家里看书、喝茶。", "他说：“运动让人快乐。”"],
+    "en": ["My grandpa is seventy this year, but he is in very good health.", "He gets up at six every morning and runs for half an hour.", "In the afternoon he likes to read and drink tea at home.", "He says, \"Exercise makes people happy.\""],
+    "questions": [
+      { "zh": "爷爷今年多大了？", "en": "How old is Grandpa this year?", "options": ["七十岁", "六十岁", "七十六岁"], "optionsEn": ["70", "60", "76"], "answer": 0 },
+      { "zh": "爷爷每天早上做什么运动？", "en": "What exercise does Grandpa do every morning?", "options": ["游泳", "跑步", "踢足球", "打篮球"], "optionsEn": ["swimming", "running", "playing soccer", "playing basketball"], "answer": 1 },
+      { "zh": "爷爷下午喜欢做什么？", "en": "What does Grandpa like to do in the afternoon?", "options": ["看电视", "睡觉", "跳舞", "看书、喝茶"], "optionsEn": ["watch TV", "sleep", "dance", "read and drink tea"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p2-03", "level": 2, "type": "dialogue", "title": "Not feeling well",
+    "lines": ["女：你怎么了？身体不舒服吗？", "男：我头疼，昨天晚上也没睡好。", "女：你去医院看看吧。", "男：我已经去过了，医生让我吃药，多休息。", "女：那你今天别去上班了。", "男：好，我下午在家休息。"],
+    "en": ["Woman: What's wrong? Are you not feeling well?", "Man: I have a headache, and I didn't sleep well last night either.", "Woman: You should go to the hospital.", "Man: I've already been. The doctor told me to take medicine and rest more.", "Woman: Then don't go to work today.", "Man: OK, I'll rest at home this afternoon."],
+    "questions": [
+      { "zh": "男的怎么了？", "en": "What is wrong with the man?", "options": ["眼睛疼", "太累了", "头疼"], "optionsEn": ["his eyes hurt", "he is too tired", "he has a headache"], "answer": 2 },
+      { "zh": "医生让他做什么？", "en": "What did the doctor tell him to do?", "options": ["去上班", "吃药、多休息", "多运动", "多喝水"], "optionsEn": ["go to work", "take medicine and rest more", "exercise more", "drink more water"], "answer": 1 },
+      { "zh": "男的下午在哪儿？", "en": "Where will the man be this afternoon?", "options": ["家里", "医院", "公司"], "optionsEn": ["at home", "at the hospital", "at the office"], "answer": 0 }
+    ]
+  },
+  {
+    "id": "p2-04", "level": 2, "type": "text", "title": "A trip by train",
+    "lines": ["这个星期六我和丈夫想去旅游。", "我们准备坐火车去，因为火车票比飞机票便宜。", "听说那儿这几天都是晴天，不冷也不热。", "我们星期一回来。"],
+    "en": ["This Saturday my husband and I want to go on a trip.", "We plan to go by train, because train tickets are cheaper than plane tickets.", "We hear it will be sunny there these days, neither cold nor hot.", "We will come back on Monday."],
+    "questions": [
+      { "zh": "他们什么时候去旅游？", "en": "When are they going on the trip?", "options": ["下个星期六", "这个星期六", "这个星期一"], "optionsEn": ["next Saturday", "this Saturday", "this Monday"], "answer": 1 },
+      { "zh": "他们准备怎么去？", "en": "How do they plan to get there?", "options": ["坐飞机", "坐出租车", "开车", "坐火车"], "optionsEn": ["by plane", "by taxi", "by car", "by train"], "answer": 3 },
+      { "zh": "他们为什么坐火车？", "en": "Why are they taking the train?", "options": ["火车票便宜", "火车快", "火车站很近", "他们喜欢坐火车"], "optionsEn": ["train tickets are cheap", "the train is fast", "the station is close", "they like trains"], "answer": 0 },
+      { "zh": "那儿这几天天气怎么样？", "en": "What will the weather be like there these days?", "options": ["下雨", "阴天", "晴天", "很冷"], "optionsEn": ["rainy", "cloudy", "sunny", "very cold"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "p2-05", "level": 2, "type": "dialogue", "title": "Choosing clothes",
+    "lines": ["女：你看，这件红色的衣服怎么样？", "男：颜色很漂亮，但是有点儿长。", "女：那这件黑色的呢？", "男：黑色的比红色的好看，也便宜一百块。", "女：好，那我就买黑色的。"],
+    "en": ["Woman: Look, what do you think of this red one?", "Man: The color is pretty, but it's a bit long.", "Woman: What about this black one?", "Man: The black one looks better than the red one, and it's 100 yuan cheaper.", "Woman: OK, then I'll buy the black one."],
+    "questions": [
+      { "zh": "男的觉得红色的衣服怎么样？", "en": "What does the man think of the red clothes?", "options": ["太贵了", "有点儿小", "有点儿长", "不漂亮"], "optionsEn": ["too expensive", "a bit small", "a bit long", "not pretty"], "answer": 2 },
+      { "zh": "哪件衣服便宜一些？", "en": "Which one is cheaper?", "options": ["黑色的", "红色的", "白色的"], "optionsEn": ["the black one", "the red one", "the white one"], "answer": 0 },
+      { "zh": "女的想买什么颜色的衣服？", "en": "What color does the woman want to buy?", "options": ["红色的", "白色的", "绿色的", "黑色的"], "optionsEn": ["red", "white", "green", "black"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "p2-06", "level": 2, "type": "text", "title": "Preparing for an exam",
+    "lines": ["我姓高，叫高明，是大学生。", "我学习汉语已经两年了。", "下个月有汉语考试，所以我每天晚上都在教室里准备考试。", "虽然很累，但是我觉得学汉语很有意思。"],
+    "en": ["My surname is Gao, my name is Gao Ming, and I'm a university student.", "I have been studying Chinese for two years.", "There is a Chinese exam next month, so every evening I prepare for it in the classroom.", "Although it is tiring, I think learning Chinese is very interesting."],
+    "questions": [
+      { "zh": "高明学习汉语多长时间了？", "en": "How long has Gao Ming been studying Chinese?", "options": ["一年", "三年", "两年"], "optionsEn": ["one year", "three years", "two years"], "answer": 2 },
+      { "zh": "汉语考试是什么时候？", "en": "When is the Chinese exam?", "options": ["这个星期", "下个星期", "明年", "下个月"], "optionsEn": ["this week", "next week", "next year", "next month"], "answer": 3 },
+      { "zh": "他每天晚上在哪儿准备考试？", "en": "Where does he prepare for the exam every evening?", "options": ["家里", "教室", "书店"], "optionsEn": ["at home", "in the classroom", "at a bookstore"], "answer": 1 },
+      { "zh": "他觉得学汉语怎么样？", "en": "What does he think of learning Chinese?", "options": ["很有意思", "没有意思", "不累"], "optionsEn": ["very interesting", "not interesting", "not tiring"], "answer": 0 }
+    ]
+  }
+]

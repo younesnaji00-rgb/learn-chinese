@@ -1,0 +1,3390 @@
+[
+{
+"w": 2006,
+"h": "安全带",
+"zh": "上车以后，请系好安全带。",
+"py": "Shàng chē yǐhòu, qǐng jì hǎo ānquándài.",
+"en": "After you get in the car, please fasten your seat belt."
+},
+{
+"w": 2006,
+"h": "安全带",
+"zh": "飞机起飞前，乘务员会检查每个人的安全带。",
+"py": "Fēijī qǐfēi qián, chéngwùyuán huì jiǎnchá měi gè rén de ānquándài.",
+"en": "Before takeoff, the flight attendants check everyone's seat belt."
+},
+{
+"w": 2010,
+"h": "熬夜",
+"zh": "他昨天熬夜看球赛，今天一点儿精神都没有。",
+"py": "Tā zuótiān áoyè kàn qiúsài, jīntiān yìdiǎnr jīngshen dōu méiyǒu.",
+"en": "He stayed up late watching the match last night, and today he has no energy at all."
+},
+{
+"w": 2010,
+"h": "熬夜",
+"zh": "经常熬夜对身体很不好。",
+"py": "Jīngcháng áoyè duì shēntǐ hěn bù hǎo.",
+"en": "Staying up late a lot is very bad for your health."
+},
+{
+"w": 2029,
+"h": "保质期",
+"zh": "买牛奶的时候，要看清楚保质期。",
+"py": "Mǎi niúnǎi de shíhou, yào kàn qīngchu bǎozhìqī.",
+"en": "When you buy milk, check the shelf life carefully."
+},
+{
+"w": 2029,
+"h": "保质期",
+"zh": "这些饼干已经过了保质期，不能吃了。",
+"py": "Zhèxiē bǐnggān yǐjīng guò le bǎozhìqī, bù néng chī le.",
+"en": "These biscuits are past their expiry date and can't be eaten anymore."
+},
+{
+"w": 2030,
+"h": "报到",
+"zh": "新同学请在九月一日到学校报到。",
+"py": "Xīn tóngxué qǐng zài jiǔ yuè yī rì dào xuéxiào bàodào.",
+"en": "New students, please report to the school on September 1st."
+},
+{
+"w": 2030,
+"h": "报到",
+"zh": "他明天去新公司报到。",
+"py": "Tā míngtiān qù xīn gōngsī bàodào.",
+"en": "He reports for duty at his new company tomorrow."
+},
+{
+"w": 2034,
+"h": "暴雨",
+"zh": "下午突然下起了暴雨，我们只好留在家里。",
+"py": "Xiàwǔ tūrán xià qǐ le bàoyǔ, wǒmen zhǐhǎo liú zài jiā li.",
+"en": "A downpour suddenly started in the afternoon, so we had to stay at home."
+},
+{
+"w": 2034,
+"h": "暴雨",
+"zh": "因为暴雨，今天的航班都推迟了。",
+"py": "Yīnwèi bàoyǔ, jīntiān de hángbān dōu tuīchí le.",
+"en": "Because of the rainstorm, all of today's flights were delayed."
+},
+{
+"w": 2048,
+"h": "比喻",
+"zh": "人们常常把孩子比喻成早上的太阳。",
+"py": "Rénmen chángcháng bǎ háizi bǐyù chéng zǎoshang de tàiyáng.",
+"en": "People often compare children to the morning sun."
+},
+{
+"w": 2048,
+"h": "比喻",
+"zh": "这个比喻用得非常好，大家一听就明白了。",
+"py": "Zhège bǐyù yòng de fēicháng hǎo, dàjiā yì tīng jiù míngbai le.",
+"en": "This metaphor is very well chosen; everyone understood it right away."
+},
+{
+"w": 2049,
+"h": "必",
+"zh": "这是每个人必读的一本书。",
+"py": "Zhè shì měi gè rén bì dú de yì běn shū.",
+"en": "This is a book everyone must read."
+},
+{
+"w": 2049,
+"h": "必",
+"zh": "只要努力，你必能成功。",
+"py": "Zhǐyào nǔlì, nǐ bì néng chénggōng.",
+"en": "As long as you work hard, you will certainly succeed."
+},
+{
+"w": 2070,
+"h": "拨打",
+"zh": "遇到危险，请马上拨打110。",
+"py": "Yùdào wēixiǎn, qǐng mǎshàng bōdǎ yāo yāo líng.",
+"en": "If you're in danger, call 110 immediately."
+},
+{
+"w": 2070,
+"h": "拨打",
+"zh": "您拨打的电话暂时无人接听。",
+"py": "Nín bōdǎ de diànhuà zànshí wú rén jiētīng.",
+"en": "The number you have dialed is not answering at the moment."
+},
+{
+"w": 2078,
+"h": "不符",
+"zh": "这件衣服的颜色和网上的图片不符。",
+"py": "Zhè jiàn yīfu de yánsè hé wǎngshang de túpiàn bùfú.",
+"en": "The color of this piece of clothing doesn't match the picture online."
+},
+{
+"w": 2078,
+"h": "不符",
+"zh": "他说的情况与事实不符。",
+"py": "Tā shuō de qíngkuàng yǔ shìshí bùfú.",
+"en": "What he described is inconsistent with the facts."
+},
+{
+"w": 2084,
+"h": "裁判",
+"zh": "比赛结束后，裁判宣布我们赢了。",
+"py": "Bǐsài jiéshù hòu, cáipàn xuānbù wǒmen yíng le.",
+"en": "After the match, the referee announced that we had won."
+},
+{
+"w": 2084,
+"h": "裁判",
+"zh": "法院将对这个案子作出裁判。",
+"py": "Fǎyuàn jiāng duì zhège ànzi zuòchū cáipàn.",
+"en": "The court will deliver a verdict on this case."
+},
+{
+"w": 2090,
+"h": "餐饮",
+"zh": "他大学毕业后一直在餐饮行业工作。",
+"py": "Tā dàxué bìyè hòu yìzhí zài cānyǐn hángyè gōngzuò.",
+"en": "Since graduating from university he has worked in the food and beverage industry."
+},
+{
+"w": 2090,
+"h": "餐饮",
+"zh": "这条街上有很多餐饮店，吃饭非常方便。",
+"py": "Zhè tiáo jiē shang yǒu hěn duō cānyǐn diàn, chīfàn fēicháng fāngbiàn.",
+"en": "There are lots of restaurants and cafés on this street, so it's very convenient for eating out."
+},
+{
+"w": 2104,
+"h": "产",
+"zh": "母猫昨天产了四只小猫。",
+"py": "Mǔ māo zuótiān chǎn le sì zhī xiǎo māo.",
+"en": "The mother cat gave birth to four kittens yesterday."
+},
+{
+"w": 2104,
+"h": "产",
+"zh": "这里产的苹果又大又甜。",
+"py": "Zhèlǐ chǎn de píngguǒ yòu dà yòu tián.",
+"en": "The apples produced here are big and sweet."
+},
+{
+"w": 2116,
+"h": "场所",
+"zh": "公共场所不能抽烟。",
+"py": "Gōnggòng chǎngsuǒ bù néng chōuyān.",
+"en": "Smoking is not allowed in public places."
+},
+{
+"w": 2116,
+"h": "场所",
+"zh": "图书馆是一个学习的好场所。",
+"py": "Túshūguǎn shì yí gè xuéxí de hǎo chǎngsuǒ.",
+"en": "The library is a good place to study."
+},
+{
+"w": 2117,
+"h": "超",
+"zh": "这个箱子超重了，得另外付钱。",
+"py": "Zhège xiāngzi chāozhòng le, děi lìngwài fù qián.",
+"en": "This suitcase is overweight, so you'll have to pay extra."
+},
+{
+"w": 2117,
+"h": "超",
+"zh": "这部电影超好看，你一定要去看。",
+"py": "Zhè bù diànyǐng chāo hǎokàn, nǐ yídìng yào qù kàn.",
+"en": "This movie is super good; you have to go see it."
+},
+{
+"w": 2118,
+"h": "超出",
+"zh": "这次旅行的花费超出了我们的计划。",
+"py": "Zhè cì lǚxíng de huāfèi chāochū le wǒmen de jìhuà.",
+"en": "The cost of this trip went over our budget."
+},
+{
+"w": 2118,
+"h": "超出",
+"zh": "这个问题超出了我的能力范围。",
+"py": "Zhège wèntí chāochū le wǒ de nénglì fànwéi.",
+"en": "This problem is beyond my abilities."
+},
+{
+"w": 2120,
+"h": "超速",
+"zh": "他因为超速被罚了两百元。",
+"py": "Tā yīnwèi chāosù bèi fá le liǎng bǎi yuán.",
+"en": "He was fined 200 yuan for speeding."
+},
+{
+"w": 2120,
+"h": "超速",
+"zh": "下雨天开车千万不要超速。",
+"py": "Xiàyǔ tiān kāichē qiānwàn búyào chāosù.",
+"en": "When driving in the rain, you must never speed."
+},
+{
+"w": 2123,
+"h": "炒",
+"zh": "妈妈炒的鸡蛋特别香。",
+"py": "Māma chǎo de jīdàn tèbié xiāng.",
+"en": "The scrambled eggs Mom stir-fries are especially tasty."
+},
+{
+"w": 2123,
+"h": "炒",
+"zh": "你先把菜洗干净，我来炒。",
+"py": "Nǐ xiān bǎ cài xǐ gānjìng, wǒ lái chǎo.",
+"en": "You wash the vegetables first, and I'll stir-fry them."
+},
+{
+"w": 2125,
+"h": "车库",
+"zh": "他把车停进了车库。",
+"py": "Tā bǎ chē tíng jìn le chēkù.",
+"en": "He parked the car in the garage."
+},
+{
+"w": 2125,
+"h": "车库",
+"zh": "我们家的车库里放满了旧东西。",
+"py": "Wǒmen jiā de chēkù li fàng mǎn le jiù dōngxi.",
+"en": "Our garage is full of old things."
+},
+{
+"w": 2127,
+"h": "车厢",
+"zh": "我们坐在第五节车厢。",
+"py": "Wǒmen zuò zài dì wǔ jié chēxiāng.",
+"en": "We're sitting in carriage number five."
+},
+{
+"w": 2127,
+"h": "车厢",
+"zh": "早上地铁车厢里人特别多。",
+"py": "Zǎoshang dìtiě chēxiāng li rén tèbié duō.",
+"en": "In the morning the subway cars are especially crowded."
+},
+{
+"w": 2143,
+"h": "成年",
+"zh": "孩子成年以后，就应该自己做决定。",
+"py": "Háizi chéngnián yǐhòu, jiù yīnggāi zìjǐ zuò juédìng.",
+"en": "Once children grow up, they should make their own decisions."
+},
+{
+"w": 2143,
+"h": "成年",
+"zh": "这部电影只适合成年人看。",
+"py": "Zhè bù diànyǐng zhǐ shìhé chéngniánrén kàn.",
+"en": "This film is suitable for adults only."
+},
+{
+"w": 2144,
+"h": "城区",
+"zh": "我家住在城区，上班很方便。",
+"py": "Wǒ jiā zhù zài chéngqū, shàngbān hěn fāngbiàn.",
+"en": "My family lives in the city district, so getting to work is easy."
+},
+{
+"w": 2144,
+"h": "城区",
+"zh": "这几年，城区的面积越来越大。",
+"py": "Zhè jǐ nián, chéngqū de miànjī yuè lái yuè dà.",
+"en": "In recent years, the urban area has kept growing."
+},
+{
+"w": 2149,
+"h": "乘务员",
+"zh": "乘务员给每位乘客送来了一杯水。",
+"py": "Chéngwùyuán gěi měi wèi chéngkè sòng lái le yì bēi shuǐ.",
+"en": "The attendant brought every passenger a glass of water."
+},
+{
+"w": 2149,
+"h": "乘务员",
+"zh": "她的理想是当一名乘务员。",
+"py": "Tā de lǐxiǎng shì dāng yì míng chéngwùyuán.",
+"en": "Her dream is to become a flight attendant."
+},
+{
+"w": 2153,
+"h": "橙子",
+"zh": "这些橙子又大又甜。",
+"py": "Zhèxiē chéngzi yòu dà yòu tián.",
+"en": "These oranges are big and sweet."
+},
+{
+"w": 2153,
+"h": "橙子",
+"zh": "多吃橙子对身体有好处。",
+"py": "Duō chī chéngzi duì shēntǐ yǒu hǎochù.",
+"en": "Eating plenty of oranges is good for your health."
+},
+{
+"w": 2154,
+"h": "池",
+"zh": "公园的池子里有很多鱼。",
+"py": "Gōngyuán de chízi li yǒu hěn duō yú.",
+"en": "There are lots of fish in the pond in the park."
+},
+{
+"w": 2154,
+"h": "池",
+"zh": "我们学校新建了一个游泳池。",
+"py": "Wǒmen xuéxiào xīn jiàn le yí gè yóuyǒngchí.",
+"en": "Our school has built a new swimming pool."
+},
+{
+"w": 2156,
+"h": "尺子",
+"zh": "你能借我一把尺子吗？",
+"py": "Nǐ néng jiè wǒ yì bǎ chǐzi ma?",
+"en": "Could you lend me a ruler?"
+},
+{
+"w": 2156,
+"h": "尺子",
+"zh": "用尺子量一下这张桌子有多长。",
+"py": "Yòng chǐzi liáng yíxià zhè zhāng zhuōzi yǒu duō cháng.",
+"en": "Use a ruler to measure how long this table is."
+},
+{
+"w": 2162,
+"h": "充值",
+"zh": "我的手机没钱了，得去充值。",
+"py": "Wǒ de shǒujī méi qián le, děi qù chōngzhí.",
+"en": "My phone is out of credit; I need to top it up."
+},
+{
+"w": 2162,
+"h": "充值",
+"zh": "你可以在网上给公交卡充值。",
+"py": "Nǐ kěyǐ zài wǎngshang gěi gōngjiāokǎ chōngzhí.",
+"en": "You can top up your bus card online."
+},
+{
+"w": 2167,
+"h": "抽",
+"zh": "他从书架上抽出一本书。",
+"py": "Tā cóng shūjià shang chōu chū yì běn shū.",
+"en": "He pulled a book out from the bookshelf."
+},
+{
+"w": 2167,
+"h": "抽",
+"zh": "我们每个人抽一张纸条，决定谁先发言。",
+"py": "Wǒmen měi gè rén chōu yì zhāng zhǐtiáo, juédìng shéi xiān fāyán.",
+"en": "We each drew a slip of paper to decide who would speak first."
+},
+{
+"w": 2170,
+"h": "初",
+"zh": "我初到北京的时候，一个朋友也没有。",
+"py": "Wǒ chū dào Běijīng de shíhou, yí gè péngyou yě méiyǒu.",
+"en": "When I first arrived in Beijing, I didn't have a single friend."
+},
+{
+"w": 2170,
+"h": "初",
+"zh": "我们是在今年年初认识的。",
+"py": "Wǒmen shì zài jīnnián niánchū rènshi de.",
+"en": "We met at the beginning of this year."
+},
+{
+"w": 2177,
+"h": "出自",
+"zh": "这句话出自一本很有名的书。",
+"py": "Zhè jù huà chūzì yì běn hěn yǒumíng de shū.",
+"en": "This saying comes from a very famous book."
+},
+{
+"w": 2177,
+"h": "出自",
+"zh": "这幅画出自一位年轻画家之手。",
+"py": "Zhè fú huà chūzì yí wèi niánqīng huàjiā zhī shǒu.",
+"en": "This painting is the work of a young artist."
+},
+{
+"w": 2179,
+"h": "处",
+"zh": "他跟同事们处得很好。",
+"py": "Tā gēn tóngshìmen chǔ de hěn hǎo.",
+"en": "He gets along very well with his colleagues."
+},
+{
+"w": 2179,
+"h": "处",
+"zh": "我们现在正处在一个重要的时期。",
+"py": "Wǒmen xiànzài zhèng chǔ zài yí gè zhòngyào de shíqī.",
+"en": "We are now at an important stage."
+},
+{
+"w": 2182,
+"h": "处",
+"zh": "远处有一座高山。",
+"py": "Yuǎnchù yǒu yí zuò gāo shān.",
+"en": "There is a tall mountain in the distance."
+},
+{
+"w": 2182,
+"h": "处",
+"zh": "请到二楼服务处办手续。",
+"py": "Qǐng dào èr lóu fúwùchù bàn shǒuxù.",
+"en": "Please go to the service desk on the second floor to complete the formalities."
+},
+{
+"w": 2184,
+"h": "传播",
+"zh": "网络让新闻传播得非常快。",
+"py": "Wǎngluò ràng xīnwén chuánbō de fēicháng kuài.",
+"en": "The internet makes news spread very fast."
+},
+{
+"w": 2184,
+"h": "传播",
+"zh": "他一生都在传播中国文化。",
+"py": "Tā yìshēng dōu zài chuánbō Zhōngguó wénhuà.",
+"en": "He spent his whole life spreading Chinese culture."
+},
+{
+"w": 2189,
+"h": "床单",
+"zh": "我每周换一次床单。",
+"py": "Wǒ měi zhōu huàn yí cì chuángdān.",
+"en": "I change the bed sheets once a week."
+},
+{
+"w": 2189,
+"h": "床单",
+"zh": "这条白色的床单洗得很干净。",
+"py": "Zhè tiáo báisè de chuángdān xǐ de hěn gānjìng.",
+"en": "This white sheet has been washed very clean."
+},
+{
+"w": 2208,
+"h": "存放",
+"zh": "你可以把行李存放在宾馆前台。",
+"py": "Nǐ kěyǐ bǎ xíngli cúnfàng zài bīnguǎn qiántái.",
+"en": "You can leave your luggage at the hotel front desk."
+},
+{
+"w": 2208,
+"h": "存放",
+"zh": "药品应该存放在阴凉的地方。",
+"py": "Yàopǐn yīnggāi cúnfàng zài yīnliáng de dìfang.",
+"en": "Medicines should be stored in a cool, shady place."
+},
+{
+"w": 2220,
+"h": "大会",
+"zh": "学校下周一要开全体大会。",
+"py": "Xuéxiào xià zhōuyī yào kāi quántǐ dàhuì.",
+"en": "The school will hold a general assembly next Monday."
+},
+{
+"w": 2220,
+"h": "大会",
+"zh": "他在大会上发表了重要讲话。",
+"py": "Tā zài dàhuì shang fābiǎo le zhòngyào jiǎnghuà.",
+"en": "He gave an important speech at the conference."
+},
+{
+"w": 2223,
+"h": "大米",
+"zh": "南方人比较喜欢吃大米。",
+"py": "Nánfāng rén bǐjiào xǐhuan chī dàmǐ.",
+"en": "Southerners tend to prefer eating rice."
+},
+{
+"w": 2223,
+"h": "大米",
+"zh": "我去超市买了一袋大米。",
+"py": "Wǒ qù chāoshì mǎi le yí dài dàmǐ.",
+"en": "I went to the supermarket and bought a bag of rice."
+},
+{
+"w": 2226,
+"h": "大厦",
+"zh": "我们公司在那座大厦的二十层。",
+"py": "Wǒmen gōngsī zài nà zuò dàshà de èrshí céng.",
+"en": "Our company is on the 20th floor of that building."
+},
+{
+"w": 2226,
+"h": "大厦",
+"zh": "城市中心新建了很多高楼大厦。",
+"py": "Chéngshì zhōngxīn xīn jiàn le hěn duō gāolóu dàshà.",
+"en": "Many new high-rises have been built in the city center."
+},
+{
+"w": 2231,
+"h": "大于",
+"zh": "今年的收入大于支出。",
+"py": "Jīnnián de shōurù dàyú zhīchū.",
+"en": "This year income is greater than spending."
+},
+{
+"w": 2231,
+"h": "大于",
+"zh": "对我来说，健康的意义远大于金钱。",
+"py": "Duì wǒ lái shuō, jiànkāng de yìyì yuǎn dàyú jīnqián.",
+"en": "To me, health matters far more than money."
+},
+{
+"w": 2262,
+"h": "登录",
+"zh": "请先登录，然后再买东西。",
+"py": "Qǐng xiān dēnglù, ránhòu zài mǎi dōngxi.",
+"en": "Please log in first, then shop."
+},
+{
+"w": 2262,
+"h": "登录",
+"zh": "我忘了密码，登录不了网站。",
+"py": "Wǒ wàng le mìmǎ, dēnglù bù liǎo wǎngzhàn.",
+"en": "I forgot my password and can't log in to the website."
+},
+{
+"w": 2263,
+"h": "等待",
+"zh": "我们在门口等待了半个小时。",
+"py": "Wǒmen zài ménkǒu děngdài le bàn gè xiǎoshí.",
+"en": "We waited at the door for half an hour."
+},
+{
+"w": 2263,
+"h": "等待",
+"zh": "请耐心等待考试结果。",
+"py": "Qǐng nàixīn děngdài kǎoshì jiéguǒ.",
+"en": "Please wait patiently for the exam results."
+},
+{
+"w": 2269,
+"h": "递",
+"zh": "请把那本书递给我。",
+"py": "Qǐng bǎ nà běn shū dì gěi wǒ.",
+"en": "Please pass me that book."
+},
+{
+"w": 2269,
+"h": "递",
+"zh": "他笑着递给我一杯茶。",
+"py": "Tā xiào zhe dì gěi wǒ yì bēi chá.",
+"en": "He smiled and handed me a cup of tea."
+},
+{
+"w": 2270,
+"h": "地理",
+"zh": "我最喜欢的课是地理课。",
+"py": "Wǒ zuì xǐhuan de kè shì dìlǐ kè.",
+"en": "My favorite class is geography."
+},
+{
+"w": 2270,
+"h": "地理",
+"zh": "这个城市的地理条件非常好。",
+"py": "Zhège chéngshì de dìlǐ tiáojiàn fēicháng hǎo.",
+"en": "This city has a very favorable geographical location."
+},
+{
+"w": 2275,
+"h": "地震",
+"zh": "昨天晚上这里发生了一次小地震。",
+"py": "Zuótiān wǎnshang zhèlǐ fāshēng le yí cì xiǎo dìzhèn.",
+"en": "There was a small earthquake here last night."
+},
+{
+"w": 2275,
+"h": "地震",
+"zh": "地震发生时，不要坐电梯。",
+"py": "Dìzhèn fāshēng shí, búyào zuò diàntī.",
+"en": "Don't take the elevator during an earthquake."
+},
+{
+"w": 2276,
+"h": "点心",
+"zh": "下午我们喝茶吃点心吧。",
+"py": "Xiàwǔ wǒmen hē chá chī diǎnxin ba.",
+"en": "Let's have tea and some snacks this afternoon."
+},
+{
+"w": 2276,
+"h": "点心",
+"zh": "奶奶做的点心又香又甜。",
+"py": "Nǎinai zuò de diǎnxin yòu xiāng yòu tián.",
+"en": "The pastries Grandma makes are fragrant and sweet."
+},
+{
+"w": 2277,
+"h": "点赞",
+"zh": "我发的照片有一百多人点赞。",
+"py": "Wǒ fā de zhàopiàn yǒu yìbǎi duō rén diǎnzàn.",
+"en": "More than a hundred people liked the photo I posted."
+},
+{
+"w": 2277,
+"h": "点赞",
+"zh": "大家都为他的勇敢行为点赞。",
+"py": "Dàjiā dōu wèi tā de yǒnggǎn xíngwéi diǎnzàn.",
+"en": "Everyone praised his brave act."
+},
+{
+"w": 2279,
+"h": "电动",
+"zh": "现在很多人骑电动车上班。",
+"py": "Xiànzài hěn duō rén qí diàndòngchē shàngbān.",
+"en": "Nowadays many people ride electric bikes to work."
+},
+{
+"w": 2279,
+"h": "电动",
+"zh": "这把电动牙刷用起来很方便。",
+"py": "Zhè bǎ diàndòng yáshuā yòng qǐlai hěn fāngbiàn.",
+"en": "This electric toothbrush is very convenient to use."
+},
+{
+"w": 2281,
+"h": "电商",
+"zh": "这几年，电商发展得非常快。",
+"py": "Zhè jǐ nián, diànshāng fāzhǎn de fēicháng kuài.",
+"en": "E-commerce has grown very fast in recent years."
+},
+{
+"w": 2281,
+"h": "电商",
+"zh": "他毕业以后在一家电商公司工作。",
+"py": "Tā bìyè yǐhòu zài yì jiā diànshāng gōngsī gōngzuò.",
+"en": "After graduating he worked at an e-commerce company."
+},
+{
+"w": 2292,
+"h": "动手",
+"zh": "说了这么久，我们该动手干了。",
+"py": "Shuō le zhème jiǔ, wǒmen gāi dòngshǒu gàn le.",
+"en": "We've talked long enough; it's time to get to work."
+},
+{
+"w": 2292,
+"h": "动手",
+"zh": "这个孩子喜欢自己动手做东西。",
+"py": "Zhège háizi xǐhuan zìjǐ dòngshǒu zuò dōngxi.",
+"en": "This child likes making things with his own hands."
+},
+{
+"w": 2303,
+"h": "断",
+"zh": "风太大，把树吹断了。",
+"py": "Fēng tài dà, bǎ shù chuī duàn le.",
+"en": "The wind was so strong that it snapped the tree."
+},
+{
+"w": 2303,
+"h": "断",
+"zh": "电话打到一半突然断了。",
+"py": "Diànhuà dǎ dào yíbàn tūrán duàn le.",
+"en": "The call was suddenly cut off halfway through."
+},
+{
+"w": 2314,
+"h": "二手",
+"zh": "他买了一辆二手车。",
+"py": "Tā mǎi le yí liàng èrshǒu chē.",
+"en": "He bought a second-hand car."
+},
+{
+"w": 2314,
+"h": "二手",
+"zh": "这些书都是我在二手书店买的。",
+"py": "Zhèxiē shū dōu shì wǒ zài èrshǒu shūdiàn mǎi de.",
+"en": "I bought all these books at a second-hand bookstore."
+},
+{
+"w": 2321,
+"h": "发起",
+"zh": "这次活动是由几个大学生发起的。",
+"py": "Zhè cì huódòng shì yóu jǐ gè dàxuéshēng fāqǐ de.",
+"en": "This event was started by a few university students."
+},
+{
+"w": 2321,
+"h": "发起",
+"zh": "他们在网上发起了一个帮助老人的活动。",
+"py": "Tāmen zài wǎngshang fāqǐ le yí gè bāngzhù lǎorén de huódòng.",
+"en": "They launched an online campaign to help the elderly."
+},
+{
+"w": 2324,
+"h": "罚",
+"zh": "他上课迟到，被老师罚站。",
+"py": "Tā shàngkè chídào, bèi lǎoshī fá zhàn.",
+"en": "He was late for class, and the teacher made him stand as punishment."
+},
+{
+"w": 2324,
+"h": "罚",
+"zh": "在这里扔垃圾会被罚钱。",
+"py": "Zài zhèlǐ rēng lājī huì bèi fá qián.",
+"en": "You'll be fined for throwing litter here."
+},
+{
+"w": 2325,
+"h": "罚款",
+"zh": "他开车超速，被罚款五百元。",
+"py": "Tā kāichē chāosù, bèi fákuǎn wǔbǎi yuán.",
+"en": "He was fined 500 yuan for speeding."
+},
+{
+"w": 2325,
+"h": "罚款",
+"zh": "在公共场所抽烟要罚款。",
+"py": "Zài gōnggòng chǎngsuǒ chōuyān yào fákuǎn.",
+"en": "Smoking in public places carries a fine."
+},
+{
+"w": 2326,
+"h": "法院",
+"zh": "这件事最后闹到了法院。",
+"py": "Zhè jiàn shì zuìhòu nào dào le fǎyuàn.",
+"en": "In the end, this matter ended up in court."
+},
+{
+"w": 2326,
+"h": "法院",
+"zh": "他的父亲在法院工作。",
+"py": "Tā de fùqin zài fǎyuàn gōngzuò.",
+"en": "His father works at the court."
+},
+{
+"w": 2338,
+"h": "方",
+"zh": "这张桌子是方的。",
+"py": "Zhè zhāng zhuōzi shì fāng de.",
+"en": "This table is square."
+},
+{
+"w": 2338,
+"h": "方",
+"zh": "她给我们拿来了一个方盒子。",
+"py": "Tā gěi wǒmen ná lái le yí gè fāng hézi.",
+"en": "She brought us a square box."
+},
+{
+"w": 2345,
+"h": "飞行",
+"zh": "从北京到上海要飞行两个小时。",
+"py": "Cóng Běijīng dào Shànghǎi yào fēixíng liǎng gè xiǎoshí.",
+"en": "The flight from Beijing to Shanghai takes two hours."
+},
+{
+"w": 2345,
+"h": "飞行",
+"zh": "飞行中请不要使用手机。",
+"py": "Fēixíng zhōng qǐng búyào shǐyòng shǒujī.",
+"en": "Please do not use your mobile phone during the flight."
+},
+{
+"w": 2346,
+"h": "飞行员",
+"zh": "他小时候的理想是当一名飞行员。",
+"py": "Tā xiǎo shíhou de lǐxiǎng shì dāng yì míng fēixíngyuán.",
+"en": "As a child, his dream was to become a pilot."
+},
+{
+"w": 2346,
+"h": "飞行员",
+"zh": "飞行员告诉大家飞机马上就要起飞了。",
+"py": "Fēixíngyuán gàosu dàjiā fēijī mǎshàng jiù yào qǐfēi le.",
+"en": "The pilot told everyone the plane was about to take off."
+},
+{
+"w": 2347,
+"h": "非洲",
+"zh": "他去年去非洲旅行了一个月。",
+"py": "Tā qùnián qù Fēizhōu lǚxíng le yí gè yuè.",
+"en": "Last year he traveled in Africa for a month."
+},
+{
+"w": 2347,
+"h": "非洲",
+"zh": "非洲是世界上第二大的洲。",
+"py": "Fēizhōu shì shìjiè shang dì èr dà de zhōu.",
+"en": "Africa is the second-largest continent in the world."
+},
+{
+"w": 2373,
+"h": "妇女",
+"zh": "三月八日是国际妇女节。",
+"py": "Sān yuè bā rì shì Guójì Fùnǚ Jié.",
+"en": "March 8th is International Women's Day."
+},
+{
+"w": 2373,
+"h": "妇女",
+"zh": "这个组织专门帮助农村妇女。",
+"py": "Zhège zǔzhī zhuānmén bāngzhù nóngcūn fùnǚ.",
+"en": "This organization specializes in helping rural women."
+},
+{
+"w": 2379,
+"h": "改天",
+"zh": "今天太忙了，我们改天再聊吧。",
+"py": "Jīntiān tài máng le, wǒmen gǎitiān zài liáo ba.",
+"en": "I'm too busy today; let's talk another day."
+},
+{
+"w": 2379,
+"h": "改天",
+"zh": "改天我请你吃饭。",
+"py": "Gǎitiān wǒ qǐng nǐ chīfàn.",
+"en": "I'll treat you to a meal some other day."
+},
+{
+"w": 2391,
+"h": "高效",
+"zh": "他工作非常高效，总是提前完成任务。",
+"py": "Tā gōngzuò fēicháng gāoxiào, zǒngshì tíqián wánchéng rènwu.",
+"en": "He works very efficiently and always finishes his tasks early."
+},
+{
+"w": 2391,
+"h": "高效",
+"zh": "我们需要找到一种更高效的学习方法。",
+"py": "Wǒmen xūyào zhǎodào yì zhǒng gèng gāoxiào de xuéxí fāngfǎ.",
+"en": "We need to find a more efficient way to study."
+},
+{
+"w": 2396,
+"h": "隔",
+"zh": "我家和他家只隔着一条马路。",
+"py": "Wǒ jiā hé tā jiā zhǐ gé zhe yì tiáo mǎlù.",
+"en": "Only a road separates my house from his."
+},
+{
+"w": 2396,
+"h": "隔",
+"zh": "这种药每隔四个小时吃一次。",
+"py": "Zhè zhǒng yào měi gé sì gè xiǎoshí chī yí cì.",
+"en": "Take this medicine once every four hours."
+},
+{
+"w": 2399,
+"h": "各行各业",
+"zh": "各行各业的人都来参加了这次活动。",
+"py": "Gèháng-gèyè de rén dōu lái cānjiā le zhè cì huódòng.",
+"en": "People from all walks of life came to this event."
+},
+{
+"w": 2399,
+"h": "各行各业",
+"zh": "网络已经进入了各行各业。",
+"py": "Wǎngluò yǐjīng jìnrù le gèháng-gèyè.",
+"en": "The internet has entered every industry."
+},
+{
+"w": 2400,
+"h": "个人",
+"zh": "这只是我个人的看法。",
+"py": "Zhè zhǐ shì wǒ gèrén de kànfǎ.",
+"en": "This is just my personal opinion."
+},
+{
+"w": 2400,
+"h": "个人",
+"zh": "请不要在网上随便发个人信息。",
+"py": "Qǐng búyào zài wǎngshang suíbiàn fā gèrén xìnxī.",
+"en": "Please don't post personal information online carelessly."
+},
+{
+"w": 2405,
+"h": "更换",
+"zh": "这台电脑的电池需要更换了。",
+"py": "Zhè tái diànnǎo de diànchí xūyào gēnghuàn le.",
+"en": "This computer's battery needs replacing."
+},
+{
+"w": 2405,
+"h": "更换",
+"zh": "为了安全，最好经常更换密码。",
+"py": "Wèile ānquán, zuìhǎo jīngcháng gēnghuàn mìmǎ.",
+"en": "For safety, it's best to change your password regularly."
+},
+{
+"w": 2416,
+"h": "工艺",
+"zh": "这些工艺品都是手工做的。",
+"py": "Zhèxiē gōngyìpǐn dōu shì shǒugōng zuò de.",
+"en": "These handicrafts are all handmade."
+},
+{
+"w": 2416,
+"h": "工艺",
+"zh": "这家工厂采用了最新的生产工艺。",
+"py": "Zhè jiā gōngchǎng cǎiyòng le zuì xīn de shēngchǎn gōngyì.",
+"en": "This factory uses the latest production techniques."
+},
+{
+"w": 2418,
+"h": "贡献",
+"zh": "他为国家做出了很大的贡献。",
+"py": "Tā wèi guójiā zuòchū le hěn dà de gòngxiàn.",
+"en": "He made a great contribution to his country."
+},
+{
+"w": 2418,
+"h": "贡献",
+"zh": "每个人都应该为保护环境贡献一份力量。",
+"py": "Měi gè rén dōu yīnggāi wèi bǎohù huánjìng gòngxiàn yí fèn lìliang.",
+"en": "Everyone should do their part to protect the environment."
+},
+{
+"w": 2429,
+"h": "挂号",
+"zh": "看病前要先去挂号。",
+"py": "Kànbìng qián yào xiān qù guàhào.",
+"en": "Before seeing a doctor, you have to register first."
+},
+{
+"w": 2429,
+"h": "挂号",
+"zh": "现在可以在手机上挂号，很方便。",
+"py": "Xiànzài kěyǐ zài shǒujī shang guàhào, hěn fāngbiàn.",
+"en": "Now you can register for a hospital appointment on your phone, which is very convenient."
+},
+{
+"w": 2438,
+"h": "光线",
+"zh": "这个房间光线很好。",
+"py": "Zhège fángjiān guāngxiàn hěn hǎo.",
+"en": "This room gets very good light."
+},
+{
+"w": 2438,
+"h": "光线",
+"zh": "光线太暗的时候看书对眼睛不好。",
+"py": "Guāngxiàn tài àn de shíhou kàn shū duì yǎnjing bù hǎo.",
+"en": "Reading when the light is too dim is bad for your eyes."
+},
+{
+"w": 2446,
+"h": "贵姓",
+"zh": "您好，请问您贵姓？",
+"py": "Nín hǎo, qǐngwèn nín guìxìng?",
+"en": "Hello, may I ask your surname?"
+},
+{
+"w": 2446,
+"h": "贵姓",
+"zh": "先生，您贵姓？我们以前见过吗？",
+"py": "Xiānsheng, nín guìxìng? Wǒmen yǐqián jiàn guo ma?",
+"en": "Sir, what's your surname? Have we met before?"
+},
+{
+"w": 2456,
+"h": "过敏",
+"zh": "他对牛奶过敏，一喝就不舒服。",
+"py": "Tā duì niúnǎi guòmǐn, yì hē jiù bù shūfu.",
+"en": "He's allergic to milk; as soon as he drinks it he feels ill."
+},
+{
+"w": 2456,
+"h": "过敏",
+"zh": "你是不是太过敏了？他不是那个意思。",
+"py": "Nǐ shì bu shì tài guòmǐn le? Tā bú shì nàge yìsi.",
+"en": "Aren't you being oversensitive? That's not what he meant."
+},
+{
+"w": 2459,
+"h": "哈",
+"zh": "哈，我终于找到你了！",
+"py": "Hā, wǒ zhōngyú zhǎodào nǐ le!",
+"en": "Ha, I finally found you!"
+},
+{
+"w": 2459,
+"h": "哈",
+"zh": "听了他的笑话，大家都哈哈大笑。",
+"py": "Tīng le tā de xiàohua, dàjiā dōu hāhā dà xiào.",
+"en": "Everyone roared with laughter at his joke."
+},
+{
+"w": 2466,
+"h": "汗水",
+"zh": "他的脸上全是汗水。",
+"py": "Tā de liǎn shang quán shì hànshuǐ.",
+"en": "His face was covered in sweat."
+},
+{
+"w": 2466,
+"h": "汗水",
+"zh": "成功离不开汗水和努力。",
+"py": "Chénggōng lí bu kāi hànshuǐ hé nǔlì.",
+"en": "Success can't be achieved without sweat and hard work."
+},
+{
+"w": 2469,
+"h": "好评",
+"zh": "这部电影得到了观众的好评。",
+"py": "Zhè bù diànyǐng dédào le guānzhòng de hǎopíng.",
+"en": "This film was well received by audiences."
+},
+{
+"w": 2469,
+"h": "好评",
+"zh": "东西很好，我给了这家店一个好评。",
+"py": "Dōngxi hěn hǎo, wǒ gěi le zhè jiā diàn yí gè hǎopíng.",
+"en": "The product was great, so I gave the shop a positive review."
+},
+{
+"w": 2478,
+"h": "河流",
+"zh": "这条河流从城市中间穿过。",
+"py": "Zhè tiáo héliú cóng chéngshì zhōngjiān chuān guò.",
+"en": "This river flows through the middle of the city."
+},
+{
+"w": 2478,
+"h": "河流",
+"zh": "我们应该保护河流，不让它被污染。",
+"py": "Wǒmen yīnggāi bǎohù héliú, bú ràng tā bèi wūrǎn.",
+"en": "We should protect rivers and keep them from being polluted."
+},
+{
+"w": 2480,
+"h": "合影",
+"zh": "毕业那天，我们全班在学校门口合影。",
+"py": "Bìyè nà tiān, wǒmen quán bān zài xuéxiào ménkǒu héyǐng.",
+"en": "On graduation day, our whole class took a group photo at the school gate."
+},
+{
+"w": 2480,
+"h": "合影",
+"zh": "这张合影是十年前照的。",
+"py": "Zhè zhāng héyǐng shì shí nián qián zhào de.",
+"en": "This group photo was taken ten years ago."
+},
+{
+"w": 2484,
+"h": "猴子",
+"zh": "树上有几只猴子在玩儿。",
+"py": "Shù shang yǒu jǐ zhī hóuzi zài wánr.",
+"en": "A few monkeys are playing in the tree."
+},
+{
+"w": 2484,
+"h": "猴子",
+"zh": "孩子们最喜欢看动物园里的猴子。",
+"py": "Háizimen zuì xǐhuan kàn dòngwùyuán li de hóuzi.",
+"en": "The children love watching the monkeys at the zoo most of all."
+},
+{
+"w": 2485,
+"h": "厚度",
+"zh": "这本词典的厚度有五厘米。",
+"py": "Zhè běn cídiǎn de hòudù yǒu wǔ límǐ.",
+"en": "This dictionary is five centimeters thick."
+},
+{
+"w": 2485,
+"h": "厚度",
+"zh": "这两块木板的厚度不一样。",
+"py": "Zhè liǎng kuài mùbǎn de hòudù bù yíyàng.",
+"en": "These two boards are not the same thickness."
+},
+{
+"w": 2496,
+"h": "划",
+"zh": "周末我们去湖上划船吧。",
+"py": "Zhōumò wǒmen qù hú shang huá chuán ba.",
+"en": "Let's go rowing on the lake this weekend."
+},
+{
+"w": 2496,
+"h": "划",
+"zh": "他们一起用力划，船很快就到了河中间。",
+"py": "Tāmen yìqǐ yònglì huá, chuán hěn kuài jiù dào le hé zhōngjiān.",
+"en": "They rowed hard together, and the boat soon reached the middle of the river."
+},
+{
+"w": 2501,
+"h": "化学",
+"zh": "他大学学的是化学。",
+"py": "Tā dàxué xué de shì huàxué.",
+"en": "He studied chemistry at university."
+},
+{
+"w": 2501,
+"h": "化学",
+"zh": "这两种东西放在一起会发生化学变化。",
+"py": "Zhè liǎng zhǒng dōngxi fàng zài yìqǐ huì fāshēng huàxué biànhuà.",
+"en": "If you put these two things together, a chemical reaction will occur."
+},
+{
+"w": 2504,
+"h": "缓慢",
+"zh": "老人缓慢地走上了楼梯。",
+"py": "Lǎorén huǎnmàn de zǒu shàng le lóutī.",
+"en": "The old man slowly climbed the stairs."
+},
+{
+"w": 2504,
+"h": "缓慢",
+"zh": "今年经济增长比较缓慢。",
+"py": "Jīnnián jīngjì zēngzhǎng bǐjiào huǎnmàn.",
+"en": "Economic growth has been rather sluggish this year."
+},
+{
+"w": 2506,
+"h": "黄金",
+"zh": "这块手表是黄金做的，非常贵。",
+"py": "Zhè kuài shǒubiǎo shì huángjīn zuò de, fēicháng guì.",
+"en": "This watch is made of gold and is very expensive."
+},
+{
+"w": 2506,
+"h": "黄金",
+"zh": "秋天是来北京旅游的黄金季节。",
+"py": "Qiūtiān shì lái Běijīng lǚyóu de huángjīn jìjié.",
+"en": "Autumn is the best season to visit Beijing."
+},
+{
+"w": 2512,
+"h": "汇率",
+"zh": "今天人民币的汇率是多少？",
+"py": "Jīntiān Rénmínbì de huìlǜ shì duōshao?",
+"en": "What is today's exchange rate for the RMB?"
+},
+{
+"w": 2512,
+"h": "汇率",
+"zh": "汇率变化对出口公司影响很大。",
+"py": "Huìlǜ biànhuà duì chūkǒu gōngsī yǐngxiǎng hěn dà.",
+"en": "Changes in exchange rates have a big impact on export companies."
+},
+{
+"w": 2515,
+"h": "伙伴",
+"zh": "他是我从小一起长大的伙伴。",
+"py": "Tā shì wǒ cóng xiǎo yìqǐ zhǎngdà de huǒbàn.",
+"en": "He's a friend I grew up with."
+},
+{
+"w": 2515,
+"h": "伙伴",
+"zh": "两家公司成为了合作伙伴。",
+"py": "Liǎng jiā gōngsī chéngwéi le hézuò huǒbàn.",
+"en": "The two companies became business partners."
+},
+{
+"w": 2518,
+"h": "货物",
+"zh": "这批货物明天就能送到。",
+"py": "Zhè pī huòwù míngtiān jiù néng sòngdào.",
+"en": "This shipment of goods will be delivered tomorrow."
+},
+{
+"w": 2518,
+"h": "货物",
+"zh": "工人们正在把货物搬上车。",
+"py": "Gōngrénmen zhèngzài bǎ huòwù bān shàng chē.",
+"en": "The workers are loading the goods onto the truck."
+},
+{
+"w": 2525,
+"h": "及",
+"zh": "请带上护照及相关材料。",
+"py": "Qǐng dài shang hùzhào jí xiāngguān cáiliào.",
+"en": "Please bring your passport and the relevant documents."
+},
+{
+"w": 2525,
+"h": "及",
+"zh": "老师、学生及家长都参加了会议。",
+"py": "Lǎoshī, xuéshēng jí jiāzhǎng dōu cānjiā le huìyì.",
+"en": "Teachers, students and parents all attended the meeting."
+},
+{
+"w": 2527,
+"h": "集",
+"zh": "他从小就喜欢收集邮票。",
+"py": "Tā cóng xiǎo jiù xǐhuan shōují yóupiào.",
+"en": "He has loved collecting stamps since he was a child."
+},
+{
+"w": 2527,
+"h": "集",
+"zh": "这部电视剧一共四十集。",
+"py": "Zhè bù diànshìjù yígòng sìshí jí.",
+"en": "This TV series has forty episodes in total."
+},
+{
+"w": 2534,
+"h": "集体",
+"zh": "这是集体的决定，不是我一个人的。",
+"py": "Zhè shì jítǐ de juédìng, bú shì wǒ yí gè rén de.",
+"en": "This was a collective decision, not mine alone."
+},
+{
+"w": 2534,
+"h": "集体",
+"zh": "他很关心集体，经常帮助同学。",
+"py": "Tā hěn guānxīn jítǐ, jīngcháng bāngzhù tóngxué.",
+"en": "He cares a lot about the group and often helps his classmates."
+},
+{
+"w": 2535,
+"h": "急需",
+"zh": "这个病人急需做手术。",
+"py": "Zhège bìngrén jíxū zuò shǒushù.",
+"en": "This patient urgently needs an operation."
+},
+{
+"w": 2535,
+"h": "急需",
+"zh": "公司急需一名会说外语的员工。",
+"py": "Gōngsī jíxū yì míng huì shuō wàiyǔ de yuángōng.",
+"en": "The company urgently needs an employee who speaks a foreign language."
+},
+{
+"w": 2540,
+"h": "季度",
+"zh": "公司这个季度的销售情况很好。",
+"py": "Gōngsī zhège jìdù de xiāoshòu qíngkuàng hěn hǎo.",
+"en": "The company's sales were very good this quarter."
+},
+{
+"w": 2540,
+"h": "季度",
+"zh": "我们每个季度开一次总结会。",
+"py": "Wǒmen měi gè jìdù kāi yí cì zǒngjié huì.",
+"en": "We hold a review meeting every quarter."
+},
+{
+"w": 2543,
+"h": "纪录片",
+"zh": "我昨天看了一部关于大熊猫的纪录片。",
+"py": "Wǒ zuótiān kàn le yí bù guānyú dàxióngmāo de jìlùpiàn.",
+"en": "Yesterday I watched a documentary about giant pandas."
+},
+{
+"w": 2543,
+"h": "纪录片",
+"zh": "这部纪录片记录了一个小村子的变化。",
+"py": "Zhè bù jìlùpiàn jìlù le yí gè xiǎo cūnzi de biànhuà.",
+"en": "This documentary records the changes in a small village."
+},
+{
+"w": 2561,
+"h": "驾驶",
+"zh": "酒后不能驾驶汽车。",
+"py": "Jiǔ hòu bù néng jiàshǐ qìchē.",
+"en": "You must not drive after drinking."
+},
+{
+"w": 2561,
+"h": "驾驶",
+"zh": "他有十多年的驾驶经验。",
+"py": "Tā yǒu shí duō nián de jiàshǐ jīngyàn.",
+"en": "He has more than ten years of driving experience."
+},
+{
+"w": 2573,
+"h": "键",
+"zh": "按这个键就可以开机了。",
+"py": "Àn zhège jiàn jiù kěyǐ kāijī le.",
+"en": "Press this key to turn it on."
+},
+{
+"w": 2573,
+"h": "键",
+"zh": "我的电脑键盘有一个键坏了。",
+"py": "Wǒ de diànnǎo jiànpán yǒu yí gè jiàn huài le.",
+"en": "One of the keys on my computer keyboard is broken."
+},
+{
+"w": 2586,
+"h": "降水",
+"zh": "今年夏天的降水比去年多。",
+"py": "Jīnnián xiàtiān de jiàngshuǐ bǐ qùnián duō.",
+"en": "There has been more rainfall this summer than last year."
+},
+{
+"w": 2586,
+"h": "降水",
+"zh": "这个地区全年降水很少，常常缺水。",
+"py": "Zhège dìqū quánnián jiàngshuǐ hěn shǎo, chángcháng quē shuǐ.",
+"en": "This region gets very little rain all year and is often short of water."
+},
+{
+"w": 2612,
+"h": "谨慎",
+"zh": "做这么重要的决定，一定要谨慎。",
+"py": "Zuò zhème zhòngyào de juédìng, yídìng yào jǐnshèn.",
+"en": "You must be careful when making such an important decision."
+},
+{
+"w": 2612,
+"h": "谨慎",
+"zh": "他说话很谨慎，从来不乱说。",
+"py": "Tā shuōhuà hěn jǐnshèn, cónglái bú luàn shuō.",
+"en": "He chooses his words carefully and never talks nonsense."
+},
+{
+"w": 2621,
+"h": "经典",
+"zh": "这是一部经典电影，我看了好几遍。",
+"py": "Zhè shì yí bù jīngdiǎn diànyǐng, wǒ kàn le hǎo jǐ biàn.",
+"en": "This is a classic film; I've seen it several times."
+},
+{
+"w": 2621,
+"h": "经典",
+"zh": "读经典可以让人学到很多东西。",
+"py": "Dú jīngdiǎn kěyǐ ràng rén xuédào hěn duō dōngxi.",
+"en": "Reading the classics can teach you a lot."
+},
+{
+"w": 2628,
+"h": "久远",
+"zh": "这座古城的历史十分久远。",
+"py": "Zhè zuò gǔchéng de lìshǐ shífēn jiǔyuǎn.",
+"en": "This ancient city has a very long history."
+},
+{
+"w": 2628,
+"h": "久远",
+"zh": "时间太久远了，我已经记不清了。",
+"py": "Shíjiān tài jiǔyuǎn le, wǒ yǐjīng jì bu qīng le.",
+"en": "It was so long ago that I can no longer remember clearly."
+},
+{
+"w": 2630,
+"h": "救护车",
+"zh": "快叫救护车！有人受伤了。",
+"py": "Kuài jiào jiùhùchē! Yǒu rén shòushāng le.",
+"en": "Call an ambulance! Someone's hurt."
+},
+{
+"w": 2630,
+"h": "救护车",
+"zh": "救护车十分钟就到了。",
+"py": "Jiùhùchē shí fēnzhōng jiù dào le.",
+"en": "The ambulance arrived in just ten minutes."
+},
+{
+"w": 2634,
+"h": "居住",
+"zh": "他在上海居住了二十年。",
+"py": "Tā zài Shànghǎi jūzhù le èrshí nián.",
+"en": "He has lived in Shanghai for twenty years."
+},
+{
+"w": 2634,
+"h": "居住",
+"zh": "这里环境好，很适合居住。",
+"py": "Zhèlǐ huánjìng hǎo, hěn shìhé jūzhù.",
+"en": "The environment here is good; it's a great place to live."
+},
+{
+"w": 2636,
+"h": "据",
+"zh": "据说明天会下大雨。",
+"py": "Jùshuō míngtiān huì xià dàyǔ.",
+"en": "They say it's going to rain heavily tomorrow."
+},
+{
+"w": 2636,
+"h": "据",
+"zh": "据调查，大部分学生每天都上网。",
+"py": "Jù diàochá, dà bùfen xuéshēng měi tiān dōu shàngwǎng.",
+"en": "According to a survey, most students go online every day."
+},
+{
+"w": 2637,
+"h": "距",
+"zh": "我家距学校只有五百米。",
+"py": "Wǒ jiā jù xuéxiào zhǐyǒu wǔbǎi mǐ.",
+"en": "My home is only 500 meters from the school."
+},
+{
+"w": 2637,
+"h": "距",
+"zh": "距考试还有一个星期。",
+"py": "Jù kǎoshì hái yǒu yí gè xīngqī.",
+"en": "There's still one week until the exam."
+},
+{
+"w": 2644,
+"h": "捐",
+"zh": "他把自己的钱都捐给了学校。",
+"py": "Tā bǎ zìjǐ de qián dōu juān gěi le xuéxiào.",
+"en": "He donated all his money to the school."
+},
+{
+"w": 2644,
+"h": "捐",
+"zh": "同学们捐了很多书给山区的孩子。",
+"py": "Tóngxuémen juān le hěn duō shū gěi shānqū de háizi.",
+"en": "The students donated many books to children in the mountain areas."
+},
+{
+"w": 2659,
+"h": "看作",
+"zh": "他把我看作自己的亲弟弟。",
+"py": "Tā bǎ wǒ kànzuò zìjǐ de qīn dìdi.",
+"en": "He regards me as his own younger brother."
+},
+{
+"w": 2659,
+"h": "看作",
+"zh": "不要把失败看作坏事。",
+"py": "Búyào bǎ shībài kànzuò huàishì.",
+"en": "Don't look upon failure as a bad thing."
+},
+{
+"w": 2664,
+"h": "可见",
+"zh": "他连这么简单的题都不会，可见他没好好复习。",
+"py": "Tā lián zhème jiǎndān de tí dōu bú huì, kějiàn tā méi hǎohǎo fùxí.",
+"en": "He can't even do such an easy question, which shows he didn't review properly."
+},
+{
+"w": 2664,
+"h": "可见",
+"zh": "天气好的时候，从这里可见远处的高山。",
+"py": "Tiānqì hǎo de shíhou, cóng zhèlǐ kějiàn yuǎnchù de gāoshān.",
+"en": "When the weather is good, you can see the distant mountains from here."
+},
+{
+"w": 2668,
+"h": "客服",
+"zh": "有问题可以给客服打电话。",
+"py": "Yǒu wèntí kěyǐ gěi kèfú dǎ diànhuà.",
+"en": "If you have any problems, you can call customer service."
+},
+{
+"w": 2668,
+"h": "客服",
+"zh": "她在一家网店做客服工作。",
+"py": "Tā zài yì jiā wǎngdiàn zuò kèfú gōngzuò.",
+"en": "She works in customer service for an online shop."
+},
+{
+"w": 2674,
+"h": "口袋",
+"zh": "他把手机放进了口袋里。",
+"py": "Tā bǎ shǒujī fàng jìn le kǒudai li.",
+"en": "He put his phone in his pocket."
+},
+{
+"w": 2674,
+"h": "口袋",
+"zh": "我摸了摸口袋，发现钱包不见了。",
+"py": "Wǒ mō le mō kǒudai, fāxiàn qiánbāo bú jiàn le.",
+"en": "I felt my pocket and found my wallet was gone."
+},
+{
+"w": 2675,
+"h": "口味",
+"zh": "这道菜很合我的口味。",
+"py": "Zhè dào cài hěn hé wǒ de kǒuwèi.",
+"en": "This dish is very much to my taste."
+},
+{
+"w": 2675,
+"h": "口味",
+"zh": "南方人和北方人的口味不太一样。",
+"py": "Nánfāng rén hé běifāng rén de kǒuwèi bú tài yíyàng.",
+"en": "Southerners and northerners have rather different tastes in food."
+},
+{
+"w": 2677,
+"h": "宽",
+"zh": "这条马路很宽。",
+"py": "Zhè tiáo mǎlù hěn kuān.",
+"en": "This road is very wide."
+},
+{
+"w": 2677,
+"h": "宽",
+"zh": "这张床宽一米八。",
+"py": "Zhè zhāng chuáng kuān yì mǐ bā.",
+"en": "This bed is 1.8 meters wide."
+},
+{
+"w": 2680,
+"h": "昆虫",
+"zh": "他从小就对昆虫很感兴趣。",
+"py": "Tā cóng xiǎo jiù duì kūnchóng hěn gǎn xìngqù.",
+"en": "He has been interested in insects since he was a child."
+},
+{
+"w": 2680,
+"h": "昆虫",
+"zh": "夏天的晚上，草地里有很多昆虫。",
+"py": "Xiàtiān de wǎnshang, cǎodì li yǒu hěn duō kūnchóng.",
+"en": "On summer evenings there are lots of insects in the grass."
+},
+{
+"w": 2683,
+"h": "劳动",
+"zh": "五月一日是国际劳动节。",
+"py": "Wǔ yuè yī rì shì Guójì Láodòng Jié.",
+"en": "May 1st is International Labor Day."
+},
+{
+"w": 2683,
+"h": "劳动",
+"zh": "孩子们在农场参加劳动。",
+"py": "Háizimen zài nóngchǎng cānjiā láodòng.",
+"en": "The children are doing farm work on the farm."
+},
+{
+"w": 2687,
+"h": "姥姥",
+"zh": "姥姥今年八十岁了，身体还很好。",
+"py": "Lǎolao jīnnián bāshí suì le, shēntǐ hái hěn hǎo.",
+"en": "Grandma is eighty this year and still in good health."
+},
+{
+"w": 2687,
+"h": "姥姥",
+"zh": "每年春节，我们都去姥姥家过。",
+"py": "Měi nián Chūnjié, wǒmen dōu qù lǎolao jiā guò.",
+"en": "Every Spring Festival, we spend it at Grandma's house."
+},
+{
+"w": 2688,
+"h": "老婆",
+"zh": "我老婆做饭特别好吃。",
+"py": "Wǒ lǎopo zuò fàn tèbié hǎochī.",
+"en": "My wife is a really good cook."
+},
+{
+"w": 2688,
+"h": "老婆",
+"zh": "他下班以后就回家陪老婆孩子。",
+"py": "Tā xiàbān yǐhòu jiù huí jiā péi lǎopo háizi.",
+"en": "After work he goes straight home to be with his wife and kids."
+},
+{
+"w": 2694,
+"h": "泪水",
+"zh": "听到这个好消息，她流下了激动的泪水。",
+"py": "Tīngdào zhège hǎo xiāoxi, tā liú xià le jīdòng de lèishuǐ.",
+"en": "Hearing the good news, she shed tears of excitement."
+},
+{
+"w": 2694,
+"h": "泪水",
+"zh": "他的眼里充满了泪水。",
+"py": "Tā de yǎn li chōngmǎn le lèishuǐ.",
+"en": "His eyes were filled with tears."
+},
+{
+"w": 2699,
+"h": "厘米",
+"zh": "这张纸长二十厘米。",
+"py": "Zhè zhāng zhǐ cháng èrshí límǐ.",
+"en": "This sheet of paper is 20 centimeters long."
+},
+{
+"w": 2699,
+"h": "厘米",
+"zh": "他一年长高了五厘米。",
+"py": "Tā yì nián zhǎng gāo le wǔ límǐ.",
+"en": "He grew five centimeters in a year."
+},
+{
+"w": 2704,
+"h": "力",
+"zh": "他用力推开了门。",
+"py": "Tā yònglì tuī kāi le mén.",
+"en": "He pushed the door open with all his strength."
+},
+{
+"w": 2704,
+"h": "力",
+"zh": "我已经尽力了，结果怎么样都没关系。",
+"py": "Wǒ yǐjīng jìnlì le, jiéguǒ zěnmeyàng dōu méi guānxi.",
+"en": "I've done my best, so whatever the result is doesn't matter."
+},
+{
+"w": 2711,
+"h": "联合",
+"zh": "几家公司联合起来，共同开发新产品。",
+"py": "Jǐ jiā gōngsī liánhé qǐlai, gòngtóng kāifā xīn chǎnpǐn.",
+"en": "Several companies joined forces to develop new products together."
+},
+{
+"w": 2711,
+"h": "联合",
+"zh": "这部电影是两个国家联合拍的。",
+"py": "Zhè bù diànyǐng shì liǎng gè guójiā liánhé pāi de.",
+"en": "This film was a joint production of two countries."
+},
+{
+"w": 2720,
+"h": "了不起",
+"zh": "他一个人完成了这么多工作，真了不起！",
+"py": "Tā yí gè rén wánchéng le zhème duō gōngzuò, zhēn liǎobuqǐ!",
+"en": "He did so much work all by himself. That's amazing!"
+},
+{
+"w": 2720,
+"h": "了不起",
+"zh": "你别以为自己有多了不起。",
+"py": "Nǐ bié yǐwéi zìjǐ yǒu duō liǎobuqǐ.",
+"en": "Don't think you're so great."
+},
+{
+"w": 2730,
+"h": "领域",
+"zh": "他是这个领域里最有名的专家。",
+"py": "Tā shì zhège lǐngyù li zuì yǒumíng de zhuānjiā.",
+"en": "He is the most famous expert in this field."
+},
+{
+"w": 2730,
+"h": "领域",
+"zh": "网络已经进入了生活的各个领域。",
+"py": "Wǎngluò yǐjīng jìnrù le shēnghuó de gè gè lǐngyù.",
+"en": "The internet has entered every area of life."
+},
+{
+"w": 2734,
+"h": "浏览",
+"zh": "我每天早上都会浏览一下新闻。",
+"py": "Wǒ měi tiān zǎoshang dōu huì liúlǎn yíxià xīnwén.",
+"en": "Every morning I skim through the news."
+},
+{
+"w": 2734,
+"h": "浏览",
+"zh": "这个网站的浏览人数越来越多。",
+"py": "Zhège wǎngzhàn de liúlǎn rénshù yuè lái yuè duō.",
+"en": "More and more people are visiting this website."
+},
+{
+"w": 2752,
+"h": "毛笔",
+"zh": "爷爷每天都用毛笔写字。",
+"py": "Yéye měi tiān dōu yòng máobǐ xiě zì.",
+"en": "Grandpa writes with a brush every day."
+},
+{
+"w": 2752,
+"h": "毛笔",
+"zh": "他送给我一支毛笔。",
+"py": "Tā sòng gěi wǒ yì zhī máobǐ.",
+"en": "He gave me a writing brush."
+},
+{
+"w": 2753,
+"h": "毛病",
+"zh": "我的电脑出了点儿毛病。",
+"py": "Wǒ de diànnǎo chū le diǎnr máobìng.",
+"en": "Something's gone a bit wrong with my computer."
+},
+{
+"w": 2753,
+"h": "毛病",
+"zh": "他有个坏毛病，总是迟到。",
+"py": "Tā yǒu gè huài máobìng, zǒngshì chídào.",
+"en": "He has a bad habit: he's always late."
+},
+{
+"w": 2758,
+"h": "美术",
+"zh": "她从小就喜欢美术，画画儿画得很好。",
+"py": "Tā cóng xiǎo jiù xǐhuan měishù, huà huàr huà de hěn hǎo.",
+"en": "She has loved art since she was little and draws very well."
+},
+{
+"w": 2758,
+"h": "美术",
+"zh": "周末我们去美术馆看展览吧。",
+"py": "Zhōumò wǒmen qù měishùguǎn kàn zhǎnlǎn ba.",
+"en": "Let's go see an exhibition at the art gallery this weekend."
+},
+{
+"w": 2772,
+"h": "敏感",
+"zh": "我的皮肤很敏感，不能用这种东西。",
+"py": "Wǒ de pífū hěn mǐngǎn, bù néng yòng zhè zhǒng dōngxi.",
+"en": "My skin is very sensitive, so I can't use this kind of thing."
+},
+{
+"w": 2772,
+"h": "敏感",
+"zh": "年龄对她来说是个敏感的话题。",
+"py": "Niánlíng duì tā lái shuō shì gè mǐngǎn de huàtí.",
+"en": "Age is a sensitive topic for her."
+},
+{
+"w": 2774,
+"h": "名牌",
+"zh": "她喜欢买名牌衣服。",
+"py": "Tā xǐhuan mǎi míngpái yīfu.",
+"en": "She likes buying designer-brand clothes."
+},
+{
+"w": 2774,
+"h": "名牌",
+"zh": "他考上了一所名牌大学。",
+"py": "Tā kǎo shàng le yì suǒ míngpái dàxué.",
+"en": "He got into a prestigious university."
+},
+{
+"w": 2781,
+"h": "摸",
+"zh": "妈妈摸了摸孩子的头。",
+"py": "Māma mō le mō háizi de tóu.",
+"en": "The mother stroked her child's head."
+},
+{
+"w": 2781,
+"h": "摸",
+"zh": "房间里太黑了，我摸着墙找到了门。",
+"py": "Fángjiān li tài hēi le, wǒ mō zhe qiáng zhǎodào le mén.",
+"en": "The room was so dark that I felt my way along the wall to find the door."
+},
+{
+"w": 2786,
+"h": "目光",
+"zh": "大家的目光都集中在他身上。",
+"py": "Dàjiā de mùguāng dōu jízhōng zài tā shēnshang.",
+"en": "All eyes were on him."
+},
+{
+"w": 2786,
+"h": "目光",
+"zh": "做生意要有长远的目光。",
+"py": "Zuò shēngyi yào yǒu chángyuǎn de mùguāng.",
+"en": "Doing business requires long-term vision."
+},
+{
+"w": 2796,
+"h": "能干",
+"zh": "她又聪明又能干。",
+"py": "Tā yòu cōngming yòu nénggàn.",
+"en": "She's both smart and capable."
+},
+{
+"w": 2796,
+"h": "能干",
+"zh": "我们公司需要一个能干的经理。",
+"py": "Wǒmen gōngsī xūyào yí gè nénggàn de jīnglǐ.",
+"en": "Our company needs a capable manager."
+},
+{
+"w": 2799,
+"h": "年纪",
+"zh": "您今年多大年纪了？",
+"py": "Nín jīnnián duō dà niánjì le?",
+"en": "How old are you this year? (polite, to an older person)"
+},
+{
+"w": 2799,
+"h": "年纪",
+"zh": "他年纪不大，但是经验很丰富。",
+"py": "Tā niánjì bú dà, dànshì jīngyàn hěn fēngfù.",
+"en": "He's not old, but he has a lot of experience."
+},
+{
+"w": 2802,
+"h": "牛仔裤",
+"zh": "他穿着一条蓝色的牛仔裤。",
+"py": "Tā chuān zhe yì tiáo lánsè de niúzǎikù.",
+"en": "He's wearing a pair of blue jeans."
+},
+{
+"w": 2802,
+"h": "牛仔裤",
+"zh": "这条牛仔裤有点儿长了。",
+"py": "Zhè tiáo niúzǎikù yǒudiǎnr cháng le.",
+"en": "These jeans are a bit too long."
+},
+{
+"w": 2808,
+"h": "欧洲",
+"zh": "他打算明年去欧洲旅行。",
+"py": "Tā dǎsuàn míngnián qù Ōuzhōu lǚxíng.",
+"en": "He plans to travel to Europe next year."
+},
+{
+"w": 2808,
+"h": "欧洲",
+"zh": "这家公司的产品主要出口到欧洲。",
+"py": "Zhè jiā gōngsī de chǎnpǐn zhǔyào chūkǒu dào Ōuzhōu.",
+"en": "This company's products are mainly exported to Europe."
+},
+{
+"w": 2813,
+"h": "派出所",
+"zh": "他的钱包丢了，就去派出所报了警。",
+"py": "Tā de qiánbāo diū le, jiù qù pàichūsuǒ bào le jǐng.",
+"en": "He lost his wallet, so he went to the police station to report it."
+},
+{
+"w": 2813,
+"h": "派出所",
+"zh": "办身份证要去当地派出所。",
+"py": "Bàn shēnfènzhèng yào qù dāngdì pàichūsuǒ.",
+"en": "To get an ID card, you have to go to the local police station."
+},
+{
+"w": 2814,
+"h": "跑道",
+"zh": "运动员们已经站在跑道上了。",
+"py": "Yùndòngyuánmen yǐjīng zhàn zài pǎodào shang le.",
+"en": "The athletes are already standing on the track."
+},
+{
+"w": 2814,
+"h": "跑道",
+"zh": "飞机正在跑道上准备起飞。",
+"py": "Fēijī zhèngzài pǎodào shang zhǔnbèi qǐfēi.",
+"en": "The plane is on the runway getting ready to take off."
+},
+{
+"w": 2816,
+"h": "陪伴",
+"zh": "谢谢你这些年一直陪伴着我。",
+"py": "Xièxie nǐ zhèxiē nián yìzhí péibàn zhe wǒ.",
+"en": "Thank you for being by my side all these years."
+},
+{
+"w": 2816,
+"h": "陪伴",
+"zh": "对老人来说，最需要的是家人的陪伴。",
+"py": "Duì lǎorén lái shuō, zuì xūyào de shì jiārén de péibàn.",
+"en": "What older people need most is the company of their family."
+},
+{
+"w": 2821,
+"h": "配送",
+"zh": "这家超市可以免费配送。",
+"py": "Zhè jiā chāoshì kěyǐ miǎnfèi pèisòng.",
+"en": "This supermarket offers free delivery."
+},
+{
+"w": 2821,
+"h": "配送",
+"zh": "你在网上买的东西，今天下午就能配送到家。",
+"py": "Nǐ zài wǎngshang mǎi de dōngxi, jīntiān xiàwǔ jiù néng pèisòng dào jiā.",
+"en": "The things you bought online can be delivered to your home this afternoon."
+},
+{
+"w": 2829,
+"h": "骗",
+"zh": "你别骗我了，我知道真相。",
+"py": "Nǐ bié piàn wǒ le, wǒ zhīdao zhēnxiàng.",
+"en": "Stop lying to me; I know the truth."
+},
+{
+"w": 2829,
+"h": "骗",
+"zh": "他被人骗走了一万块钱。",
+"py": "Tā bèi rén piàn zǒu le yí wàn kuài qián.",
+"en": "He was cheated out of ten thousand yuan."
+},
+{
+"w": 2831,
+"h": "拼音",
+"zh": "学汉语一般先学拼音。",
+"py": "Xué Hànyǔ yìbān xiān xué pīnyīn.",
+"en": "When learning Chinese, you usually start with pinyin."
+},
+{
+"w": 2831,
+"h": "拼音",
+"zh": "这个字我不认识，你能写一下拼音吗？",
+"py": "Zhège zì wǒ bú rènshi, nǐ néng xiě yíxià pīnyīn ma?",
+"en": "I don't know this character. Could you write the pinyin for it?"
+},
+{
+"w": 2836,
+"h": "聘请",
+"zh": "公司聘请了一位外国专家。",
+"py": "Gōngsī pìnqǐng le yí wèi wàiguó zhuānjiā.",
+"en": "The company hired a foreign expert."
+},
+{
+"w": 2836,
+"h": "聘请",
+"zh": "学校打算聘请几位新老师。",
+"py": "Xuéxiào dǎsuàn pìnqǐng jǐ wèi xīn lǎoshī.",
+"en": "The school plans to hire several new teachers."
+},
+{
+"w": 2843,
+"h": "凭借",
+"zh": "他凭借自己的努力考上了大学。",
+"py": "Tā píngjiè zìjǐ de nǔlì kǎo shàng le dàxué.",
+"en": "He got into university through his own hard work."
+},
+{
+"w": 2843,
+"h": "凭借",
+"zh": "这部电影凭借有趣的故事吸引了很多观众。",
+"py": "Zhè bù diànyǐng píngjiè yǒuqù de gùshi xīyǐn le hěn duō guānzhòng.",
+"en": "This film attracted a large audience thanks to its interesting story."
+},
+{
+"w": 2847,
+"h": "平台",
+"zh": "这个网站是一个学习交流的平台。",
+"py": "Zhège wǎngzhàn shì yí gè xuéxí jiāoliú de píngtái.",
+"en": "This website is a platform for learning and exchange."
+},
+{
+"w": 2847,
+"h": "平台",
+"zh": "公司为年轻人提供了很好的发展平台。",
+"py": "Gōngsī wèi niánqīngrén tígōng le hěn hǎo de fāzhǎn píngtái.",
+"en": "The company gives young people a great platform for growth."
+},
+{
+"w": 2853,
+"h": "其",
+"zh": "这本书的作者及其家人都住在北京。",
+"py": "Zhè běn shū de zuòzhě jí qí jiārén dōu zhù zài Běijīng.",
+"en": "The author of this book and his family all live in Beijing."
+},
+{
+"w": 2853,
+"h": "其",
+"zh": "我们要了解这个问题，并找出其原因。",
+"py": "Wǒmen yào liǎojiě zhège wèntí, bìng zhǎochū qí yuányīn.",
+"en": "We need to understand this problem and find out its cause."
+},
+{
+"w": 2854,
+"h": "奇迹",
+"zh": "他能活下来真是一个奇迹。",
+"py": "Tā néng huó xiàlai zhēn shì yí gè qíjì.",
+"en": "It's truly a miracle that he survived."
+},
+{
+"w": 2854,
+"h": "奇迹",
+"zh": "长城是世界上的一大奇迹。",
+"py": "Chángchéng shì shìjiè shang de yí dà qíjì.",
+"en": "The Great Wall is one of the wonders of the world."
+},
+{
+"w": 2864,
+"h": "前来",
+"zh": "欢迎各位前来参观。",
+"py": "Huānyíng gè wèi qiánlái cānguān.",
+"en": "Everyone is welcome to come and visit."
+},
+{
+"w": 2864,
+"h": "前来",
+"zh": "很多人前来参加了这次会议。",
+"py": "Hěn duō rén qiánlái cānjiā le zhè cì huìyì.",
+"en": "Many people came to attend this conference."
+},
+{
+"w": 2880,
+"h": "亲朋好友",
+"zh": "他们结婚那天，请了很多亲朋好友。",
+"py": "Tāmen jiéhūn nà tiān, qǐng le hěn duō qīnpéng-hǎoyǒu.",
+"en": "On their wedding day, they invited lots of friends and family."
+},
+{
+"w": 2880,
+"h": "亲朋好友",
+"zh": "春节的时候，我们会去看望亲朋好友。",
+"py": "Chūnjié de shíhou, wǒmen huì qù kànwàng qīnpéng-hǎoyǒu.",
+"en": "During the Spring Festival, we visit friends and relatives."
+},
+{
+"w": 2882,
+"h": "亲情",
+"zh": "对我来说，亲情比金钱更重要。",
+"py": "Duì wǒ lái shuō, qīnqíng bǐ jīnqián gèng zhòngyào.",
+"en": "For me, family love matters more than money."
+},
+{
+"w": 2882,
+"h": "亲情",
+"zh": "这部电影讲的是一个关于亲情的故事。",
+"py": "Zhè bù diànyǐng jiǎng de shì yí gè guānyú qīnqíng de gùshi.",
+"en": "This film tells a story about family bonds."
+},
+{
+"w": 2883,
+"h": "亲人",
+"zh": "他在国外没有一个亲人。",
+"py": "Tā zài guówài méiyǒu yí gè qīnrén.",
+"en": "He doesn't have a single relative abroad."
+},
+{
+"w": 2883,
+"h": "亲人",
+"zh": "过年的时候，大家都想和亲人在一起。",
+"py": "Guònián de shíhou, dàjiā dōu xiǎng hé qīnrén zài yìqǐ.",
+"en": "At New Year, everyone wants to be with their family."
+},
+{
+"w": 2888,
+"h": "轻重",
+"zh": "这个孩子说话不知轻重。",
+"py": "Zhège háizi shuōhuà bù zhī qīngzhòng.",
+"en": "This child doesn't know what is appropriate to say."
+},
+{
+"w": 2888,
+"h": "轻重",
+"zh": "医生会根据病情的轻重来决定怎么治疗。",
+"py": "Yīshēng huì gēnjù bìngqíng de qīngzhòng lái juédìng zěnme zhìliáo.",
+"en": "The doctor decides on treatment according to how serious the illness is."
+},
+{
+"w": 2914,
+"h": "热量",
+"zh": "这种饼干热量很高，不要吃太多。",
+"py": "Zhè zhǒng bǐnggān rèliàng hěn gāo, búyào chī tài duō.",
+"en": "These biscuits are high in calories, so don't eat too many."
+},
+{
+"w": 2914,
+"h": "热量",
+"zh": "跑步一个小时能用掉不少热量。",
+"py": "Pǎobù yí gè xiǎoshí néng yòng diào bù shǎo rèliàng.",
+"en": "Running for an hour burns quite a lot of calories."
+},
+{
+"w": 2919,
+"h": "人际",
+"zh": "他很会处理人际关系。",
+"py": "Tā hěn huì chǔlǐ rénjì guānxi.",
+"en": "He is very good at handling relationships with people."
+},
+{
+"w": 2919,
+"h": "人际",
+"zh": "良好的人际交往对工作很有帮助。",
+"py": "Liánghǎo de rénjì jiāowǎng duì gōngzuò hěn yǒu bāngzhù.",
+"en": "Good interpersonal skills are very helpful at work."
+},
+{
+"w": 2931,
+"h": "日用品",
+"zh": "我去超市买了一些日用品。",
+"py": "Wǒ qù chāoshì mǎi le yìxiē rìyòngpǐn.",
+"en": "I went to the supermarket and bought some everyday items."
+},
+{
+"w": 2931,
+"h": "日用品",
+"zh": "这家小店卖各种日用品，价格也便宜。",
+"py": "Zhè jiā xiǎo diàn mài gè zhǒng rìyòngpǐn, jiàgé yě piányi.",
+"en": "This little shop sells all kinds of daily necessities, and the prices are low."
+},
+{
+"w": 2938,
+"h": "软",
+"zh": "这张床太软了，我睡不习惯。",
+"py": "Zhè zhāng chuáng tài ruǎn le, wǒ shuì bu xíguàn.",
+"en": "This bed is too soft; I can't get used to sleeping on it."
+},
+{
+"w": 2938,
+"h": "软",
+"zh": "他这个人心太软，别人一求他就答应了。",
+"py": "Tā zhège rén xīn tài ruǎn, biérén yì qiú tā jiù dāying le.",
+"en": "He's too soft-hearted; he says yes as soon as anyone asks him for something."
+},
+{
+"w": 2942,
+"h": "赛场",
+"zh": "运动员们走进了赛场。",
+"py": "Yùndòngyuánmen zǒu jìn le sàichǎng.",
+"en": "The athletes walked into the arena."
+},
+{
+"w": 2942,
+"h": "赛场",
+"zh": "赛场上的观众都站起来为他加油。",
+"py": "Sàichǎng shang de guānzhòng dōu zhàn qǐlai wèi tā jiāyóu.",
+"en": "The spectators in the stadium all stood up to cheer him on."
+},
+{
+"w": 2950,
+"h": "删除",
+"zh": "我不小心把那张照片删除了。",
+"py": "Wǒ bù xiǎoxīn bǎ nà zhāng zhàopiàn shānchú le.",
+"en": "I accidentally deleted that photo."
+},
+{
+"w": 2950,
+"h": "删除",
+"zh": "请删除文章中不必要的句子。",
+"py": "Qǐng shānchú wénzhāng zhōng bú bìyào de jùzi.",
+"en": "Please delete the unnecessary sentences in the article."
+},
+{
+"w": 2958,
+"h": "商家",
+"zh": "节日期间，很多商家都在打折。",
+"py": "Jiérì qījiān, hěn duō shāngjiā dōu zài dǎzhé.",
+"en": "During the holidays, many merchants offer discounts."
+},
+{
+"w": 2958,
+"h": "商家",
+"zh": "如果东西有问题，可以联系商家退货。",
+"py": "Rúguǒ dōngxi yǒu wèntí, kěyǐ liánxì shāngjiā tuìhuò.",
+"en": "If there's a problem with the item, you can contact the seller to return it."
+},
+{
+"w": 2963,
+"h": "上传",
+"zh": "我把旅行的照片上传到了网上。",
+"py": "Wǒ bǎ lǚxíng de zhàopiàn shàngchuán dào le wǎngshang.",
+"en": "I uploaded my travel photos online."
+},
+{
+"w": 2963,
+"h": "上传",
+"zh": "请在周五之前上传你的作业。",
+"py": "Qǐng zài zhōuwǔ zhīqián shàngchuán nǐ de zuòyè.",
+"en": "Please upload your homework before Friday."
+},
+{
+"w": 2979,
+"h": "伸",
+"zh": "他伸出手来跟我握手。",
+"py": "Tā shēn chū shǒu lái gēn wǒ wòshǒu.",
+"en": "He held out his hand to shake mine."
+},
+{
+"w": 2979,
+"h": "伸",
+"zh": "坐车的时候不要把头伸出窗外。",
+"py": "Zuò chē de shíhou búyào bǎ tóu shēn chū chuāng wài.",
+"en": "Don't stick your head out of the window when you're in a vehicle."
+},
+{
+"w": 2982,
+"h": "身份",
+"zh": "进门前请出示你的身份证。",
+"py": "Jìn mén qián qǐng chūshì nǐ de shēnfènzhèng.",
+"en": "Please show your ID card before entering."
+},
+{
+"w": 2982,
+"h": "身份",
+"zh": "他以老师的身份参加了这次会议。",
+"py": "Tā yǐ lǎoshī de shēnfèn cānjiā le zhè cì huìyì.",
+"en": "He attended this meeting in his capacity as a teacher."
+},
+{
+"w": 2991,
+"h": "生存",
+"zh": "没有水，人就无法生存。",
+"py": "Méiyǒu shuǐ, rén jiù wúfǎ shēngcún.",
+"en": "Without water, people cannot survive."
+},
+{
+"w": 2991,
+"h": "生存",
+"zh": "这些动物的生存环境越来越差。",
+"py": "Zhèxiē dòngwù de shēngcún huánjìng yuè lái yuè chà.",
+"en": "The habitat of these animals is getting worse and worse."
+},
+{
+"w": 2995,
+"h": "生物",
+"zh": "地球上有各种各样的生物。",
+"py": "Dìqiú shang yǒu gè zhǒng gè yàng de shēngwù.",
+"en": "There are all kinds of living things on Earth."
+},
+{
+"w": 2995,
+"h": "生物",
+"zh": "她在大学里学的是生物。",
+"py": "Tā zài dàxué li xué de shì shēngwù.",
+"en": "She studied biology at university."
+},
+{
+"w": 2996,
+"h": "生肖",
+"zh": "你的生肖是什么？我属龙。",
+"py": "Nǐ de shēngxiào shì shénme? Wǒ shǔ lóng.",
+"en": "What's your Chinese zodiac sign? I'm a Dragon."
+},
+{
+"w": 2996,
+"h": "生肖",
+"zh": "中国有十二个生肖，每年一个。",
+"py": "Zhōngguó yǒu shí'èr gè shēngxiào, měi nián yí gè.",
+"en": "China has twelve zodiac animals, one for each year."
+},
+{
+"w": 2999,
+"h": "省份",
+"zh": "中国一共有多少个省份？",
+"py": "Zhōngguó yígòng yǒu duōshao gè shěngfèn?",
+"en": "How many provinces does China have in total?"
+},
+{
+"w": 2999,
+"h": "省份",
+"zh": "他去过中国的很多省份。",
+"py": "Tā qù guo Zhōngguó de hěn duō shěngfèn.",
+"en": "He has been to many provinces in China."
+},
+{
+"w": 3000,
+"h": "省会",
+"zh": "你知道这个省的省会是哪个城市吗？",
+"py": "Nǐ zhīdao zhège shěng de shěnghuì shì nǎge chéngshì ma?",
+"en": "Do you know which city is the capital of this province?"
+},
+{
+"w": 3000,
+"h": "省会",
+"zh": "他在省会城市找到了一份工作。",
+"py": "Tā zài shěnghuì chéngshì zhǎodào le yí fèn gōngzuò.",
+"en": "He found a job in the provincial capital."
+},
+{
+"w": 3005,
+"h": "失恋",
+"zh": "他最近失恋了，心情很不好。",
+"py": "Tā zuìjìn shīliàn le, xīnqíng hěn bù hǎo.",
+"en": "He recently went through a breakup and is in a bad mood."
+},
+{
+"w": 3005,
+"h": "失恋",
+"zh": "失恋以后，她一个人去旅行了。",
+"py": "Shīliàn yǐhòu, tā yí gè rén qù lǚxíng le.",
+"en": "After her breakup, she went traveling on her own."
+},
+{
+"w": 3006,
+"h": "失眠",
+"zh": "我最近压力大，经常失眠。",
+"py": "Wǒ zuìjìn yālì dà, jīngcháng shīmián.",
+"en": "I've been under a lot of stress lately and often can't sleep."
+},
+{
+"w": 3006,
+"h": "失眠",
+"zh": "睡前喝咖啡容易失眠。",
+"py": "Shuì qián hē kāfēi róngyì shīmián.",
+"en": "Drinking coffee before bed can easily cause insomnia."
+},
+{
+"w": 3010,
+"h": "时差",
+"zh": "中国和美国有十几个小时的时差。",
+"py": "Zhōngguó hé Měiguó yǒu shí jǐ gè xiǎoshí de shíchā.",
+"en": "There's a time difference of more than ten hours between China and the US."
+},
+{
+"w": 3010,
+"h": "时差",
+"zh": "我刚从国外回来，还在倒时差。",
+"py": "Wǒ gāng cóng guówài huílai, hái zài dǎo shíchā.",
+"en": "I just got back from abroad and I'm still getting over jet lag."
+},
+{
+"w": 3024,
+"h": "实用",
+"zh": "这个包又好看又实用。",
+"py": "Zhège bāo yòu hǎokàn yòu shíyòng.",
+"en": "This bag is both good-looking and practical."
+},
+{
+"w": 3024,
+"h": "实用",
+"zh": "这本书教了很多实用的方法。",
+"py": "Zhè běn shū jiāo le hěn duō shíyòng de fāngfǎ.",
+"en": "This book teaches many practical methods."
+},
+{
+"w": 3025,
+"h": "食用",
+"zh": "这种水果洗干净后可以直接食用。",
+"py": "Zhè zhǒng shuǐguǒ xǐ gānjìng hòu kěyǐ zhíjiē shíyòng.",
+"en": "This fruit can be eaten straight away after washing."
+},
+{
+"w": 3025,
+"h": "食用",
+"zh": "请在保质期内食用。",
+"py": "Qǐng zài bǎozhìqī nèi shíyòng.",
+"en": "Please consume before the expiry date."
+},
+{
+"w": 3036,
+"h": "视为",
+"zh": "他把这次失败视为一次学习的机会。",
+"py": "Tā bǎ zhè cì shībài shìwéi yí cì xuéxí de jīhuì.",
+"en": "He views this failure as a learning opportunity."
+},
+{
+"w": 3036,
+"h": "视为",
+"zh": "在中国，红色被视为好运的颜色。",
+"py": "Zài Zhōngguó, hóngsè bèi shìwéi hǎoyùn de yánsè.",
+"en": "In China, red is regarded as a lucky color."
+},
+{
+"w": 3041,
+"h": "试用",
+"zh": "这款新产品可以免费试用一个月。",
+"py": "Zhè kuǎn xīn chǎnpǐn kěyǐ miǎnfèi shìyòng yí gè yuè.",
+"en": "You can try this new product free for a month."
+},
+{
+"w": 3041,
+"h": "试用",
+"zh": "新员工有三个月的试用期。",
+"py": "Xīn yuángōng yǒu sān gè yuè de shìyòngqī.",
+"en": "New employees have a three-month probation period."
+},
+{
+"w": 3054,
+"h": "售价",
+"zh": "这款手机的售价是三千元。",
+"py": "Zhè kuǎn shǒujī de shòujià shì sānqiān yuán.",
+"en": "This phone sells for 3,000 yuan."
+},
+{
+"w": 3054,
+"h": "售价",
+"zh": "网上的售价比商店便宜很多。",
+"py": "Wǎngshang de shòujià bǐ shāngdiàn piányi hěn duō.",
+"en": "The online price is much cheaper than in the shops."
+},
+{
+"w": 3060,
+"h": "舒适",
+"zh": "这家宾馆的房间干净舒适。",
+"py": "Zhè jiā bīnguǎn de fángjiān gānjìng shūshì.",
+"en": "The rooms in this hotel are clean and comfortable."
+},
+{
+"w": 3060,
+"h": "舒适",
+"zh": "这双鞋穿起来非常舒适。",
+"py": "Zhè shuāng xié chuān qǐlai fēicháng shūshì.",
+"en": "These shoes are very comfortable to wear."
+},
+{
+"w": 3074,
+"h": "顺",
+"zh": "你顺着这条路一直走，就能看到银行。",
+"py": "Nǐ shùn zhe zhè tiáo lù yìzhí zǒu, jiù néng kàndào yínháng.",
+"en": "Follow this road straight ahead and you'll see the bank."
+},
+{
+"w": 3074,
+"h": "顺",
+"zh": "孩子已经长大了，不能什么事都顺着他。",
+"py": "Háizi yǐjīng zhǎngdà le, bù néng shénme shì dōu shùn zhe tā.",
+"en": "The child has grown up; you can't give in to him on everything."
+},
+{
+"w": 3095,
+"h": "损失",
+"zh": "这次大火给公司带来了很大的损失。",
+"py": "Zhè cì dà huǒ gěi gōngsī dài lái le hěn dà de sǔnshī.",
+"en": "The big fire caused the company heavy losses."
+},
+{
+"w": 3095,
+"h": "损失",
+"zh": "因为天气不好，农民损失了很多粮食。",
+"py": "Yīnwèi tiānqì bù hǎo, nóngmín sǔnshī le hěn duō liángshi.",
+"en": "Because of the bad weather, farmers lost a lot of grain."
+},
+{
+"w": 3100,
+"h": "他人",
+"zh": "我们应该尊重他人的选择。",
+"py": "Wǒmen yīnggāi zūnzhòng tārén de xuǎnzé.",
+"en": "We should respect other people's choices."
+},
+{
+"w": 3100,
+"h": "他人",
+"zh": "不要把自己的想法强加给他人。",
+"py": "Búyào bǎ zìjǐ de xiǎngfǎ qiángjiā gěi tārén.",
+"en": "Don't force your ideas on others."
+},
+{
+"w": 3127,
+"h": "甜品",
+"zh": "吃完饭，我们再点一个甜品吧。",
+"py": "Chī wán fàn, wǒmen zài diǎn yí gè tiánpǐn ba.",
+"en": "After the meal, let's order a dessert."
+},
+{
+"w": 3127,
+"h": "甜品",
+"zh": "这家店的甜品很有名。",
+"py": "Zhè jiā diàn de tiánpǐn hěn yǒumíng.",
+"en": "This shop's desserts are very famous."
+},
+{
+"w": 3131,
+"h": "调皮",
+"zh": "这个孩子很调皮，一刻也不停。",
+"py": "Zhège háizi hěn tiáopí, yí kè yě bù tíng.",
+"en": "This child is very naughty and never stops for a moment."
+},
+{
+"w": 3131,
+"h": "调皮",
+"zh": "小猫调皮地抓住了我的手。",
+"py": "Xiǎo māo tiáopí de zhuā zhù le wǒ de shǒu.",
+"en": "The kitten playfully grabbed my hand."
+},
+{
+"w": 3133,
+"h": "挑战",
+"zh": "这份工作对我来说是一个很大的挑战。",
+"py": "Zhè fèn gōngzuò duì wǒ lái shuō shì yí gè hěn dà de tiǎozhàn.",
+"en": "This job is a big challenge for me."
+},
+{
+"w": 3133,
+"h": "挑战",
+"zh": "他喜欢挑战自己，去做没做过的事。",
+"py": "Tā xǐhuan tiǎozhàn zìjǐ, qù zuò méi zuò guo de shì.",
+"en": "He likes to challenge himself by doing things he's never done."
+},
+{
+"w": 3136,
+"h": "贴",
+"zh": "过年的时候，家家户户都贴春联。",
+"py": "Guònián de shíhou, jiājiā-hùhù dōu tiē chūnlián.",
+"en": "At New Year, every household puts up Spring Festival couplets."
+},
+{
+"w": 3136,
+"h": "贴",
+"zh": "他在信封上贴了一张邮票。",
+"py": "Tā zài xìnfēng shang tiē le yì zhāng yóupiào.",
+"en": "He stuck a stamp on the envelope."
+},
+{
+"w": 3143,
+"h": "同一",
+"zh": "我们住在同一个城市。",
+"py": "Wǒmen zhù zài tóng yí gè chéngshì.",
+"en": "We live in the same city."
+},
+{
+"w": 3143,
+"h": "同一",
+"zh": "他们是在同一天出生的。",
+"py": "Tāmen shì zài tóngyī tiān chūshēng de.",
+"en": "They were born on the same day."
+},
+{
+"w": 3155,
+"h": "兔子",
+"zh": "我家养了一只白兔子。",
+"py": "Wǒ jiā yǎng le yì zhī bái tùzi.",
+"en": "My family keeps a white rabbit."
+},
+{
+"w": 3155,
+"h": "兔子",
+"zh": "兔子跑得很快，一下就不见了。",
+"py": "Tùzi pǎo de hěn kuài, yíxià jiù bú jiàn le.",
+"en": "The hare ran so fast it vanished in an instant."
+},
+{
+"w": 3164,
+"h": "退还",
+"zh": "如果您不满意，我们会退还全部费用。",
+"py": "Rúguǒ nín bù mǎnyì, wǒmen huì tuìhuán quánbù fèiyòng.",
+"en": "If you're not satisfied, we'll refund the full amount."
+},
+{
+"w": 3164,
+"h": "退还",
+"zh": "借的书看完以后要按时退还。",
+"py": "Jiè de shū kàn wán yǐhòu yào ànshí tuìhuán.",
+"en": "Borrowed books must be returned on time once you've finished them."
+},
+{
+"w": 3166,
+"h": "拖鞋",
+"zh": "进门请换上拖鞋。",
+"py": "Jìn mén qǐng huàn shang tuōxié.",
+"en": "Please change into slippers when you come in."
+},
+{
+"w": 3166,
+"h": "拖鞋",
+"zh": "穿拖鞋开车很危险。",
+"py": "Chuān tuōxié kāichē hěn wēixiǎn.",
+"en": "Driving in slippers is dangerous."
+},
+{
+"w": 3170,
+"h": "外婆",
+"zh": "我小时候是外婆带大的。",
+"py": "Wǒ xiǎo shíhou shì wàipó dài dà de.",
+"en": "I was raised by my grandmother when I was little."
+},
+{
+"w": 3170,
+"h": "外婆",
+"zh": "外婆做的饭最好吃。",
+"py": "Wàipó zuò de fàn zuì hǎochī.",
+"en": "Grandma's cooking is the best."
+},
+{
+"w": 3171,
+"h": "外形",
+"zh": "这辆车的外形很漂亮。",
+"py": "Zhè liàng chē de wàixíng hěn piàoliang.",
+"en": "This car has a beautiful design."
+},
+{
+"w": 3171,
+"h": "外形",
+"zh": "这两个杯子外形一样，颜色不同。",
+"py": "Zhè liǎng gè bēizi wàixíng yíyàng, yánsè bùtóng.",
+"en": "These two cups have the same shape but different colors."
+},
+{
+"w": 3172,
+"h": "弯",
+"zh": "他弯下腰捡起了地上的钱包。",
+"py": "Tā wān xià yāo jiǎn qǐ le dìshang de qiánbāo.",
+"en": "He bent down and picked up the wallet from the ground."
+},
+{
+"w": 3172,
+"h": "弯",
+"zh": "山路很弯，开车要小心。",
+"py": "Shānlù hěn wān, kāichē yào xiǎoxīn.",
+"en": "The mountain road is very winding, so drive carefully."
+},
+{
+"w": 3187,
+"h": "违反",
+"zh": "他违反了交通规则，被罚款了。",
+"py": "Tā wéifǎn le jiāotōng guīzé, bèi fákuǎn le.",
+"en": "He broke the traffic rules and was fined."
+},
+{
+"w": 3187,
+"h": "违反",
+"zh": "这样做违反了公司的规定。",
+"py": "Zhèyàng zuò wéifǎn le gōngsī de guīdìng.",
+"en": "Doing this violates company regulations."
+},
+{
+"w": 3202,
+"h": "问卷",
+"zh": "请大家花五分钟填一下这份问卷。",
+"py": "Qǐng dàjiā huā wǔ fēnzhōng tián yíxià zhè fèn wènjuàn.",
+"en": "Please take five minutes to fill out this questionnaire."
+},
+{
+"w": 3202,
+"h": "问卷",
+"zh": "我们发了五百份问卷，收回了四百多份。",
+"py": "Wǒmen fā le wǔbǎi fèn wènjuàn, shōu huí le sìbǎi duō fèn.",
+"en": "We sent out 500 questionnaires and got back more than 400."
+},
+{
+"w": 3204,
+"h": "卧室",
+"zh": "我的卧室在二楼。",
+"py": "Wǒ de wòshì zài èr lóu.",
+"en": "My bedroom is on the second floor."
+},
+{
+"w": 3204,
+"h": "卧室",
+"zh": "这套房子有三间卧室。",
+"py": "Zhè tào fángzi yǒu sān jiān wòshì.",
+"en": "This apartment has three bedrooms."
+},
+{
+"w": 3208,
+"h": "无数",
+"zh": "天上有无数颗星星。",
+"py": "Tiānshang yǒu wúshù kē xīngxing.",
+"en": "There are countless stars in the sky."
+},
+{
+"w": 3208,
+"h": "无数",
+"zh": "他失败了无数次，但从来没有放弃。",
+"py": "Tā shībài le wúshù cì, dàn cónglái méiyǒu fàngqì.",
+"en": "He failed countless times but never gave up."
+},
+{
+"w": 3212,
+"h": "武术",
+"zh": "他从小就跟爷爷学习武术。",
+"py": "Tā cóng xiǎo jiù gēn yéye xuéxí wǔshù.",
+"en": "He has been learning martial arts from his grandfather since he was small."
+},
+{
+"w": 3212,
+"h": "武术",
+"zh": "中国武术在世界上很有名。",
+"py": "Zhōngguó wǔshù zài shìjiè shang hěn yǒumíng.",
+"en": "Chinese martial arts are famous all over the world."
+},
+{
+"w": 3215,
+"h": "雾",
+"zh": "今天早上雾很大，看不清前面的路。",
+"py": "Jīntiān zǎoshang wù hěn dà, kàn bu qīng qiánmiàn de lù.",
+"en": "The fog was so thick this morning that you couldn't see the road ahead."
+},
+{
+"w": 3215,
+"h": "雾",
+"zh": "因为有大雾，机场关闭了。",
+"py": "Yīnwèi yǒu dà wù, jīchǎng guānbì le.",
+"en": "The airport was closed because of heavy fog."
+},
+{
+"w": 3217,
+"h": "物理",
+"zh": "我高中时物理成绩最好。",
+"py": "Wǒ gāozhōng shí wùlǐ chéngjì zuì hǎo.",
+"en": "In high school, physics was my best subject."
+},
+{
+"w": 3217,
+"h": "物理",
+"zh": "他是一位有名的物理学家。",
+"py": "Tā shì yí wèi yǒumíng de wùlǐxuéjiā.",
+"en": "He is a famous physicist."
+},
+{
+"w": 3224,
+"h": "西装",
+"zh": "他今天穿了一套黑色的西装。",
+"py": "Tā jīntiān chuān le yí tào hēisè de xīzhuāng.",
+"en": "He's wearing a black suit today."
+},
+{
+"w": 3224,
+"h": "西装",
+"zh": "去面试最好穿西装。",
+"py": "Qù miànshì zuìhǎo chuān xīzhuāng.",
+"en": "It's best to wear a suit to an interview."
+},
+{
+"w": 3246,
+"h": "乡",
+"zh": "他离开家乡已经十年了。",
+"py": "Tā líkāi jiāxiāng yǐjīng shí nián le.",
+"en": "It's been ten years since he left his hometown."
+},
+{
+"w": 3246,
+"h": "乡",
+"zh": "越来越多的年轻人从城里回到乡下。",
+"py": "Yuè lái yuè duō de niánqīngrén cóng chéng li huí dào xiāngxià.",
+"en": "More and more young people are moving from the city back to the countryside."
+},
+{
+"w": 3250,
+"h": "相对",
+"zh": "这里的房子相对便宜一些。",
+"py": "Zhèlǐ de fángzi xiāngduì piányi yìxiē.",
+"en": "Housing here is relatively cheap."
+},
+{
+"w": 3250,
+"h": "相对",
+"zh": "这个问题相对来说比较简单。",
+"py": "Zhège wèntí xiāngduì lái shuō bǐjiào jiǎndān.",
+"en": "This question is relatively simple."
+},
+{
+"w": 3255,
+"h": "享受",
+"zh": "周末我喜欢在家享受安静的时光。",
+"py": "Zhōumò wǒ xǐhuan zài jiā xiǎngshòu ānjìng de shíguāng.",
+"en": "On weekends I like to enjoy some quiet time at home."
+},
+{
+"w": 3255,
+"h": "享受",
+"zh": "退休以后，他开始享受生活。",
+"py": "Tuìxiū yǐhòu, tā kāishǐ xiǎngshòu shēnghuó.",
+"en": "After retiring, he started to enjoy life."
+},
+{
+"w": 3257,
+"h": "相册",
+"zh": "我们一起看看小时候的相册吧。",
+"py": "Wǒmen yìqǐ kànkan xiǎo shíhou de xiàngcè ba.",
+"en": "Let's look through our childhood photo albums together."
+},
+{
+"w": 3257,
+"h": "相册",
+"zh": "他把旅行的照片放进了手机相册。",
+"py": "Tā bǎ lǚxíng de zhàopiàn fàng jìn le shǒujī xiàngcè.",
+"en": "He put his travel photos in his phone's album."
+},
+{
+"w": 3260,
+"h": "向上",
+"zh": "他是一个积极向上的年轻人。",
+"py": "Tā shì yí gè jījí xiàngshàng de niánqīngrén.",
+"en": "He is a positive, upbeat young man."
+},
+{
+"w": 3260,
+"h": "向上",
+"zh": "请把这一面向上放。",
+"py": "Qǐng bǎ zhè yí miàn xiàngshàng fàng.",
+"en": "Please put it with this side facing up."
+},
+{
+"w": 3266,
+"h": "销量",
+"zh": "这款手机的销量非常好。",
+"py": "Zhè kuǎn shǒujī de xiāoliàng fēicháng hǎo.",
+"en": "This phone is selling very well."
+},
+{
+"w": 3266,
+"h": "销量",
+"zh": "今年汽车的销量比去年增长了百分之十。",
+"py": "Jīnnián qìchē de xiāoliàng bǐ qùnián zēngzhǎng le bǎi fēn zhī shí.",
+"en": "Car sales this year rose ten percent compared with last year."
+},
+{
+"w": 3268,
+"h": "销售",
+"zh": "他在一家公司做销售工作。",
+"py": "Tā zài yì jiā gōngsī zuò xiāoshòu gōngzuò.",
+"en": "He works in sales at a company."
+},
+{
+"w": 3268,
+"h": "销售",
+"zh": "这种产品主要在网上销售。",
+"py": "Zhè zhǒng chǎnpǐn zhǔyào zài wǎngshang xiāoshòu.",
+"en": "This product is mainly sold online."
+},
+{
+"w": 3273,
+"h": "斜",
+"zh": "墙上的画挂斜了。",
+"py": "Qiáng shang de huà guà xié le.",
+"en": "The picture on the wall is hanging crooked."
+},
+{
+"w": 3273,
+"h": "斜",
+"zh": "他的字写得有点儿斜。",
+"py": "Tā de zì xiě de yǒudiǎnr xié.",
+"en": "His handwriting slants a bit."
+},
+{
+"w": 3280,
+"h": "欣赏",
+"zh": "我们站在山上欣赏美丽的风景。",
+"py": "Wǒmen zhàn zài shān shang xīnshǎng měilì de fēngjǐng.",
+"en": "We stood on the mountain admiring the beautiful scenery."
+},
+{
+"w": 3280,
+"h": "欣赏",
+"zh": "老板很欣赏他的工作能力。",
+"py": "Lǎobǎn hěn xīnshǎng tā de gōngzuò nénglì.",
+"en": "The boss really appreciates his ability at work."
+},
+{
+"w": 3303,
+"h": "需",
+"zh": "办这个手续需带身份证。",
+"py": "Bàn zhège shǒuxù xū dài shēnfènzhèng.",
+"en": "You need to bring your ID card for this procedure."
+},
+{
+"w": 3303,
+"h": "需",
+"zh": "这件事还需大家共同努力。",
+"py": "Zhè jiàn shì hái xū dàjiā gòngtóng nǔlì.",
+"en": "This still requires everyone's joint effort."
+},
+{
+"w": 3310,
+"h": "学科",
+"zh": "数学是一门很重要的学科。",
+"py": "Shùxué shì yì mén hěn zhòngyào de xuékē.",
+"en": "Mathematics is a very important subject."
+},
+{
+"w": 3310,
+"h": "学科",
+"zh": "这所大学有很多不同的学科。",
+"py": "Zhè suǒ dàxué yǒu hěn duō bùtóng de xuékē.",
+"en": "This university offers many different disciplines."
+},
+{
+"w": 3311,
+"h": "学历",
+"zh": "这份工作要求大学以上学历。",
+"py": "Zhè fèn gōngzuò yāoqiú dàxué yǐshàng xuélì.",
+"en": "This job requires at least a university degree."
+},
+{
+"w": 3311,
+"h": "学历",
+"zh": "学历并不能代表一个人的能力。",
+"py": "Xuélì bìng bù néng dàibiǎo yí gè rén de nénglì.",
+"en": "Academic qualifications don't necessarily reflect a person's ability."
+},
+{
+"w": 3315,
+"h": "雪糕",
+"zh": "天太热了，我想吃一根雪糕。",
+"py": "Tiān tài rè le, wǒ xiǎng chī yì gēn xuěgāo.",
+"en": "It's so hot; I want an ice-cream bar."
+},
+{
+"w": 3315,
+"h": "雪糕",
+"zh": "冬天吃雪糕，你不怕冷吗？",
+"py": "Dōngtiān chī xuěgāo, nǐ bú pà lěng ma?",
+"en": "Eating ice cream in winter, aren't you afraid of getting cold?"
+},
+{
+"w": 3322,
+"h": "压岁钱",
+"zh": "过年的时候，孩子们都能收到压岁钱。",
+"py": "Guònián de shíhou, háizimen dōu néng shōudào yāsuìqián.",
+"en": "At New Year, children all receive lucky money."
+},
+{
+"w": 3322,
+"h": "压岁钱",
+"zh": "他用压岁钱买了一台电脑。",
+"py": "Tā yòng yāsuìqián mǎi le yì tái diànnǎo.",
+"en": "He bought a computer with his New Year money."
+},
+{
+"w": 3325,
+"h": "沿",
+"zh": "我们沿着河边散步。",
+"py": "Wǒmen yán zhe hébiān sànbù.",
+"en": "We took a walk along the river."
+},
+{
+"w": 3325,
+"h": "沿",
+"zh": "沿这条路一直往前走，就到火车站了。",
+"py": "Yán zhè tiáo lù yìzhí wǎng qián zǒu, jiù dào huǒchēzhàn le.",
+"en": "Go straight along this road and you'll reach the train station."
+},
+{
+"w": 3328,
+"h": "严肃",
+"zh": "老师的表情很严肃。",
+"py": "Lǎoshī de biǎoqíng hěn yánsù.",
+"en": "The teacher's expression was very serious."
+},
+{
+"w": 3328,
+"h": "严肃",
+"zh": "他严肃地批评了我。",
+"py": "Tā yánsù de pīpíng le wǒ.",
+"en": "He criticized me sternly."
+},
+{
+"w": 3334,
+"h": "样式",
+"zh": "这件衣服的样式很新。",
+"py": "Zhè jiàn yīfu de yàngshì hěn xīn.",
+"en": "This piece of clothing has a very modern style."
+},
+{
+"w": 3334,
+"h": "样式",
+"zh": "这家店的家具样式很多，你可以慢慢挑。",
+"py": "Zhè jiā diàn de jiājù yàngshì hěn duō, nǐ kěyǐ mànmàn tiāo.",
+"en": "This shop has lots of furniture styles, so take your time choosing."
+},
+{
+"w": 3357,
+"h": "一路",
+"zh": "祝你一路平安！",
+"py": "Zhù nǐ yílù píng'ān!",
+"en": "Have a safe journey!"
+},
+{
+"w": 3357,
+"h": "一路",
+"zh": "我们一路上说说笑笑，很快就到了。",
+"py": "Wǒmen yílù shang shuōshuō-xiàoxiào, hěn kuài jiù dào le.",
+"en": "We chatted and laughed all the way and arrived in no time."
+},
+{
+"w": 3397,
+"h": "悠久",
+"zh": "中国有悠久的历史。",
+"py": "Zhōngguó yǒu yōujiǔ de lìshǐ.",
+"en": "China has a long history."
+},
+{
+"w": 3397,
+"h": "悠久",
+"zh": "这所大学有着悠久的传统。",
+"py": "Zhè suǒ dàxué yǒu zhe yōujiǔ de chuántǒng.",
+"en": "This university has a long-standing tradition."
+},
+{
+"w": 3402,
+"h": "由此",
+"zh": "他每天都来得最早，由此可见他很认真。",
+"py": "Tā měi tiān dōu lái de zuì zǎo, yóu cǐ kějiàn tā hěn rènzhēn.",
+"en": "He arrives first every day, which shows how conscientious he is."
+},
+{
+"w": 3402,
+"h": "由此",
+"zh": "两个人吵了一架，由此产生了很多误会。",
+"py": "Liǎng gè rén chǎo le yí jià, yóu cǐ chǎnshēng le hěn duō wùhuì.",
+"en": "The two of them had a quarrel, which led to many misunderstandings."
+},
+{
+"w": 3403,
+"h": "邮寄",
+"zh": "我把礼物邮寄给了在国外的朋友。",
+"py": "Wǒ bǎ lǐwù yóujì gěi le zài guówài de péngyou.",
+"en": "I mailed the gift to my friend abroad."
+},
+{
+"w": 3403,
+"h": "邮寄",
+"zh": "这些材料可以邮寄，也可以亲自送来。",
+"py": "Zhèxiē cáiliào kěyǐ yóujì, yě kěyǐ qīnzì sòng lái.",
+"en": "These documents can be mailed or delivered in person."
+},
+{
+"w": 3413,
+"h": "有益",
+"zh": "适当运动对身体有益。",
+"py": "Shìdàng yùndòng duì shēntǐ yǒuyì.",
+"en": "Moderate exercise is good for your health."
+},
+{
+"w": 3413,
+"h": "有益",
+"zh": "读书是一种有益的活动。",
+"py": "Dú shū shì yì zhǒng yǒuyì de huódòng.",
+"en": "Reading is a beneficial activity."
+},
+{
+"w": 3414,
+"h": "有助于",
+"zh": "多听多说有助于提高口语水平。",
+"py": "Duō tīng duō shuō yǒuzhùyú tígāo kǒuyǔ shuǐpíng.",
+"en": "Listening and speaking a lot helps improve your spoken language."
+},
+{
+"w": 3414,
+"h": "有助于",
+"zh": "早睡早起有助于身体健康。",
+"py": "Zǎo shuì zǎo qǐ yǒuzhùyú shēntǐ jiànkāng.",
+"en": "Going to bed early and getting up early is good for your health."
+},
+{
+"w": 3417,
+"h": "语气",
+"zh": "他说话的语气很不客气。",
+"py": "Tā shuōhuà de yǔqì hěn bú kèqi.",
+"en": "His tone of voice was very rude."
+},
+{
+"w": 3417,
+"h": "语气",
+"zh": "你跟老人说话，语气要温和一点儿。",
+"py": "Nǐ gēn lǎorén shuōhuà, yǔqì yào wēnhé yìdiǎnr.",
+"en": "When you talk to elderly people, use a gentler tone."
+},
+{
+"w": 3419,
+"h": "语文",
+"zh": "她是我们班的语文老师。",
+"py": "Tā shì wǒmen bān de yǔwén lǎoshī.",
+"en": "She is our class's Chinese teacher."
+},
+{
+"w": 3419,
+"h": "语文",
+"zh": "我这次语文考了九十分。",
+"py": "Wǒ zhè cì yǔwén kǎo le jiǔshí fēn.",
+"en": "I got 90 points in Chinese this time."
+},
+{
+"w": 3428,
+"h": "原",
+"zh": "他是我们公司的原经理。",
+"py": "Tā shì wǒmen gōngsī de yuán jīnglǐ.",
+"en": "He is our company's former manager."
+},
+{
+"w": 3428,
+"h": "原",
+"zh": "请把东西放回原来的地方。",
+"py": "Qǐng bǎ dōngxi fàng huí yuánlái de dìfang.",
+"en": "Please put things back where they were."
+},
+{
+"w": 3438,
+"h": "运费",
+"zh": "买满一百元就不用付运费。",
+"py": "Mǎi mǎn yìbǎi yuán jiù búyòng fù yùnfèi.",
+"en": "Spend 100 yuan or more and you don't have to pay shipping."
+},
+{
+"w": 3438,
+"h": "运费",
+"zh": "寄到国外的运费比较贵。",
+"py": "Jì dào guówài de yùnfèi bǐjiào guì.",
+"en": "Shipping abroad is fairly expensive."
+},
+{
+"w": 3439,
+"h": "运气",
+"zh": "今天运气真好，一出门就打到车了。",
+"py": "Jīntiān yùnqi zhēn hǎo, yì chūmén jiù dǎ dào chē le.",
+"en": "I was really lucky today: I got a taxi the moment I stepped outside."
+},
+{
+"w": 3439,
+"h": "运气",
+"zh": "成功不能只靠运气，还要靠努力。",
+"py": "Chénggōng bù néng zhǐ kào yùnqi, hái yào kào nǔlì.",
+"en": "Success can't depend on luck alone; it also takes hard work."
+},
+{
+"w": 3455,
+"h": "增",
+"zh": "公司今年又增了两个部门。",
+"py": "Gōngsī jīnnián yòu zēng le liǎng gè bùmén.",
+"en": "The company added two more departments this year."
+},
+{
+"w": 3455,
+"h": "增",
+"zh": "这几年，来中国学习的留学生不断增多。",
+"py": "Zhè jǐ nián, lái Zhōngguó xuéxí de liúxuéshēng búduàn zēngduō.",
+"en": "In recent years, the number of international students coming to study in China has kept growing."
+},
+{
+"w": 3463,
+"h": "展出",
+"zh": "博物馆正在展出一批古代的画。",
+"py": "Bówùguǎn zhèngzài zhǎnchū yì pī gǔdài de huà.",
+"en": "The museum is currently exhibiting a collection of ancient paintings."
+},
+{
+"w": 3463,
+"h": "展出",
+"zh": "他的作品将在美术馆展出一个月。",
+"py": "Tā de zuòpǐn jiāng zài měishùguǎn zhǎnchū yí gè yuè.",
+"en": "His works will be on display at the art gallery for a month."
+},
+{
+"w": 3467,
+"h": "展现",
+"zh": "这部电影展现了农村生活的变化。",
+"py": "Zhè bù diànyǐng zhǎnxiàn le nóngcūn shēnghuó de biànhuà.",
+"en": "This film shows the changes in rural life."
+},
+{
+"w": 3467,
+"h": "展现",
+"zh": "他在比赛中展现出了很高的水平。",
+"py": "Tā zài bǐsài zhōng zhǎnxiàn chū le hěn gāo de shuǐpíng.",
+"en": "He displayed a very high level of skill in the competition."
+},
+{
+"w": 3470,
+"h": "占线",
+"zh": "我给他打了好几次电话，一直占线。",
+"py": "Wǒ gěi tā dǎ le hǎo jǐ cì diànhuà, yìzhí zhànxiàn.",
+"en": "I called him several times, but the line was always busy."
+},
+{
+"w": 3470,
+"h": "占线",
+"zh": "电话占线，请您过一会儿再打。",
+"py": "Diànhuà zhànxiàn, qǐng nín guò yíhuìr zài dǎ.",
+"en": "The line is busy; please call again later."
+},
+{
+"w": 3477,
+"h": "着凉",
+"zh": "晚上天冷，多穿点儿衣服，别着凉了。",
+"py": "Wǎnshang tiān lěng, duō chuān diǎnr yīfu, bié zháoliáng le.",
+"en": "It's cold at night, so wear more clothes and don't catch a cold."
+},
+{
+"w": 3477,
+"h": "着凉",
+"zh": "我昨天着凉了，今天有点儿发烧。",
+"py": "Wǒ zuótiān zháoliáng le, jīntiān yǒudiǎnr fāshāo.",
+"en": "I caught a chill yesterday, and today I have a slight fever."
+},
+{
+"w": 3480,
+"h": "哲学",
+"zh": "他在大学学的是哲学。",
+"py": "Tā zài dàxué xué de shì zhéxué.",
+"en": "He studied philosophy at university."
+},
+{
+"w": 3480,
+"h": "哲学",
+"zh": "这本书讲了很多生活的哲学。",
+"py": "Zhè běn shū jiǎng le hěn duō shēnghuó de zhéxué.",
+"en": "This book talks a lot about the philosophy of life."
+},
+{
+"w": 3487,
+"h": "阵",
+"zh": "刚才下了一阵大雨。",
+"py": "Gāngcái xià le yí zhèn dàyǔ.",
+"en": "There was a burst of heavy rain just now."
+},
+{
+"w": 3487,
+"h": "阵",
+"zh": "窗外传来一阵笑声。",
+"py": "Chuāng wài chuán lái yí zhèn xiàoshēng.",
+"en": "A burst of laughter came from outside the window."
+},
+{
+"w": 3500,
+"h": "知名",
+"zh": "他是一位知名作家。",
+"py": "Tā shì yí wèi zhīmíng zuòjiā.",
+"en": "He is a well-known writer."
+},
+{
+"w": 3500,
+"h": "知名",
+"zh": "这家公司在国内外都很知名。",
+"py": "Zhè jiā gōngsī zài guónèiwài dōu hěn zhīmíng.",
+"en": "This company is well known both at home and abroad."
+},
+{
+"w": 3503,
+"h": "职场",
+"zh": "刚进入职场的年轻人需要学习很多东西。",
+"py": "Gāng jìnrù zhíchǎng de niánqīngrén xūyào xuéxí hěn duō dōngxi.",
+"en": "Young people who have just entered the workplace have a lot to learn."
+},
+{
+"w": 3503,
+"h": "职场",
+"zh": "在职场上，沟通能力非常重要。",
+"py": "Zài zhíchǎng shang, gōutōng nénglì fēicháng zhòngyào.",
+"en": "In the workplace, communication skills are very important."
+},
+{
+"w": 3505,
+"h": "执行",
+"zh": "这个计划下个月开始执行。",
+"py": "Zhège jìhuà xià gè yuè kāishǐ zhíxíng.",
+"en": "This plan will be implemented starting next month."
+},
+{
+"w": 3505,
+"h": "执行",
+"zh": "每个员工都必须执行公司的规定。",
+"py": "Měi gè yuángōng dōu bìxū zhíxíng gōngsī de guīdìng.",
+"en": "Every employee must follow company regulations."
+},
+{
+"w": 3506,
+"h": "止",
+"zh": "这次活动报名到本月底为止。",
+"py": "Zhè cì huódòng bàomíng dào běn yuè dǐ wéizhǐ.",
+"en": "Registration for this event closes at the end of this month."
+},
+{
+"w": 3506,
+"h": "止",
+"zh": "听到这个笑话，大家笑个不止。",
+"py": "Tīngdào zhège xiàohua, dàjiā xiào gè bùzhǐ.",
+"en": "When they heard the joke, everyone couldn't stop laughing."
+},
+{
+"w": 3508,
+"h": "至",
+"zh": "会议时间是上午九点至十一点。",
+"py": "Huìyì shíjiān shì shàngwǔ jiǔ diǎn zhì shíyī diǎn.",
+"en": "The meeting runs from 9 to 11 a.m."
+},
+{
+"w": 3508,
+"h": "至",
+"zh": "这趟火车由北京开至上海。",
+"py": "Zhè tàng huǒchē yóu Běijīng kāi zhì Shànghǎi.",
+"en": "This train runs from Beijing to Shanghai."
+},
+{
+"w": 3510,
+"h": "制订",
+"zh": "我们需要制订一个详细的学习计划。",
+"py": "Wǒmen xūyào zhìdìng yí gè xiángxì de xuéxí jìhuà.",
+"en": "We need to work out a detailed study plan."
+},
+{
+"w": 3510,
+"h": "制订",
+"zh": "公司正在制订新的规定。",
+"py": "Gōngsī zhèngzài zhìdìng xīn de guīdìng.",
+"en": "The company is drawing up new regulations."
+},
+{
+"w": 3513,
+"h": "智慧",
+"zh": "这本书充满了生活的智慧。",
+"py": "Zhè běn shū chōngmǎn le shēnghuó de zhìhuì.",
+"en": "This book is full of wisdom about life."
+},
+{
+"w": 3513,
+"h": "智慧",
+"zh": "他是一个很有智慧的老人。",
+"py": "Tā shì yí gè hěn yǒu zhìhuì de lǎorén.",
+"en": "He is a very wise old man."
+},
+{
+"w": 3521,
+"h": "中华民族",
+"zh": "中华民族有五千年的历史。",
+"py": "Zhōnghuá Mínzú yǒu wǔqiān nián de lìshǐ.",
+"en": "The Chinese nation has a history of five thousand years."
+},
+{
+"w": 3521,
+"h": "中华民族",
+"zh": "春节是中华民族最重要的传统节日。",
+"py": "Chūnjié shì Zhōnghuá Mínzú zuì zhòngyào de chuántǒng jiérì.",
+"en": "The Spring Festival is the most important traditional festival of the Chinese nation."
+},
+{
+"w": 3540,
+"h": "煮",
+"zh": "水开了以后再煮十分钟。",
+"py": "Shuǐ kāi le yǐhòu zài zhǔ shí fēnzhōng.",
+"en": "Once the water boils, cook it for another ten minutes."
+},
+{
+"w": 3540,
+"h": "煮",
+"zh": "妈妈给我煮了一碗面条。",
+"py": "Māma gěi wǒ zhǔ le yì wǎn miàntiáo.",
+"en": "Mom cooked me a bowl of noodles."
+},
+{
+"w": 3572,
+"h": "紫",
+"zh": "她穿了一件紫色的裙子。",
+"py": "Tā chuān le yí jiàn zǐsè de qúnzi.",
+"en": "She's wearing a purple skirt."
+},
+{
+"w": 3572,
+"h": "紫",
+"zh": "我最喜欢的颜色是紫色。",
+"py": "Wǒ zuì xǐhuan de yánsè shì zǐsè.",
+"en": "My favorite color is purple."
+},
+{
+"w": 3577,
+"h": "字母",
+"zh": "这个词由五个字母组成。",
+"py": "Zhège cí yóu wǔ gè zìmǔ zǔchéng.",
+"en": "This word is made up of five letters."
+},
+{
+"w": 3577,
+"h": "字母",
+"zh": "请用大写字母写你的名字。",
+"py": "Qǐng yòng dàxiě zìmǔ xiě nǐ de míngzi.",
+"en": "Please write your name in capital letters."
+},
+{
+"w": 3578,
+"h": "自身",
+"zh": "我们要先找找自身的问题。",
+"py": "Wǒmen yào xiān zhǎozhao zìshēn de wèntí.",
+"en": "We should first look for problems in ourselves."
+},
+{
+"w": 3578,
+"h": "自身",
+"zh": "每个人都应该根据自身的情况选择工作。",
+"py": "Měi gè rén dōu yīnggāi gēnjù zìshēn de qíngkuàng xuǎnzé gōngzuò.",
+"en": "Everyone should choose a job based on their own circumstances."
+},
+{
+"w": 3585,
+"h": "总统",
+"zh": "他当选为这个国家的总统。",
+"py": "Tā dāngxuǎn wéi zhège guójiā de zǒngtǒng.",
+"en": "He was elected president of this country."
+},
+{
+"w": 3585,
+"h": "总统",
+"zh": "总统下周将访问中国。",
+"py": "Zǒngtǒng xià zhōu jiāng fǎngwèn Zhōngguó.",
+"en": "The president will visit China next week."
+},
+{
+"w": 3587,
+"h": "租金",
+"zh": "这里的房子租金很贵。",
+"py": "Zhèlǐ de fángzi zūjīn hěn guì.",
+"en": "Rents for housing here are very high."
+},
+{
+"w": 3587,
+"h": "租金",
+"zh": "我每个月要付两千元租金。",
+"py": "Wǒ měi gè yuè yào fù liǎngqiān yuán zūjīn.",
+"en": "I pay 2,000 yuan in rent every month."
+},
+{
+"w": 3599,
+"h": "遵守",
+"zh": "每个人都应该遵守交通规则。",
+"py": "Měi gè rén dōu yīnggāi zūnshǒu jiāotōng guīzé.",
+"en": "Everyone should obey the traffic rules."
+},
+{
+"w": 3599,
+"h": "遵守",
+"zh": "双方都应该遵守合同。",
+"py": "Shuāngfāng dōu yīnggāi zūnshǒu hétong.",
+"en": "Both parties should abide by the contract."
+}
+]
