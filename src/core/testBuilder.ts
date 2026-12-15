@@ -3,7 +3,7 @@ import type { Course, Skill, Word } from './types';
 import { cardId } from './types';
 import type { Deck } from './srs';
 import { weakCards } from './srs';
-import { distractors, exerciseFor, rng, shuffle, type Exercise, type ExercisePrefs } from './exercises';
+import { distractors, exerciseFor, passageExercise, rng, shuffle, type Exercise, type ExercisePrefs } from './exercises';
 import { weekOfLesson } from './schedule';
 
 export type TestKind = 'weekly' | 'mock' | 'practice' | 'skill';
@@ -42,9 +42,15 @@ export function buildWeeklyTest(course: Course, deck: Deck, lessonsDone: number,
   take(all, size - picked.size);
 
   const known = new Set(all.filter((id) => id[0] === 'w').map((id) => +id.slice(2)));
+  // one exam-style passage you've unlocked: alternate dialogue / text week by week, fresh ones first
+  const passages = unlockedPassages(course, lessonsDone);
+  const wantDialogue = week % 2 === 1 && prefs.listening;
+  const pickP = [...shuffle(passages.filter((p) => (p.type === 'dialogue') === wantDialogue), rand), ...shuffle(passages, rand)]
+    .sort((a, b) => (deck[`p:${a.id}`] ? 1 : 0) - (deck[`p:${b.id}`] ? 1 : 0))[0];
+  const passageItems: TestItem[] = pickP ? [{ ex: passageExercise(course, pickP.id, prefs) }] : [];
   const wordTypes: Exercise['type'][] = ['meaning', 'listen', ...(prefs.speaking ? ['speak' as const] : []), 'tone', 'read'];
   let i = 0;
-  return shuffle([...picked], rand).map((id) => {
+  const items: TestItem[] = shuffle([...picked].slice(0, size - passageItems.length), rand).map((id) => {
     let force: Exercise['type'] | undefined;
     if (id[0] === 'w') {
       force = wordTypes[i++ % wordTypes.length];
@@ -60,6 +66,12 @@ export function buildWeeklyTest(course: Course, deck: Deck, lessonsDone: number,
     }
     return { ex: exerciseFor(course, id, deck[id], known, prefs, rand, force) };
   });
+  return [...items, ...passageItems];
+}
+
+/** Passages whose characters have all been taught by lesson `lessonsDone`. */
+export function unlockedPassages(course: Course, lessonsDone: number) {
+  return course.passages.filter((p) => p.unlock <= lessonsDone);
 }
 
 function sentenceRead(course: Course, word: Word, sentenceId: string, known: Set<number>, rand: () => number): Exercise {
@@ -86,8 +98,12 @@ export function buildMockExam(course: Course, deck: Deck, level: number, now: nu
       items.push({ ex: { type: 'sentence-listen', cardId: cardId('w', w.id), sentenceId: sid, options: shuffle([course.sentences[sid].en, ...others], rand), answer: course.sentences[sid].en, skill: 'listening' } });
     }
   }
-  // Reading: 15 gap-fills
+  // Listening part 2: two dialogues with questions, like the paper's longer conversations
+  const lp = shuffle(course.passages.filter((p) => p.level === level), rand);
+  if (prefs.listening) for (const p of lp.filter((p) => p.type === 'dialogue').slice(0, 2)) items.push({ ex: passageExercise(course, p.id, prefs) });
+  // Reading: 15 gap-fills, then two texts with questions
   for (const w of levelWords.slice(15, 30)) items.push({ ex: sentenceRead(course, w, w.s[0], known, rand) });
+  for (const p of lp.filter((p) => p.type === 'text').slice(0, 2)) items.push({ ex: passageExercise(course, p.id, prefs) });
   // Grammar: 8 drills from the level
   for (const g of shuffle(course.grammar.filter((g) => g.level === level), rand).slice(0, 8))
     items.push({ ex: { type: 'grammar', cardId: cardId('g', g.id), grammarId: g.id, drill: Math.floor(rand() * g.drills.length), skill: 'grammar' } });
@@ -100,14 +116,20 @@ export function buildMockExam(course: Course, deck: Deck, level: number, now: nu
   return items;
 }
 
-export function scoreTest(spec: TestSpec, items: TestItem[], correct: boolean[], now: number): TestResult {
+/**
+ * Score a test. `parts[i]`, when given, is how many questions of a multi-question item (a passage)
+ * were right: each question counts as one mark, like on the real paper.
+ */
+export function scoreTest(spec: TestSpec, items: TestItem[], correct: boolean[], now: number, parts: ({ right: number; total: number } | undefined)[] = []): TestResult {
   const bySkill: TestResult['bySkill'] = {};
   const missed: string[] = [];
+  let right = 0, total = 0;
   items.forEach((it, i) => {
     const s = (bySkill[it.ex.skill] ??= { right: 0, total: 0 });
-    s.total++;
-    if (correct[i]) s.right++; else missed.push(it.ex.cardId);
+    const p = parts[i] ?? { right: correct[i] ? 1 : 0, total: 1 };
+    s.total += p.total; s.right += p.right;
+    total += p.total; right += p.right;
+    if (!correct[i]) missed.push(it.ex.cardId);
   });
-  const right = correct.filter(Boolean).length;
-  return { kind: spec.kind, week: spec.week, level: spec.level, skill: spec.skill, date: now, bySkill, score: items.length ? Math.round((100 * right) / items.length) : 0, missed: [...new Set(missed)] };
+  return { kind: spec.kind, week: spec.week, level: spec.level, skill: spec.skill, date: now, bySkill, score: total ? Math.round((100 * right) / total) : 0, missed: [...new Set(missed)] };
 }

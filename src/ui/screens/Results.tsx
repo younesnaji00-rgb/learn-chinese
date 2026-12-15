@@ -2,7 +2,7 @@
 import { ArrowRight, RotateCcw } from 'lucide-preact';
 import type { TestResult } from '../../core/testBuilder';
 import type { Skill } from '../../core/types';
-import { parseCardId } from '../../core/types';
+import { cardLabel } from '../../core/types';
 import { reviewSession } from '../../core/session';
 import { useApp } from '../store';
 import { Bar } from '../parts/bits';
@@ -19,7 +19,7 @@ export function Results({ result: r, prev, best, onDone }: { result: TestResult;
   const delta = prev ? r.score - prev.score : null;
   const newBest = !best || r.score > best.score;
   const weakest = (Object.entries(r.bySkill) as [Skill, { right: number; total: number }][]).sort((a, b) => a[1].right / a[1].total - b[1].right / b[1].total)[0];
-  const label = (id: string) => { const { kind, ref } = parseCardId(id); return kind === 'w' ? course.byId.get(+ref)?.h : kind === 'c' ? ref : course.grammarById.get(ref)?.title; };
+  const label = (id: string) => cardLabel(course, id);
   const reviewMissed = () => {
     const set = new Set(r.missed);
     ctx.run(reviewSession(course, state.deck, Date.now() + 60_000, prefsOf(ctx), 0, (id) => set.has(id)), '/');

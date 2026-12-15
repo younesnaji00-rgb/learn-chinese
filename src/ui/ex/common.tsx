@@ -5,7 +5,8 @@ import type { Grade } from '../../core/srs';
 import { speak, playSentence } from '../../speech/tts';
 import { useApp } from '../store';
 
-export interface ExResult { correct: boolean; grade?: Grade; skipped?: boolean }
+/** `parts`: for multi-question items (passages), how many of its questions were right. */
+export interface ExResult { correct: boolean; grade?: Grade; skipped?: boolean; parts?: { right: number; total: number } }
 export interface ExProps<E> { ex: E; mode: 'study' | 'test'; onDone: (r: ExResult) => void }
 
 export function useSay() {

@@ -1,10 +1,10 @@
-import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight } from 'lucide-preact';
+import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight, ScrollText } from 'lucide-preact';
 import type { Skill } from '../../core/types';
 import { navigate, useApp } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks } from '../plan';
 import { levelProgress } from '../../core/progress';
-import { lessonSession, mockExam, skillLearn, skillTest } from '../../core/session';
+import { lessonSession, mockExam, skillLearn, skillTest, passagePractice, passageProgress } from '../../core/session';
 
 const SKILL_META: Record<Skill, { name: string; icon: typeof Ear; unit: string; learn: string; about: string }> = {
   reading: { name: 'Reading', icon: BookOpenText, unit: 'words', learn: 'Learn words', about: 'Recognise each word and its meaning.' },
@@ -29,6 +29,12 @@ export function Level({ level }: { level: number }) {
   const levelTests = state.tests.filter((t) => t.kind === 'mock' && t.level === level);
   const bestMock = levelTests.reduce((b, t) => Math.max(b, t.score), -1);
 
+  const pp = passageProgress(course, state.deck, level, state.lessonsDone);
+  const passages = () => {
+    const r = passagePractice(course, state.deck, level, state.lessonsDone, prefs);
+    if ('blocked' in r) ctx.toast(r.blocked, r.lesson ? { label: `Start lesson ${r.lesson}`, run: () => ctx.run(lessonSession(course, state.deck, r.lesson!, prefs)) } : undefined);
+    else ctx.run(r);
+  };
   const learn = (skill: Skill) => {
     if (skill === 'writing') return navigate(`/copybook/${level}`);
     const plan = skillLearn(course, state.deck, level, skill, state.lessonsDone, now, prefs);
@@ -84,6 +90,20 @@ export function Level({ level }: { level: number }) {
             </section>
           );
         })}
+        <section class="panel skill" aria-labelledby="sk-passages">
+          <div class="row gap-2">
+            <ScrollText size={20} strokeWidth={1.75} aria-hidden="true" class="skill-icon" />
+            <h3 id="sk-passages">Passages</h3>
+            <span class="grow" />
+            <span class="num small">{pct(pp.pct)}</span>
+          </div>
+          <Bar value={pp.pct} label="Passages completion" ok={pp.pct >= 0.999} />
+          <p class="tiny muted num">{pp.done} of {pp.total} passed · {pp.open} open to you</p>
+          <p class="tiny faint skill-about">Exam-style conversations and texts with questions.</p>
+          <div class="row gap-2 skill-actions">
+            <button class="btn btn-secondary btn-sm grow" onClick={passages}>Practise</button>
+          </div>
+        </section>
       </div>
 
       <h2 class="section-h">Lessons</h2>

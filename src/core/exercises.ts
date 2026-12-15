@@ -12,7 +12,9 @@ export type Exercise =
   | { type: 'write'; cardId: string; char: string; skill: 'writing'; rounds: Round[] } // copybook writing
   | { type: 'grammar'; cardId: string; grammarId: string; drill: number; skill: 'grammar' }
   | { type: 'sentence-listen'; cardId: string; sentenceId: string; options: string[]; answer: string; skill: 'listening' }
-  | { type: 'sentence-read'; cardId: string; sentenceId: string; word: Word; options: Word[]; skill: 'reading' };
+  | { type: 'sentence-read'; cardId: string; sentenceId: string; word: Word; options: Word[]; skill: 'reading' }
+  // exam-style passage: a dialogue you hear (listening) or a text you read (reading), then its questions
+  | { type: 'passage'; cardId: string; passageId: string; skill: 'reading' | 'listening' };
 
 export interface ExercisePrefs { speaking: boolean; listening: boolean }
 
@@ -67,6 +69,7 @@ export function toneOptions(word: Word, rand = Math.random): { options: string[]
 export function exerciseFor(course: Course, id: string, card: CardState | undefined, known: Set<number>, prefs: ExercisePrefs, rand = Math.random, force?: Exercise['type']): Exercise {
   const { kind, ref } = parseCardId(id);
   if (kind === 'c') return { type: 'write', cardId: id, char: ref, skill: 'writing', rounds: roundsFor(card) };
+  if (kind === 'p') return passageExercise(course, ref, prefs);
   if (kind === 'g') {
     const g = course.grammarById.get(ref)!;
     return { type: 'grammar', cardId: id, grammarId: ref, drill: (card?.turn ?? 0) % g.drills.length, skill: 'grammar' };
@@ -88,5 +91,11 @@ export function exerciseFor(course: Course, id: string, card: CardState | undefi
 
 export const SKILL_OF: Record<Exercise['type'], Skill> = {
   read: 'reading', meaning: 'reading', listen: 'listening', tone: 'listening', speak: 'speaking', write: 'writing',
-  grammar: 'grammar', 'sentence-listen': 'listening', 'sentence-read': 'reading',
+  grammar: 'grammar', 'sentence-listen': 'listening', 'sentence-read': 'reading', passage: 'reading',
 };
+
+/** Dialogues are listening practice (read as text when listening is turned off); texts are reading. */
+export function passageExercise(course: Course, passageId: string, prefs: ExercisePrefs): Extract<Exercise, { type: 'passage' }> {
+  const p = course.passageById.get(passageId)!;
+  return { type: 'passage', cardId: `p:${passageId}`, passageId, skill: p.type === 'dialogue' && prefs.listening ? 'listening' : 'reading' };
+}

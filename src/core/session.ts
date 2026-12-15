@@ -2,7 +2,7 @@
 import type { Course, Skill } from './types';
 import { cardId, parseCardId } from './types';
 import { dueCards, weakCards, State, type Deck } from './srs';
-import { exerciseFor, rng, shuffle, distractors, toneOptions, type Exercise, type ExercisePrefs } from './exercises';
+import { exerciseFor, passageExercise, rng, shuffle, distractors, toneOptions, type Exercise, type ExercisePrefs } from './exercises';
 import { buildMockExam, buildWeeklyTest, type TestItem } from './testBuilder';
 import { levelItems } from './progress';
 
@@ -148,8 +148,42 @@ export function skillTest(course: Course, deck: Deck, level: number, skill: Skil
     if (skill === 'speaking') return { t: 'ex', ex: exerciseFor(course, id, deck[id], k, prefs, rand, 'speak') };
     return { t: 'ex', ex: exerciseFor(course, id, deck[id], k, prefs, rand) };
   });
+  // reading and listening tests end with an exam-style passage of the level
+  if (skill === 'reading' || skill === 'listening') {
+    const want = skill === 'listening' ? 'dialogue' : 'text';
+    const ps = shuffle(course.passages.filter((p) => p.level === level && p.type === want), rand)
+      .sort((a, b) => (a.unlock <= lessonsDoneOf(deck, course) ? 0 : 1) - (b.unlock <= lessonsDoneOf(deck, course) ? 0 : 1));
+    if (ps[0]) steps.splice(steps.length - 2, 2, { t: 'ex', ex: { ...passageExercise(course, ps[0].id, prefs), skill } });
+  }
   const name = { reading: 'Reading', listening: 'Listening', speaking: 'Speaking', writing: 'Writing', grammar: 'Grammar' }[skill];
   return { title: `HSK ${level} · ${name} test`, mode: 'test', steps, test: { kind: 'skill', week, level, skill } };
+}
+
+/** Rough "how far through the course" from the deck: the last lesson whose words you've all met. */
+function lessonsDoneOf(deck: Deck, course: Course): number {
+  let n = 0;
+  for (const l of course.lessons) { if (l.w.every((w) => deck[cardId('w', w)])) n = l.n; else break; }
+  return n;
+}
+
+/** Passage practice for a level: the next few unlocked passages you haven't passed, else the weakest. */
+export function passagePractice(course: Course, deck: Deck, level: number, lessonsDone: number, prefs: ExercisePrefs, n = 3): SessionSpec | { blocked: string; lesson?: number } {
+  const all = course.passages.filter((p) => p.level === level);
+  const open = all.filter((p) => p.unlock <= lessonsDone);
+  if (!open.length) {
+    const first = all.reduce((m, p) => Math.min(m, p.unlock), Infinity);
+    return { blocked: `The first HSK ${level} passage opens after lesson ${first}. It only uses characters you've learned.`, lesson: lessonsDone + 1 };
+  }
+  const passed = (id: string) => Object.values(deck[`p:${id}`]?.skills ?? {}).some((v) => (v ?? 0) > 0);
+  const todo = [...open.filter((p) => !passed(p.id)), ...shuffle(open.filter((p) => passed(p.id)))].slice(0, n);
+  return { title: `HSK ${level} · Passages`, mode: 'study', steps: todo.map((p) => ({ t: 'ex' as const, ex: passageExercise(course, p.id, prefs) })) };
+}
+
+/** Passages of a level you've passed, and how many are open to you. */
+export function passageProgress(course: Course, deck: Deck, level: number, lessonsDone: number) {
+  const all = course.passages.filter((p) => p.level === level);
+  const done = all.filter((p) => Object.values(deck[`p:${p.id}`]?.skills ?? {}).some((v) => (v ?? 0) > 0)).length;
+  return { done, total: all.length, open: all.filter((p) => p.unlock <= lessonsDone).length, pct: all.length ? done / all.length : 0 };
 }
 
 const fromItems = (items: TestItem[]): Step[] => items.map((it) => ({ t: 'ex', ex: it.ex }));

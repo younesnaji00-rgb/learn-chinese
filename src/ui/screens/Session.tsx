@@ -4,7 +4,7 @@ import { X, Check, ArrowRight } from 'lucide-preact';
 import type { SessionSpec, Step } from '../../core/session';
 import { learningLeft } from '../../core/session';
 import { introduce, review, creditSkill, markFailed, Rating } from '../../core/srs';
-import { cardId, parseCardId } from '../../core/types';
+import { cardId, cardLabel } from '../../core/types';
 import { exerciseFor, rng } from '../../core/exercises';
 import { scoreTest, type TestResult } from '../../core/testBuilder';
 import { logDay } from '../../core/store';
@@ -16,6 +16,7 @@ import { ReadCard, ChoiceCard, ToneCard } from '../ex/cards';
 import { SpeakCard } from '../ex/speak';
 import { WriteCard } from '../ex/write';
 import { GrammarCard } from '../ex/grammar';
+import { PassageCard } from '../ex/passage';
 import type { ExResult } from '../ex/common';
 
 export function Session({ spec, onExit }: { spec: SessionSpec; onExit: (r?: TestResult) => void }) {
@@ -61,7 +62,7 @@ export function Session({ spec, onExit }: { spec: SessionSpec; onExit: (r?: Test
     if (spec.mode === 'test' && spec.test) {
       const graded = answers.filter((a) => !a.r.skipped && a.step.t === 'ex');
       const items = graded.map((a) => ({ ex: (a.step as Extract<Step, { t: 'ex' }>).ex }));
-      const result = scoreTest({ kind: spec.test.kind, week: spec.test.week, level: spec.test.level, skill: spec.test.skill }, items, graded.map((a) => a.r.correct), Date.now());
+      const result = scoreTest({ kind: spec.test.kind, week: spec.test.week, level: spec.test.level, skill: spec.test.skill }, items, graded.map((a) => a.r.correct), Date.now(), graded.map((a) => a.r.parts));
       ctx.update((s) => {
         let deck = s.deck;
         const now = Date.now();
@@ -69,7 +70,7 @@ export function Session({ spec, onExit }: { spec: SessionSpec; onExit: (r?: Test
           const ex = (a.step as Extract<Step, { t: 'ex' }>).ex;
           if (a.r.correct) {
             // a right answer counts for that skill; in a skill test it also "tests you out" of a word you hadn't met
-            if (!deck[ex.cardId] && spec.test!.kind === 'skill') deck = review(introduce(deck, [ex.cardId], now), ex.cardId, Rating.Good, now, ex.skill);
+            if (!deck[ex.cardId] && (spec.test!.kind === 'skill' || ex.type === 'passage')) deck = review(introduce(deck, [ex.cardId], now), ex.cardId, Rating.Good, now, ex.skill);
             else deck = creditSkill(deck, ex.cardId, ex.skill);
           } else if (deck[ex.cardId]) deck = markFailed(deck, ex.cardId, now, ex.skill);
         }
@@ -150,6 +151,7 @@ function renderStep(step: Step, mode: 'study' | 'test', onAnswer: (r: ExResult) 
     case 'speak': return <SpeakCard ex={ex} {...p} />;
     case 'write': return <WriteCard ex={ex} {...p} />;
     case 'grammar': return <GrammarCard ex={ex} {...p} />;
+    case 'passage': return <PassageCard ex={ex} {...p} />;
   }
 }
 
@@ -170,7 +172,7 @@ function SessionDone({ spec, answers, onExit, empty }: { spec: SessionSpec; answ
             {les && <p class="muted">{les.w.length} new words, {les.c.length} characters{les.g?.length ? ` and ${les.g.length} grammar point${les.g.length > 1 ? 's' : ''}` : ''} are now in your flashcards. They'll come back when they're due.</p>}
             {missed.length > 0 && (
               <div class="stack gap-2"><span class="eyebrow">To review again soon</span>
-                <p class="han missed-list" lang="zh-CN">{missed.map((id) => { const { kind, ref } = parseCardId(id); return kind === 'w' ? course.byId.get(+ref)!.h : kind === 'c' ? ref : course.grammarById.get(ref)!.title; }).join('　')}</p></div>
+                <p class="han missed-list" lang="zh-CN">{missed.map((id) => cardLabel(course, id)).join('　')}</p></div>
             )}
           </>
         )}

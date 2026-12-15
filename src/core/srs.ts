@@ -81,7 +81,8 @@ export function previewIntervals(c: CardState, now: number): Record<Grade, numbe
 /** Cards due by `until`, most overdue first, learning cards before reviews. */
 export function dueCards(deck: Deck, until: number): string[] {
   return Object.entries(deck)
-    .filter(([, c]) => c.due <= until)
+    // passages are tracked for progress, not reviewed as flashcards
+    .filter(([id, c]) => c.due <= until && id[0] !== 'p')
     .sort(([, a], [, b]) => (a.state === State.Review ? 1 : 0) - (b.state === State.Review ? 1 : 0) || a.due - b.due)
     .map(([id]) => id);
 }
@@ -95,7 +96,7 @@ export function retrievability(c: CardState, now: number): number {
 /** Weakest learned cards: lowest retrievability, then most lapses. */
 export function weakCards(deck: Deck, now: number, n: number, filter: (id: string) => boolean = () => true): string[] {
   return Object.entries(deck)
-    .filter(([id, c]) => c.state !== State.New && filter(id))
+    .filter(([id, c]) => c.state !== State.New && id[0] !== 'p' && filter(id))
     .map(([id, c]) => [id, retrievability(c, now) - c.lapses * 0.05] as const)
     .sort((a, b) => a[1] - b[1])
     .slice(0, n)
