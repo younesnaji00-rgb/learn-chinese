@@ -14,12 +14,14 @@ export type Exercise =
   | { type: 'sentence-listen'; cardId: string; sentenceId: string; options: string[]; answer: string; skill: 'listening' }
   | { type: 'sentence-read'; cardId: string; sentenceId: string; word: Word; options: Word[]; skill: 'reading' }
   // exam-style passage: a dialogue you hear (listening) or a text you read (reading), then its questions
-  | { type: 'passage'; cardId: string; passageId: string; skill: 'reading' | 'listening' };
+  | { type: 'passage'; cardId: string; passageId: string; skill: 'reading' | 'listening' }
+  // type the word (or a sentence with it, as dictation) with the pinyin keyboard
+  | { type: 'type'; cardId: string; word: Word; sentenceId?: string; skill: 'writing' };
 
-export interface ExercisePrefs { speaking: boolean; listening: boolean }
+export interface ExercisePrefs { speaking: boolean; listening: boolean; typing?: boolean }
 
 /** Rotation of vocabulary exercises; each review of a word uses the next one that's enabled. */
-const WORD_ROTATION: Exercise['type'][] = ['read', 'listen', 'speak', 'meaning', 'tone', 'speak', 'read', 'listen'];
+const WORD_ROTATION: Exercise['type'][] = ['read', 'listen', 'speak', 'type', 'meaning', 'tone', 'speak', 'read', 'listen', 'type'];
 
 const toneOf = (pn: string) => pn.split(' ').map((s) => s.slice(-1)).join('');
 
@@ -77,7 +79,7 @@ export function exerciseFor(course: Course, id: string, card: CardState | undefi
   const word = course.byId.get(+ref)!;
   const syllables = word.pn.split(' ').length;
   const allowed = WORD_ROTATION.filter((t) =>
-    (t !== 'speak' || prefs.speaking) && (t !== 'listen' && t !== 'tone' || prefs.listening) && (t !== 'tone' || syllables <= 3));
+    (t !== 'speak' || prefs.speaking) && (t !== 'type' || prefs.typing !== false) && (t !== 'listen' && t !== 'tone' || prefs.listening) && (t !== 'tone' || syllables <= 3));
   // brand-new cards are always shown as a plain "read" card first
   const type = force ?? (!card || card.reps === 0 ? 'read' : allowed[card.turn % allowed.length]);
   switch (type) {
@@ -85,13 +87,14 @@ export function exerciseFor(course: Course, id: string, card: CardState | undefi
     case 'meaning': return { type, cardId: id, word, options: shuffle([word, ...distractors(course, word, known, 3, rand)], rand), skill: 'reading' };
     case 'tone': return { type, cardId: id, word, ...toneOptions(word, rand), skill: 'listening' };
     case 'speak': return { type, cardId: id, word, skill: 'speaking' };
+    case 'type': return { type, cardId: id, word, skill: 'writing' };
     default: return { type: 'read', cardId: id, word, skill: 'reading' };
   }
 }
 
 export const SKILL_OF: Record<Exercise['type'], Skill> = {
   read: 'reading', meaning: 'reading', listen: 'listening', tone: 'listening', speak: 'speaking', write: 'writing',
-  grammar: 'grammar', 'sentence-listen': 'listening', 'sentence-read': 'reading', passage: 'reading',
+  grammar: 'grammar', 'sentence-listen': 'listening', 'sentence-read': 'reading', passage: 'reading', type: 'writing',
 };
 
 /** Dialogues are listening practice (read as text when listening is turned off); texts are reading. */

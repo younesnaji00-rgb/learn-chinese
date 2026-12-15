@@ -21,7 +21,7 @@ export function planInfo(ctx: Ctx): PlanInfo {
   };
 }
 
-export const prefsOf = (ctx: Ctx) => ({ speaking: ctx.state.settings.speaking, listening: ctx.state.settings.listening });
+export const prefsOf = (ctx: Ctx) => ({ speaking: ctx.state.settings.speaking, listening: ctx.state.settings.listening, typing: ctx.state.settings.typing ?? true });
 
 /** Weeks of the plan that each level occupies. */
 export function levelWeeks(ctx: Ctx, level: number) {

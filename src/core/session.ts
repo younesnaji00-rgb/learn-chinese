@@ -186,6 +186,21 @@ export function passageProgress(course: Course, deck: Deck, level: number, lesso
   return { done, total: all.length, open: all.filter((p) => p.unlock <= lessonsDone).length, pct: all.length ? done / all.length : 0 };
 }
 
+/** Typing practice: the level's words you've met (weakest typing first); from HSK 3, a few sentences as dictation. */
+export function typingPractice(course: Course, deck: Deck, level: number, now: number, size = 12): SessionSpec | { blocked: string } {
+  const met = course.words.filter((w) => w.l === level && deck[cardId('w', w.id)]);
+  if (!met.length) return { blocked: `Learn a lesson of HSK ${level} first. Typing practice uses the words you've met.` };
+  const rand = rng(now % 7907 + level);
+  const typed = (id: number) => deck[cardId('w', id)]?.skills?.writing ?? 0;
+  const words = shuffle(met, rand).sort((a, b) => typed(a.id) - typed(b.id)).slice(0, size);
+  const steps: Step[] = words.map((w, i) => {
+    const sid = w.s[0];
+    const dictation = level >= 3 && i % 4 === 3 && sid && [...course.sentences[sid].zh].length <= 16;
+    return { t: 'ex', ex: { type: 'type', cardId: cardId('w', w.id), word: w, ...(dictation ? { sentenceId: sid } : {}), skill: 'writing' } };
+  });
+  return { title: `HSK ${level} · Typing`, mode: 'study', steps };
+}
+
 const fromItems = (items: TestItem[]): Step[] => items.map((it) => ({ t: 'ex', ex: it.ex }));
 
 export function weeklyTest(course: Course, deck: Deck, lessonsDone: number, week: number, now: number, prefs: ExercisePrefs): SessionSpec {

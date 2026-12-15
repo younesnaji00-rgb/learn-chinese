@@ -91,6 +91,7 @@ export function Settings() {
           <select id="ink" class="input" value={s.ink} onChange={(e) => set('ink', (e.target as HTMLSelectElement).value as S['ink'])}><option value="brush">Brush</option><option value="pen">Pen</option></select></div>
         <div class="setting"><div class="grow"><label class="label" for="pres">Pressure</label><p>Stylus: how much pressure changes the line. Finger: uses contact size and speed, since most phones don't report finger pressure.</p></div>
           <select id="pres" class="input" value={s.pressure} onChange={(e) => set('pressure', +(e.target as HTMLSelectElement).value as S['pressure'])}><option value={0}>Off</option><option value={1}>Gentle</option><option value={2}>Normal</option><option value={3}>Strong</option></select></div>
+        <Toggle id="typing" label="Typing practice" note="Some flashcards ask you to type the Chinese with pinyin, as in the computer-based HSK exam." checked={s.typing ?? true} onChange={(v) => set('typing', v)} />
         <Toggle id="stylus" label="Stylus only" note="Ignore fingers and palms on the writing pad. (Once you use a pen on a card, touches are ignored for that card anyway.)" checked={s.stylusOnly} onChange={(v) => set('stylusOnly', v)} />
         <InkTry />
       </section>

@@ -48,7 +48,10 @@ export function buildWeeklyTest(course: Course, deck: Deck, lessonsDone: number,
   const pickP = [...shuffle(passages.filter((p) => (p.type === 'dialogue') === wantDialogue), rand), ...shuffle(passages, rand)]
     .sort((a, b) => (deck[`p:${a.id}`] ? 1 : 0) - (deck[`p:${b.id}`] ? 1 : 0))[0];
   const passageItems: TestItem[] = pickP ? [{ ex: passageExercise(course, pickP.id, prefs) }] : [];
-  const wordTypes: Exercise['type'][] = ['meaning', 'listen', ...(prefs.speaking ? ['speak' as const] : []), 'tone', 'read'];
+  // from HSK 3 on, the exam is typed: weekly tests add typing the word with pinyin
+  const curLevel = course.lessons[Math.max(0, Math.min(course.lessons.length, lessonsDone) - 1)]?.l ?? 1;
+  const typing = prefs.typing !== false && curLevel >= 3;
+  const wordTypes: Exercise['type'][] = ['meaning', 'listen', ...(prefs.speaking ? ['speak' as const] : []), 'tone', 'read', ...(typing ? ['type' as const] : [])];
   let i = 0;
   const items: TestItem[] = shuffle([...picked].slice(0, size - passageItems.length), rand).map((id) => {
     let force: Exercise['type'] | undefined;
@@ -110,6 +113,11 @@ export function buildMockExam(course: Course, deck: Deck, level: number, now: nu
   // Writing: 8 characters of the level
   const chars = shuffle(Object.entries(course.chars).filter(([, c]) => c.l === level).map(([c]) => c), rand).slice(0, 8);
   for (const c of chars) items.push({ ex: { type: 'write', cardId: cardId('c', c), char: c, skill: 'writing', rounds: ['blank'] } });
+  // Typing (HSK 3+, as on the computer-based exam): 5 short sentences as dictation
+  if (level >= 3 && prefs.typing !== false) {
+    const short = levelWords.slice(36).filter((w) => [...course.sentences[w.s[0]].zh].length <= 14).slice(0, 5);
+    for (const w of short) items.push({ ex: { type: 'type', cardId: cardId('w', w.id), word: w, sentenceId: w.s[0], skill: 'writing' } });
+  }
   // Speaking: 6 words
   if (prefs.speaking) for (const w of levelWords.slice(30, 36)) items.push({ ex: { type: 'speak', cardId: cardId('w', w.id), word: w, skill: 'speaking' } });
   void deck;

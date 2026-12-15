@@ -17,6 +17,7 @@ import { SpeakCard } from '../ex/speak';
 import { WriteCard } from '../ex/write';
 import { GrammarCard } from '../ex/grammar';
 import { PassageCard } from '../ex/passage';
+import { TypeCard } from '../ex/type';
 import type { ExResult } from '../ex/common';
 
 export function Session({ spec, onExit }: { spec: SessionSpec; onExit: (r?: TestResult) => void }) {
@@ -152,6 +153,7 @@ function renderStep(step: Step, mode: 'study' | 'test', onAnswer: (r: ExResult) 
     case 'write': return <WriteCard ex={ex} {...p} />;
     case 'grammar': return <GrammarCard ex={ex} {...p} />;
     case 'passage': return <PassageCard ex={ex} {...p} />;
+    case 'type': return <TypeCard ex={ex} {...p} />;
   }
 }
 

@@ -1,10 +1,10 @@
-import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight, ScrollText } from 'lucide-preact';
+import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight, ScrollText, Keyboard } from 'lucide-preact';
 import type { Skill } from '../../core/types';
 import { navigate, useApp } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks } from '../plan';
 import { levelProgress } from '../../core/progress';
-import { lessonSession, mockExam, skillLearn, skillTest, passagePractice, passageProgress } from '../../core/session';
+import { lessonSession, mockExam, skillLearn, skillTest, passagePractice, passageProgress, typingPractice } from '../../core/session';
 
 const SKILL_META: Record<Skill, { name: string; icon: typeof Ear; unit: string; learn: string; about: string }> = {
   reading: { name: 'Reading', icon: BookOpenText, unit: 'words', learn: 'Learn words', about: 'Recognise each word and its meaning.' },
@@ -33,6 +33,14 @@ export function Level({ level }: { level: number }) {
   const passages = () => {
     const r = passagePractice(course, state.deck, level, state.lessonsDone, prefs);
     if ('blocked' in r) ctx.toast(r.blocked, r.lesson ? { label: `Start lesson ${r.lesson}`, run: () => ctx.run(lessonSession(course, state.deck, r.lesson!, prefs)) } : undefined);
+    else ctx.run(r);
+  };
+  const typingOn = state.settings.typing ?? true;
+  const typedWords = course.words.filter((x) => x.l === level && (state.deck[`w:${x.id}`]?.skills?.writing ?? 0) > 0).length;
+  const typing = () => {
+    if (!typingOn) return ctx.toast('Typing practice is turned off in Settings.');
+    const r = typingPractice(course, state.deck, level, now);
+    if ('blocked' in r) ctx.toast(r.blocked, nextHere ? { label: `Start lesson ${nextHere.n}`, run: () => ctx.run(lessonSession(course, state.deck, nextHere.n, prefs)) } : undefined);
     else ctx.run(r);
   };
   const learn = (skill: Skill) => {
@@ -102,6 +110,20 @@ export function Level({ level }: { level: number }) {
           <p class="tiny faint skill-about">Exam-style conversations and texts with questions.</p>
           <div class="row gap-2 skill-actions">
             <button class="btn btn-secondary btn-sm grow" onClick={passages}>Practise</button>
+          </div>
+        </section>
+        <section class={`panel skill${typingOn ? '' : ' off'}`} aria-labelledby="sk-typing">
+          <div class="row gap-2">
+            <Keyboard size={20} strokeWidth={1.75} aria-hidden="true" class="skill-icon" />
+            <h3 id="sk-typing">Typing</h3>
+            <span class="grow" />
+            <span class="num small">{pct(typedWords / Math.max(1, p.newWords))}</span>
+          </div>
+          <Bar value={typedWords / Math.max(1, p.newWords)} label="Typing completion" ok={typedWords >= p.newWords} />
+          <p class="tiny muted num">{typingOn ? `${fmt(typedWords)} of ${fmt(p.newWords)} words typed` : 'Turned off in Settings'}</p>
+          <p class="tiny faint skill-about">Type with pinyin, as in the computer-based exam.</p>
+          <div class="row gap-2 skill-actions">
+            <button class="btn btn-secondary btn-sm grow" onClick={typing}>Practise</button>
           </div>
         </section>
       </div>

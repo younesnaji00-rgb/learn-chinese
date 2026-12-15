@@ -11,6 +11,7 @@ export interface Settings {
   speaking: boolean; // include speaking exercises
   listening: boolean; // include audio exercises
   toneCheck: boolean; // analyse pitch while speaking
+  typing: boolean; // pinyin typing practice
   retention: number; // FSRS target retention
   maxReviews: number; // daily review cap (0 = no cap)
   ttsRate: number;
@@ -38,7 +39,7 @@ export interface AppState {
 export function defaultState(now = new Date()): AppState {
   return {
     version: 1,
-    settings: { startDate: dayToISO(dayNumber(now)), engine: 'auto', speaking: true, listening: true, toneCheck: true, retention: 0.9, maxReviews: 250, ttsRate: 0.85, voiceRef: 0, theme: 'system', toneColors: true, grid: 'tian', ink: 'brush', pressure: 2, stylusOnly: false },
+    settings: { startDate: dayToISO(dayNumber(now)), engine: 'auto', speaking: true, listening: true, toneCheck: true, typing: true, retention: 0.9, maxReviews: 250, ttsRate: 0.85, voiceRef: 0, theme: 'system', toneColors: true, grid: 'tian', ink: 'brush', pressure: 2, stylusOnly: false },
     deck: {}, lessonsDone: 0, tests: [], log: {}, streak: { last: '', count: 0 },
   };
 }
