@@ -87,6 +87,19 @@ for (const s of sentences) {
   }
 }
 
+// sentences written for this app, for words the corpus has none for (checked by scripts/check-sentences.mjs)
+const extra = new Map();
+for (const f of ['part1', 'part2']) {
+  const file = path.join(root, `src/content/sentences/${f}.json`);
+  if (!fs.existsSync(file)) continue;
+  for (const [i, x] of readJSON(file).entries()) {
+    if (!extra.has(x.w)) extra.set(x.w, []);
+    extra.get(x.w).push({ id: `x${x.w}-${extra.get(x.w).length}`, chinese: x.zh, pinyin: x.py, translation: { en: x.en }, exam_vocab_level_2025: null, own: true, i });
+  }
+}
+// a few CC-CEDICT first senses that are wrong for the syllabus word
+const MEANING_FIX = { 后: ['after; later; behind; back'], 酒店: ['hotel; restaurant'] };
+
 let missing = 0;
 const usedSent = new Map();
 for (const w of words) {
@@ -97,7 +110,7 @@ for (const w of words) {
     m = [[...w.h].map((c) => (meaningsFor(c, '') || ['?'])[0].split(';')[0]).join(' + ')];
     missing++;
   }
-  w.m = m;
+  w.m = MEANING_FIX[w.h] ?? m;
   w.pn = toNumbered(w.p.split('/')[0], [...w.h].length);
   const cands = (sentByWord.get(w.h) || [])
     .filter((s) => s.exam_vocab_level_2025 <= w.l && s.chinese.length <= 24)
@@ -105,6 +118,7 @@ for (const w of words) {
   const picks = cands.slice(0, 2);
   // fallback: allow one level above for advanced words with no sentences
   if (!picks.length) picks.push(...(sentByWord.get(w.h) || []).filter((s) => s.exam_vocab_level_2025 <= Math.min(5, w.l + 1)).slice(0, 1));
+  if (!picks.length && extra.has(w.id)) picks.push(...extra.get(w.id).map((x) => ({ ...x, exam_vocab_level_2025: w.l })));
   w.s = picks.map((s) => s.id);
   for (const s of picks) usedSent.set(s.id, s);
   w.f = freq.get(w.h) || 0;
