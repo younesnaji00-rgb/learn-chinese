@@ -19,6 +19,17 @@ export interface CardState {
   misses?: number;
   lastMiss?: number;
   missBy?: Partial<Record<Skill, number>>;
+  /** right answers in a row since the last miss */
+  streak?: number;
+  /** when the card left the mistakes notebook (2 right in a row after a miss) */
+  cleared?: number;
+}
+
+/** Bookkeeping after a right answer: two in a row after a miss clears it from the mistakes notebook. */
+function afterRight(c: CardState, now: number): Pick<CardState, 'streak' | 'cleared'> {
+  const streak = (c.streak ?? 0) + 1;
+  const open = !!c.lastMiss && c.lastMiss > (c.cleared ?? 0);
+  return { streak, cleared: open && streak >= 2 ? now : c.cleared };
 }
 
 export type Deck = Record<string, CardState>;
@@ -58,15 +69,16 @@ export function review(deck: Deck, id: string, grade: Grade, now: number, skill?
   if (grade === Rating.Again) {
     next.misses = (c.misses ?? 0) + 1; next.lastMiss = now;
     next.missBy = skill ? { ...c.missBy, [skill]: (c.missBy?.[skill] ?? 0) + 1 } : c.missBy;
-  } else { next.misses = c.misses; next.lastMiss = c.lastMiss; next.missBy = c.missBy; }
+    next.streak = 0; next.cleared = c.cleared;
+  } else { next.misses = c.misses; next.lastMiss = c.lastMiss; next.missBy = c.missBy; Object.assign(next, afterRight(c, now)); }
   return { ...deck, [id]: next };
 }
 
 /** Credit a skill without touching the schedule (e.g. a correct answer in a practice test). */
-export function creditSkill(deck: Deck, id: string, skill: Skill): Deck {
+export function creditSkill(deck: Deck, id: string, skill: Skill, now = Date.now()): Deck {
   const c = deck[id];
   if (!c) return deck;
-  return { ...deck, [id]: { ...c, skills: { ...c.skills, [skill]: (c.skills?.[skill] ?? 0) + 1 } } };
+  return { ...deck, [id]: { ...c, skills: { ...c.skills, [skill]: (c.skills?.[skill] ?? 0) + 1 }, ...afterRight(c, now) } };
 }
 
 /** Preview of next intervals per grade, for button labels ("10m", "3d"). */

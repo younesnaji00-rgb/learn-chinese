@@ -15,6 +15,7 @@ import { Home } from './screens/Home';
 import { Level } from './screens/Level';
 import { Copybook } from './screens/Copybook';
 import { Review } from './screens/Review';
+import { Mistakes } from './screens/Mistakes';
 import { Library } from './screens/Library';
 import { Progress } from './screens/Progress';
 import { Settings } from './screens/Settings';
@@ -189,7 +190,7 @@ export function App() {
   const [, top, arg] = route.split('/');
   const nav = [
     { path: '/', label: 'Home', icon: HomeIcon, match: top === '' || top === 'level' || top === 'copybook' },
-    { path: '/review', label: 'Review', icon: Layers, match: top === 'review', badge: due },
+    { path: '/review', label: 'Review', icon: Layers, match: top === 'review' || top === 'mistakes', badge: due },
     { path: '/library', label: 'Library', icon: BookOpen, match: top === 'library' },
     { path: '/progress', label: 'Progress', icon: ChartColumn, match: top === 'progress' },
   ];
@@ -214,6 +215,7 @@ export function App() {
           {top === 'level' ? <Level level={+arg} /> :
             top === 'copybook' ? <Copybook level={+arg} /> :
             top === 'review' ? <Review /> :
+            top === 'mistakes' ? <Mistakes /> :
             top === 'library' ? <Library /> :
             top === 'progress' ? <Progress /> :
             top === 'settings' ? <Settings /> : <Home />}

@@ -1,3 +1,4 @@
+import { mistakes } from '../../core/mistakes';
 import { useApp } from '../store';
 import { planInfo, dateLabel } from '../plan';
 import { dayNumber, dayToISO, LESSONS_PER_WEEK } from '../../core/schedule';
@@ -29,6 +30,7 @@ export function Progress() {
         <section class="panel stack gap-2">
           <span class="eyebrow">Learned</span>
           <p class="num"><span class="big-num">{fmt(known)}</span> <span class="muted">words known</span></p>
+          <a class="small" href="#/mistakes">Mistakes notebook: {fmt(mistakes(state.deck, ctx.now()).length)} to fix →</a>
           <p class="small muted num">{fmt(Object.keys(state.deck).filter((i) => i[0] === 'w').length)} words met · {fmt(chars)} characters · {Math.round(totalMinutes / 60)} h studied</p>
         </section>
       </div>

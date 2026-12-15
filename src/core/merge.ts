@@ -10,7 +10,14 @@ function mergeCard(a: CardState, b: CardState): CardState {
   const newer = stamp(a) > stamp(b) || (stamp(a) === stamp(b) && a.reps >= b.reps) ? a : b;
   const skills: CardState['skills'] = { ...(a.skills ?? {}) };
   for (const [k, v] of Object.entries(b.skills ?? {})) skills[k as keyof typeof skills] = Math.max(skills[k as keyof typeof skills] ?? 0, v ?? 0);
-  return { ...newer, turn: Math.max(a.turn ?? 0, b.turn ?? 0), added: Math.min(a.added, b.added), misses: Math.max(a.misses ?? 0, b.misses ?? 0), skills };
+  const missBy: CardState['missBy'] = { ...(a.missBy ?? {}) };
+  for (const [k, v] of Object.entries(b.missBy ?? {})) missBy[k as keyof typeof missBy] = Math.max(missBy[k as keyof typeof missBy] ?? 0, v ?? 0);
+  const lastMiss = Math.max(a.lastMiss ?? 0, b.lastMiss ?? 0) || undefined;
+  const cleared = Math.max(a.cleared ?? 0, b.cleared ?? 0) || undefined;
+  return {
+    ...newer, turn: Math.max(a.turn ?? 0, b.turn ?? 0), added: Math.min(a.added, b.added), skills,
+    misses: Math.max(a.misses ?? 0, b.misses ?? 0), missBy, lastMiss, cleared,
+  };
 }
 
 export function mergeDecks(a: Deck, b: Deck): Deck {

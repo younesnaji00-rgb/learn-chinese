@@ -1,4 +1,5 @@
-import { Layers, PenLine, Puzzle, BookOpenText } from 'lucide-preact';
+import { Layers, PenLine, Puzzle, BookOpenText, NotebookPen, ArrowRight } from 'lucide-preact';
+import { mistakes } from '../../core/mistakes';
 import { useApp } from '../store';
 import { reviewSession } from '../../core/session';
 import { dueCards, State } from '../../core/srs';
@@ -16,6 +17,7 @@ export function Review() {
   const tomorrow = dueCards(state.deck, now + 86_400_000).length - due.length;
   const start = (filter?: (id: string) => boolean, title = 'Reviews') => ctx.run({ ...reviewSession(course, state.deck, now, prefsOf(ctx), state.settings.maxReviews, filter), title });
   const cap = state.settings.maxReviews;
+  const mist = mistakes(state.deck, now).length;
   return (
     <div class="page">
       <header class="page-head"><div class="stack gap-1"><span class="eyebrow">Flashcards</span><h1 class="num">{due.length ? `${fmt(due.length)} cards due` : 'All caught up'}</h1></div>
@@ -37,6 +39,12 @@ export function Review() {
               <button class="btn btn-secondary btn-sm" aria-disabled={!by(g.k)} onClick={() => by(g.k) ? start((id) => id[0] === g.k, `${g.name} review`) : ctx.toast(`No ${g.name.toLowerCase()} due right now.`)}>Review {g.name.toLowerCase()}</button>
             </section>
           ))}
+          <a class="panel stack gap-3 mistakes-card" href="#/mistakes">
+            <div class="row gap-2"><NotebookPen size={20} strokeWidth={1.75} aria-hidden="true" class="skill-icon" /><h3>Mistakes</h3></div>
+            <p class="num" style={{ fontSize: 'var(--fs-24)', fontWeight: 600 }}>{fmt(mist)} <span class="small muted" style={{ fontWeight: 400 }}>to fix</span></p>
+            <p class="small faint">What you keep getting wrong, drilled in the skill you missed.</p>
+            <span class="btn btn-secondary btn-sm">Open notebook <ArrowRight size={16} aria-hidden="true" /></span>
+          </a>
         </div>
       )}
       {cards.length > 0 && (

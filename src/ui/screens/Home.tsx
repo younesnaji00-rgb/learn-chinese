@@ -1,5 +1,6 @@
+import { mistakes } from '../../core/mistakes';
 import { initial } from './ProfilePicker';
-import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers } from 'lucide-preact';
+import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers, NotebookPen } from 'lucide-preact';
 import { useApp, navigate } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks, dateLabel } from '../plan';
@@ -12,6 +13,7 @@ export function Home() {
   const info = planInfo(ctx);
   const prefs = prefsOf(ctx);
   const now = ctx.now();
+  const mist = mistakes(state.deck, now).length;
   const due = dueCount(state.deck, now);
   const s = info.status;
   const next = info.nextLesson ? course.lessons[info.nextLesson - 1] : null;
@@ -74,6 +76,13 @@ export function Home() {
           <h3 class="num">{due ? `${fmt(due)} due now` : 'Nothing due'}</h3>
           <p class="tiny muted num">{next ? `${next.n - 1}/${course.lessons.length} lessons done` : 'Course done'}</p>
         </section>
+        {mist >= 5 && (
+          <section class="panel card-c">
+            <span class="eyebrow">Mistakes</span>
+            <h3 class="num">{fmt(mist)} to fix</h3>
+            <a class="btn btn-secondary btn-sm" href="#/mistakes"><NotebookPen size={16} aria-hidden="true" /> Open notebook</a>
+          </section>
+        )}
         {pendingTest && (
           <section class="panel card-c">
             <span class="eyebrow">Weekly test</span>
