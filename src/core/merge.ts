@@ -40,7 +40,12 @@ export function mergeStates(local: AppState, remote: AppState): AppState {
   return {
     ...local,
     // settings stay per device, except the course start date (the earliest wins)
-    settings: { ...local.settings, startDate: local.settings.startDate < remote.settings.startDate ? local.settings.startDate : remote.settings.startDate },
+    settings: {
+      ...local.settings, startDate: local.settings.startDate < remote.settings.startDate ? local.settings.startDate : remote.settings.startDate,
+      // exam dates belong to the learner: a date set on either device is kept (this device wins a clash)
+      exams: { ...(remote.settings.exams ?? {}), ...Object.fromEntries(Object.entries(local.settings.exams ?? {}).filter(([, v]) => v)) },
+      examFrom: { ...(remote.settings.examFrom ?? {}), ...Object.fromEntries(Object.entries(local.settings.examFrom ?? {}).filter(([, v]) => v)) },
+    },
     deck: mergeDecks(local.deck, remote.deck),
     lessonsDone: Math.max(local.lessonsDone, remote.lessonsDone),
     tests: [...tests.values()].sort((x, y) => x.date - y.date),

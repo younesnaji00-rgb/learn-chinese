@@ -1,10 +1,12 @@
 // Derived "where am I" values used by several screens.
-import { dayNumber, dayStatus, parseDay, projectedFinish, TARGET_END, weekOfLesson, type DayStatus } from '../core/schedule';
+import { dayNumber, dayStatus, paceFor, parseDay, projectedFinish, TARGET_END, weekOfLesson, type DayStatus, type ExamPlan } from '../core/schedule';
 import type { Ctx } from './store';
 
 export interface PlanInfo {
   status: DayStatus; plan: { startDay: number; totalLessons: number }; nextLesson: number | null;
   finishDay: number; targetDay: number; currentLevel: number;
+  /** exams with a date, soonest first */
+  exams: ExamPlan[]; today: number;
 }
 
 export function planInfo(ctx: Ctx): PlanInfo {
@@ -12,10 +14,11 @@ export function planInfo(ctx: Ctx): PlanInfo {
   const plan = { startDay: parseDay(state.settings.startDate), totalLessons: course.lessons.length };
   const today = dayNumber(new Date());
   const taken = new Set(state.tests.filter((t) => t.kind === 'weekly').map((t) => t.week));
-  const status = dayStatus(plan, today, state.lessonsDone, taken, course.lessons);
+  const { pace, exams } = paceFor(plan, course.lessons, state.settings.exams, today, state.lessonsDone, state.settings.examFrom);
+  const status = dayStatus(plan, today, state.lessonsDone, taken, course.lessons, pace);
   const nextLesson = state.lessonsDone < course.lessons.length ? state.lessonsDone + 1 : null;
   return {
-    status, plan, nextLesson,
+    status, plan, nextLesson, exams, today,
     finishDay: projectedFinish(plan, today, state.lessonsDone), targetDay: parseDay(TARGET_END),
     currentLevel: nextLesson ? course.lessons[nextLesson - 1].l : 5,
   };

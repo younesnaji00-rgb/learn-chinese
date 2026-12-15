@@ -12,6 +12,10 @@ export interface Settings {
   listening: boolean; // include audio exercises
   toneCheck: boolean; // analyse pitch while speaking
   typing: boolean; // pinyin typing practice
+  /** optional exam date per HSK level, ISO yyyy-mm-dd */
+  exams?: Partial<Record<number, string>>;
+  /** when each exam date was set: [day number, lessons done then]; the faster pace starts from there */
+  examFrom?: Partial<Record<number, [number, number]>>;
   retention: number; // FSRS target retention
   maxReviews: number; // daily review cap (0 = no cap)
   ttsRate: number;

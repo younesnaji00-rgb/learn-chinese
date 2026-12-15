@@ -497,3 +497,4 @@ mark { background: var(--primary-tint); color: var(--primary-text); border-radiu
 .mistake-row .word-han { min-width: 0; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 520px) { .mistake-meta { display: none; } }
 .mistakes-card { color: inherit; text-decoration: none; } .mistakes-card .btn { align-self: stretch; }
+a.chip { text-decoration: none; }

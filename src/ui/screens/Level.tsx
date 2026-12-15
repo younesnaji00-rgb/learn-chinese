@@ -2,7 +2,7 @@ import { ArrowLeft, BookOpenText, Ear, Mic, PenLine, Puzzle, Check, ArrowRight, 
 import type { Skill } from '../../core/types';
 import { navigate, useApp } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
-import { planInfo, prefsOf, levelWeeks } from '../plan';
+import { planInfo, prefsOf, levelWeeks, dateLabel } from '../plan';
 import { levelProgress } from '../../core/progress';
 import { lessonSession, mockExam, skillLearn, skillTest, passagePractice, passageProgress, typingPractice } from '../../core/session';
 
@@ -26,6 +26,7 @@ export function Level({ level }: { level: number }) {
   const nextHere = lessons.find((l) => l.n > state.lessonsDone);
   const now = ctx.now();
   const week = Math.max(1, info.status.week);
+  const exam = info.exams.find((e) => e.level === level);
   const levelTests = state.tests.filter((t) => t.kind === 'mock' && t.level === level);
   const bestMock = levelTests.reduce((b, t) => Math.max(b, t.score), -1);
 
@@ -65,7 +66,7 @@ export function Level({ level }: { level: number }) {
           <span class="num small">{pct(p.pct)}</span>
         </div>
         <Bar value={p.pct} label={`HSK ${level} completion`} ok={p.pct >= 0.999} />
-        <span class="tiny muted num">Lessons {p.lessons.done}/{p.lessons.total}{bestMock >= 0 ? ` · Best level test ${bestMock}%` : ''}</span>
+        <span class="tiny muted num">Lessons {p.lessons.done}/{p.lessons.total}{bestMock >= 0 ? ` · Best level test ${bestMock}%` : ''}{exam ? ` · Exam ${dateLabel(exam.examDay)}, lessons done by ${dateLabel(exam.finishBy)}` : ''}</span>
         <div class="level-actions">
           {nextHere
             ? <button class="btn btn-primary" onClick={() => ctx.run(lessonSession(course, state.deck, nextHere.n, prefs))}>Learn lesson {nextHere.n} <ArrowRight size={18} aria-hidden="true" /></button>

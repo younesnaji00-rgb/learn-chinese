@@ -8,6 +8,8 @@ import { hasChineseVoice, speak } from '../../speech/tts';
 import { WritingPad } from '../parts/WritingPad';
 import { LearnersPanel, SyncPanel } from '../parts/SyncPanel';
 import { useCharData } from '../ex/write';
+import { planInfo, dateLabel } from '../plan';
+import { EXAM_BUFFER_DAYS } from '../../core/schedule';
 
 export function Settings() {
   const ctx = useApp();
@@ -60,6 +62,8 @@ export function Settings() {
         <div class="setting"><div class="grow"><label class="label" for="ret">Target recall</label><p>Higher means more reviews and better memory. 90% suits a fast pace.</p></div>
           <select id="ret" class="input" value={s.retention} onChange={(e) => { const v = +(e.target as HTMLSelectElement).value; set('retention', v); setRetention(v); }}>{[0.85, 0.9, 0.93, 0.95].map((v) => <option value={v}>{Math.round(v * 100)}%</option>)}</select></div>
       </section>
+
+      <ExamDates />
 
       <section class="panel"><h2>Speech</h2>
         <Toggle id="speaking" label="Speaking exercises" note="Say words aloud and get them checked. Turn off when you can't talk." checked={s.speaking} onChange={(v) => set('speaking', v)} />
@@ -121,6 +125,43 @@ export function Settings() {
         <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Character components: Make Me a Hanzi dictionary (LGPL-3.0, from Unihan and CJKlib). Stroke animation: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
       </section>
     </div>
+  );
+}
+
+/** Optional exam date per level: the plan paces each level to finish 3 weeks before. */
+function ExamDates() {
+  const ctx = useApp();
+  const exams = ctx.state.settings.exams ?? {};
+  const info = planInfo(ctx);
+  const setExam = (lv: number, v: string) => ctx.update((st) => ({ ...st, settings: {
+    ...st.settings, exams: { ...(st.settings.exams ?? {}), [lv]: v || undefined },
+    examFrom: { ...(st.settings.examFrom ?? {}), [lv]: v ? [info.today, st.lessonsDone] : undefined },
+  } }));
+  const note = (lv: number) => {
+    const e = info.exams.find((x) => x.level === lv);
+    if (!e) return 'No date: normal pace.';
+    if (e.status === 'done') return 'All its lessons are done. Revise and take level tests.';
+    if (e.status === 'late') return `Too close to finish all lessons first (${e.left} left). Do what you can, then focus on level tests.`;
+    const per = e.perDay < 1 ? `${Math.round(e.perDay * 6 * 10) / 10} a week` : `${Math.round(e.perDay * 10) / 10} a day`;
+    return `${e.left} lessons by ${dateLabel(e.finishBy)}: about ${per}.${e.status === 'tight' ? ' That is a lot: consider a later date.' : ''}`;
+  };
+  return (
+    <section class="panel"><h2>Exam dates</h2>
+      <p class="small muted prose" style={{ marginBottom: 'var(--s-3)' }}>Booked an HSK exam? Add its date and the plan paces that level to be finished {EXAM_BUFFER_DAYS / 7} weeks before, leaving time to revise and take level tests.</p>
+      {[1, 2, 3, 4, 5].map((lv) => {
+        const e = info.exams.find((x) => x.level === lv);
+        return (
+          <div class="setting">
+            <div class="grow"><label class="label" for={`exam-${lv}`}>HSK {lv}</label>
+              <p class={e?.status === 'tight' || e?.status === 'late' ? 'warn-text' : ''}>{note(lv)}</p></div>
+            <div class="row gap-2">
+              <input id={`exam-${lv}`} class="input" type="date" value={exams[lv] ?? ''} min={new Date().toISOString().slice(0, 10)} onChange={(ev) => setExam(lv, (ev.target as HTMLInputElement).value)} />
+              {exams[lv] && <button class="btn btn-ghost btn-sm" onClick={() => setExam(lv, '')} aria-label={`Clear HSK ${lv} exam date`}>Clear</button>}
+            </div>
+          </div>
+        );
+      })}
+    </section>
   );
 }
 

@@ -48,11 +48,11 @@ export function expectedLessonsByDay(dayIndex: number, totalLessons: number): nu
   return Math.min(totalLessons, week * LESSONS_PER_WEEK + Math.min(dow + 1, LESSONS_PER_WEEK));
 }
 
-export function dayStatus(plan: Plan, today: number, lessonsDone: number, testsTaken: Set<number>, lessons: Lesson[]): DayStatus {
+export function dayStatus(plan: Plan, today: number, lessonsDone: number, testsTaken: Set<number>, lessons: Lesson[], pace: (dayIndex: number) => number = (d) => expectedLessonsByDay(d, plan.totalLessons)): DayStatus {
   const dayIndex = today - plan.startDay;
   const week = Math.floor(dayIndex / 7) + 1;
   const dayOfWeek = ((dayIndex % 7) + 7) % 7;
-  const expected = expectedLessonsByDay(dayIndex, plan.totalLessons);
+  const expected = pace(dayIndex);
   const contentWeeks = Math.ceil(plan.totalLessons / LESSONS_PER_WEEK);
   const pendingTests: number[] = [];
   // a week's test unlocks on its test day (day 7) or as soon as you've finished that week's lessons
@@ -68,7 +68,7 @@ export function dayStatus(plan: Plan, today: number, lessonsDone: number, testsT
   return {
     dayIndex, week, dayOfWeek, isTestDay: dayOfWeek === 6, expectedLessons: expected,
     // behind: lessons due before today (today's isn't late yet); ahead (negative): past today's target
-    behind: lessonsDone > expected ? expected - lessonsDone : Math.max(0, (dayIndex <= 0 ? 0 : expectedLessonsByDay(dayIndex - 1, plan.totalLessons)) - lessonsDone),
+    behind: lessonsDone > expected ? expected - lessonsDone : Math.max(0, (dayIndex <= 0 ? 0 : pace(dayIndex - 1)) - lessonsDone),
     phase, pendingTests,
     levelOfWeek: week > contentWeeks ? 6 : cur?.l ?? 1,
   };
@@ -89,4 +89,50 @@ export function projectedFinish(plan: Plan, today: number, lessonsDone: number):
   let d = dayIndex, left = remaining;
   while (left > 0) { if (d % 7 !== 6) left--; if (left > 0) d++; }
   return plan.startDay + d;
+}
+
+/** Revision time kept before each exam: the level's lessons should be done this many days earlier. */
+export const EXAM_BUFFER_DAYS = 21;
+export type ExamDates = Partial<Record<number, string>>;
+export interface ExamPlan {
+  /** pace starts from this day with this many lessons done */
+  fromDay: number; fromDone: number;
+  level: number; examDay: number; finishBy: number; lastLesson: number;
+  /** lessons left for this level and everything before it */
+  left: number;
+  /** lessons a day needed (on 6 lesson days a week) to be done by finishBy; Infinity if that day has passed */
+  perDay: number;
+  status: 'done' | 'ok' | 'tight' | 'late';
+}
+
+/**
+ * Pace with exam dates: each level with a date must be finished `EXAM_BUFFER_DAYS` before it.
+ * Its lessons are spread evenly from the course start up to then; levels without a date keep 6 a week.
+ * Returns the expected-lessons-by-day function and a summary per exam.
+ */
+export function paceFor(plan: Plan, lessons: Lesson[], exams: ExamDates | undefined, today: number, lessonsDone: number, from: Partial<Record<number, [number, number]>> = {}) {
+  const ends = levelEndLessons(lessons);
+  const list: ExamPlan[] = [];
+  for (const [lv, iso] of Object.entries(exams ?? {})) {
+    if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) continue;
+    const level = +lv, examDay = parseDay(iso), finishBy = examDay - EXAM_BUFFER_DAYS, lastLesson = ends.get(level) ?? 0;
+    const left = Math.max(0, lastLesson - lessonsDone);
+    const lessonDays = Math.max(0, Math.floor(((finishBy - today + 1) * 6) / 7));
+    const perDay = left === 0 ? 0 : lessonDays > 0 ? left / lessonDays : Infinity;
+    const [fromDay, fromDone] = from[level] ?? [plan.startDay, 0];
+    list.push({ fromDay, fromDone, level, examDay, finishBy, lastLesson, left, perDay, status: left === 0 ? 'done' : perDay === Infinity ? 'late' : perDay > 2 ? 'tight' : 'ok' });
+  }
+  list.sort((a, b) => a.examDay - b.examDay);
+  const pace = (dayIndex: number) => {
+    let e = expectedLessonsByDay(dayIndex, plan.totalLessons);
+    // from the day the date was set, the level's remaining lessons are spread evenly up to finishBy
+    for (const x of list) {
+      const d = plan.startDay + dayIndex;
+      if (d < x.fromDay) continue;
+      const span = Math.max(1, x.finishBy - x.fromDay + 1);
+      e = Math.max(e, Math.min(x.lastLesson, x.fromDone + Math.ceil(((x.lastLesson - x.fromDone) * (d - x.fromDay + 1)) / span)));
+    }
+    return Math.min(plan.totalLessons, e);
+  };
+  return { pace, exams: list };
 }

@@ -1,11 +1,11 @@
 import { mistakes } from '../../core/mistakes';
 import { initial } from './ProfilePicker';
-import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers, NotebookPen } from 'lucide-preact';
+import { ArrowRight, Check, ClipboardCheck, ClipboardList, Flame, Layers, NotebookPen, CalendarDays } from 'lucide-preact';
 import { useApp, navigate } from '../store';
 import { Bar, fmt, pct } from '../parts/bits';
 import { planInfo, prefsOf, levelWeeks, dateLabel } from '../plan';
 import { levelProgress } from '../../core/progress';
-import { lessonSession, practiceTest, reviewSession, weeklyTest, dueCount } from '../../core/session';
+import { lessonSession, practiceTest, reviewSession, weeklyTest, dueCount, mockExam } from '../../core/session';
 
 export function Home() {
   const ctx = useApp();
@@ -26,6 +26,11 @@ export function Home() {
     : s.behind < 0 ? `${-s.behind} lesson${s.behind < -1 ? 's' : ''} ahead of plan` : 'On plan';
   const paceClass = s.behind > 2 ? 'warn' : s.behind < 0 ? 'ok' : '';
 
+  // the next exam with a date, and whether it's time for a level test before it
+  const exam = info.exams.find((e) => e.examDay >= info.today);
+  const examIn = exam ? exam.examDay - info.today : 0;
+  const mockDue = exam && examIn <= 21 && !state.tests.some((t) => t.kind === 'mock' && t.level === exam.level && t.date >= (exam.examDay - 21) * 86_400_000);
+
   const startLesson = () => next && ctx.run(lessonSession(course, state.deck, next.n, prefs));
 
   return (
@@ -42,6 +47,11 @@ export function Home() {
             </button>
           )}
           <span class={`chip ${paceClass}`}>{pace}</span>
+          {exam && <a class={`chip ${exam.status === 'tight' || exam.status === 'late' ? 'warn' : 'accent'}`} href="#/settings" title={`HSK ${exam.level} exam on ${dateLabel(exam.examDay)}`}>
+            <CalendarDays size={14} aria-hidden="true" /> HSK {exam.level} exam {examIn === 0 ? 'today' : examIn === 1 ? 'tomorrow' : `in ${examIn} days`}</a>}
+          {info.exams.filter((e) => e !== exam && e.examDay >= info.today && (e.status === 'tight' || e.status === 'late')).map((e) => (
+            <a class="chip warn" href="#/settings">HSK {e.level} exam: {e.status === 'late' ? 'too close' : `${Math.round(e.perDay * 10) / 10} lessons a day`}</a>
+          ))}
           {state.streak.count > 1 && <span class="chip"><Flame size={14} aria-hidden="true" /> {state.streak.count}-day streak</span>}
         </div>
       </header>
@@ -76,6 +86,15 @@ export function Home() {
           <h3 class="num">{due ? `${fmt(due)} due now` : 'Nothing due'}</h3>
           <p class="tiny muted num">{next ? `${next.n - 1}/${course.lessons.length} lessons done` : 'Course done'}</p>
         </section>
+        {exam && mockDue && (
+          <section class="panel card-c">
+            <span class="eyebrow">HSK {exam.level} exam · {dateLabel(exam.examDay)}</span>
+            <h3>Take a level test</h3>
+            <button class="btn btn-secondary btn-sm" onClick={() => ctx.run(mockExam(course, state.deck, exam.level, Math.max(1, s.week), now, prefs))}>
+              <ClipboardCheck size={16} aria-hidden="true" /> Mock exam <ArrowRight size={16} aria-hidden="true" />
+            </button>
+          </section>
+        )}
         {mist >= 5 && (
           <section class="panel card-c">
             <span class="eyebrow">Mistakes</span>
