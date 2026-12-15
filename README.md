@@ -21,4 +21,4 @@ npm test
 Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`).
 
 ## Credits
-Word list: 2025 HSK syllabus (`hsk3.1-syllabus`, `@leonsilicon/hsk3.1`). Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences: `hsk-sentences-audio` (CC BY-SA). Stroke data: Make Me a Hanzi / `hanzi-writer-data` (Arphic Public License). Offline speech: Vosk (Apache 2.0).
+Word list: 2025 HSK syllabus (`hsk3.1-syllabus`, `@leonsilicon/hsk3.1`). Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences: `hsk-sentences-audio` (CC BY-SA). Stroke data: Make Me a Hanzi / `hanzi-writer-data` (Arphic Public License). Offline speech: Vosk (Apache 2.0). Character components (`src/content/components.json`, built by `scripts/build-components.mjs`): Make Me a Hanzi `dictionary.txt`, derived from Unihan and CJKlib, under the GNU LGPL 3.0 or later. Passages, grammar notes and extra example sentences were written for this app.

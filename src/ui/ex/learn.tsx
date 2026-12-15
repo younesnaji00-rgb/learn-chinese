@@ -8,6 +8,7 @@ import { SayButton, SentenceAudio, Actions, useKey } from './common';
 import { createWriter } from '../../writing/strokeQuiz';
 import { StrokeBreakdown } from '../parts/copybook';
 import { useCharData } from './write';
+import { Components } from '../parts/Components';
 
 const POS: Record<string, string> = { 名: 'noun', 动: 'verb', 形: 'adjective', 副: 'adverb', 代: 'pronoun', 数: 'number', 量: 'measure word', 介: 'preposition', 连: 'conjunction', 助: 'particle', 叹: 'interjection', 拟声: 'onomatopoeia', 前缀: 'prefix', 后缀: 'suffix' };
 
@@ -61,6 +62,7 @@ export function LearnWord({ wordId, onDone, index, total }: { wordId: number; on
       </div>
       <div class="learn-side stack gap-5">
         <div class="row gap-3 wrap">{chars.map((c) => <StrokeAnim char={c} size={chars.length > 2 ? 96 : 120} autoplay={chars.length === 1} />)}</div>
+        <div class="stack gap-2">{[...new Set(chars)].map((c) => <Components char={c} compact />)}</div>
         {sentences.length > 0 && (
           <div class="stack gap-3">
             <div class="row between"><span class="eyebrow">Example</span>
@@ -106,6 +108,7 @@ export function LearnChar({ char, onDone }: { char: string; onDone: () => void }
       <div class="learn-side stack gap-4">
         <div class="row gap-3"><span class="han han-m">{char}</span>{info?.p && <Pinyin pn={info.p} class="pinyin-l" colored={state.settings.toneColors} />}<SayButton text={char} /></div>
         {info?.m && <p>{info.m}</p>}
+        <Components char={char} />
         {data && <div class="stack gap-2"><span class="eyebrow">Stroke order · {data.strokes.length}</span><StrokeBreakdown data={data} size={34} /></div>}
         {words.length > 0 && <div class="stack gap-2"><span class="eyebrow">In words</span>
           {words.map((w) => <p class="row gap-3"><span class="han" style={{ fontSize: 'var(--fs-20)' }}>{w.h}</span><span class="small muted">{w.p}</span><span class="small">{w.m[0]}</span></p>)}</div>}

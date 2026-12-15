@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { ArrowRight, Lightbulb, RotateCcw, Check } from 'lucide-preact';
 import type { Exercise, Round } from '../../core/exercises';
 import { Rating } from '../../core/srs';
+import { Components } from '../parts/Components';
 import { useApp } from '../store';
 import { Pinyin } from '../parts/pinyin';
 import { Actions, SayButton, useKey, type ExProps } from './common';
@@ -127,6 +128,7 @@ export function WriteCard({ ex, mode, onDone }: ExProps<Of<'write'>>) {
             <CopybookCell data={data} kind="blank" grid={settings.grid} ink={inks[rounds.length - 1]} label="Your writing" />
           </div>
         )}
+        {finished && <Components char={ex.char} compact />}
       </div>
 
       <Actions>

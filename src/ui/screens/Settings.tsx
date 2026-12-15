@@ -118,7 +118,7 @@ export function Settings() {
 
       <section class="credits small muted prose">
         <h2 style={{ color: 'var(--text)' }}>About</h2>
-        <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Stroke animation: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
+        <p>Vocabulary and levels: the 2025 HSK exam syllabus (新版HSK考试大纲) via hsk3.1-syllabus (MIT). Characters per level: @leonsilicon/hsk3.1. Meanings: CC-CEDICT (CC BY-SA 4.0). Example sentences and their audio: hsk-sentences-audio by no7z (CC BY-SA 4.0). Stroke data: Make Me a Hanzi / hanzi-writer-data (Arphic Public License). Character components: Make Me a Hanzi dictionary (LGPL-3.0, from Unihan and CJKlib). Stroke animation: Hanzi Writer (MIT). Pinyin: pinyin-pro (MIT). Scheduling: FSRS via ts-fsrs (MIT). Offline speech: Vosk (Apache-2.0). Grammar notes and drills written for this app.</p>
       </section>
     </div>
   );

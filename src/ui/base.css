@@ -482,3 +482,13 @@ mark { background: var(--primary-tint); color: var(--primary-text); border-radiu
 .type-ex .prompt { min-width: 0; width: 100%; }
 @media (max-width: 520px) { .type-check { flex: 1 0 100%; order: 9; min-height: 56px; } }
 @media (max-width: 520px) { .type-ex .ex-actions { flex-wrap: wrap; row-gap: var(--s-2); } }
+
+/* Character components */
+.comp { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 40px; padding: var(--s-1) var(--s-3) var(--s-1) var(--s-2); border-radius: var(--r-m); background: var(--surface-2); color: var(--text-2); max-width: 100%; }
+.comp.meaning { background: var(--primary-tint); color: var(--primary-text); }
+.comp.sound { background: var(--ok-bg); color: var(--ok-text); }
+.comp-han { font-size: var(--fs-24); line-height: 1; color: var(--text); }
+.comp-role { text-transform: uppercase; letter-spacing: 0.06em; font-weight: var(--w-semibold); opacity: 0.8; }
+.comp-of { font-size: var(--fs-24); }
+.comp-line .comp { min-height: 34px; }
+.comp-rel { font-size: var(--fs-20); margin-right: var(--s-2); }
